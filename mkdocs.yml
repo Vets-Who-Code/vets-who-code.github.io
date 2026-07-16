@@ -1,5 +1,7 @@
 site_name: Hashflag Software Engineering Playbooks
 site_url: https://vets-who-code.github.io/
+site_description: "Vets Who Code's field manual — four playbooks taking veterans from the terminal to production AI across Foundations, Next.js, FastAPI, and AI Engineering."
+site_author: Vets Who Code
 
 plugins:
   - search
@@ -81,6 +83,7 @@ nav:
 
 theme:
   name: readthedocs
+  custom_dir: overrides
 
 markdown_extensions:
   - admonition
