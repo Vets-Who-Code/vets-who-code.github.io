@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-nextjs-typescript/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Advanced JavaScript & TypeScript - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Advanced JavaScript \u0026 TypeScript";
+        var mkdocs_page_input_path = "hashflag-nextjs-typescript.md";
+        var mkdocs_page_url = "/hashflag-nextjs-typescript/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Advanced JavaScript & TypeScript</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#91-es6-features">9.1 ES6+ Features</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#92-advanced-async-patterns">9.2 Advanced Async Patterns</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#93-modern-javascript-patterns">9.3 Modern JavaScript Patterns</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#94-typescript-fundamentals">9.4 TypeScript Fundamentals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#95-advanced-typescript">9.5 Advanced TypeScript</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#96-error-handling-and-debugging">9.6 Error Handling and Debugging</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-typescript-utilities">Hands-On Lab: TypeScript Utilities</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Next.js</li>
+      <li class="breadcrumb-item active">Advanced JavaScript & TypeScript</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="advanced-javascript-typescript">Advanced JavaScript &amp; TypeScript<a class="headerlink" href="#advanced-javascript-typescript" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can read and write modern async JavaScript without flinching, and you can add TypeScript types that catch bugs at compile time instead of in production.</p>
+</blockquote>
+<p>You already know the fundamentals: variables, loops, functions, the DOM. That gets you a working script. It does not get you production software. The gap between the two is filled by modern language features, disciplined async handling, and a type system that stops mistakes before they ship.</p>
+<p>This module closes that gap. Every pattern here shows up in the Vets Who Code app you'll be committing to, and every one of them is the difference between code a teammate trusts and code they have to babysit. You are learning the vocabulary of a professional codebase.</p>
+<h2 id="91-es6-features">9.1 ES6+ Features<a class="headerlink" href="#91-es6-features" title="Permanent link">&para;</a></h2>
+<p><em>Objective: use modern JavaScript syntax fluently and know why each feature exists.</em></p>
+<p>The 2015 language revision (ES6) and everything after it replaced a decade of workarounds with real syntax. <code>let</code> and <code>const</code> gave us block scoping, so a variable declared inside an <code>if</code> stays inside that <code>if</code> — no more the accidental leaks that plagued <code>var</code>. Reach for <code>const</code> by default and <code>let</code> only when you truly reassign. You almost never need <code>var</code> again.</p>
+<p>Arrow functions are shorter, but the real reason they matter is <code>this</code> binding: an arrow function inherits <code>this</code> from where it was defined, not from how it's called. That single behavior kills the most common bug in old event-handler code. The trade-off is that arrow functions can't be used as methods that need their own <code>this</code> or as constructors — know when not to use them.</p>
+<p>The rest — template literals, destructuring, spread and rest, default parameters, enhanced object literals — are about saying more with less and making intent obvious. Destructuring a function's arguments tells the reader exactly what that function consumes. Spread makes copying without mutation a one-liner. The gotcha self-taught engineers hit: spread is a <em>shallow</em> copy. Nested objects still share references, and that surprise mutation will bite you.</p>
+<ul>
+<li><strong>Drill:</strong> rewrite a <code>var</code> loop using <code>let</code> and observe the scoping difference.</li>
+<li><strong>Drill:</strong> convert three callback functions to arrow functions; find one where the arrow <em>breaks</em> <code>this</code>.</li>
+<li><strong>Drill:</strong> destructure nested objects and arrays with defaults, e.g. <code>const { user: { name = "guest" } = {} } = data</code>.</li>
+<li><strong>Drill:</strong> use <code>...spread</code> to merge objects and <code>...rest</code> to collect variadic arguments; prove the shallow-copy gotcha.</li>
+<li><strong>Drill:</strong> replace string concatenation with template literals, then write one tagged template.</li>
+</ul>
+<h2 id="92-advanced-async-patterns">9.2 Advanced Async Patterns<a class="headerlink" href="#92-advanced-async-patterns" title="Permanent link">&para;</a></h2>
+<p><em>Objective: orchestrate complex asynchronous work correctly and predictably.</em></p>
+<p><code>async</code>/<code>await</code> made async code read like sync code, but reading easy hides real decisions. The biggest one: concurrent versus sequential. Awaiting three independent calls one after another is three times slower than firing them together with <code>Promise.all</code>. Learn to see when operations don't depend on each other and run them at once.</p>
+<p>Know the whole <code>Promise</code> combinator family. <code>Promise.all</code> fails fast if any promise rejects. <code>Promise.allSettled</code> waits for every result, success or failure — use it when one bad call shouldn't sink the batch. <code>Promise.race</code> resolves on the first to finish, the basis of timeouts. Picking the wrong one is a subtle, expensive bug.</p>
+<p>Async iterators and generators let you stream data lazily instead of loading everything into memory. And async error handling is where beginners bleed: a rejected promise with no <code>try/catch</code> or <code>.catch()</code> becomes an unhandled rejection that can crash a Node process. Cancellation is the last mile — an <code>AbortController</code> lets you cancel a fetch when a user navigates away, so you're not setting state on a component that's already gone.</p>
+<ul>
+<li><strong>Drill:</strong> convert a sequential <code>await</code> chain to <code>Promise.all</code> and measure the speedup.</li>
+<li><strong>Drill:</strong> handle a partial-failure batch with <code>Promise.allSettled</code>; branch on <code>status</code>.</li>
+<li><strong>Drill:</strong> build a timeout using <code>Promise.race</code>.</li>
+<li><strong>Drill:</strong> write an async generator with <code>for await...of</code>.</li>
+<li><strong>Drill:</strong> cancel an in-flight <code>fetch</code> with <code>AbortController</code> and a <code>signal</code>.</li>
+</ul>
+<h2 id="93-modern-javascript-patterns">9.3 Modern JavaScript Patterns<a class="headerlink" href="#93-modern-javascript-patterns" title="Permanent link">&para;</a></h2>
+<p><em>Objective: structure code with the patterns professional teams rely on.</em></p>
+<p>Modules are how real codebases stay sane. <code>import</code>/<code>export</code> split code into files with clear boundaries, and dynamic <code>import()</code> lets you load code only when it's needed — the foundation of code-splitting that keeps an app's initial bundle small. In a Next.js app that directly affects how fast a page loads for a veteran on a bad connection.</p>
+<p>Classes and inheritance give you a familiar object model, but modern JavaScript leans hard on functions. Higher-order functions — functions that take or return other functions — are the engine behind <code>map</code>, <code>filter</code>, and <code>reduce</code>, and behind React itself. Functional patterns favor small, composable, predictable pieces over sprawling stateful objects.</p>
+<p>Immutability ties it together. Instead of mutating data in place, you produce a new copy with the change applied. React's rendering depends on this: it detects change by comparing references, so mutating state directly means updates that silently don't render. The mistake to avoid is reaching for a class hierarchy when a couple of pure functions would do — inheritance is rarely the simplest answer.</p>
+<ul>
+<li><strong>Drill:</strong> split a file into named and default exports; import both ways.</li>
+<li><strong>Drill:</strong> lazy-load a module with dynamic <code>import()</code>.</li>
+<li><strong>Drill:</strong> chain <code>map</code>, <code>filter</code>, and <code>reduce</code> to transform a dataset without a <code>for</code> loop.</li>
+<li><strong>Drill:</strong> write a higher-order function that returns a configured function (a closure).</li>
+<li><strong>Drill:</strong> update nested state immutably using spread instead of mutation.</li>
+</ul>
+<h2 id="94-typescript-fundamentals">9.4 TypeScript Fundamentals<a class="headerlink" href="#94-typescript-fundamentals" title="Permanent link">&para;</a></h2>
+<p><em>Objective: add type safety so the compiler catches mistakes before runtime.</em></p>
+<p>TypeScript is JavaScript with a type layer checked at compile time and erased before it runs. The payoff is enormous: a typo in a property name, a function called with the wrong argument, a value that might be <code>undefined</code> — all caught while you type instead of in a user's browser. Start with annotations on primitives, arrays, and object shapes, then let inference do the rest; you don't annotate what TypeScript can already figure out.</p>
+<p><code>interface</code> versus <code>type</code> trips people up. Both describe object shapes. Interfaces are open to extension and read cleanly for public contracts; type aliases handle unions, intersections, and anything an interface can't express. Pick one style and stay consistent. Union types (<code>string | number</code>) model "one of these," and intersection types combine shapes.</p>
+<p>Generics are the leap that unlocks reusable, type-safe code — a function that works over any type while preserving it, like <code>function first&lt;T&gt;(arr: T[]): T</code>. Constraints (<code>&lt;T extends { id: string }&gt;</code>) narrow what's allowed. Round it out with type narrowing and guards, which let the compiler follow your <code>if</code> checks, and the built-in utility types — <code>Partial</code>, <code>Required</code>, <code>Pick</code>, <code>Omit</code> — that reshape existing types instead of retyping them by hand.</p>
+<ul>
+<li><strong>Drill:</strong> annotate primitives, arrays, and an object shape; then delete the annotations TypeScript can infer.</li>
+<li><strong>Drill:</strong> model the same shape as an <code>interface</code> and a <code>type</code>; extend both.</li>
+<li><strong>Drill:</strong> write a generic function with a constraint (<code>&lt;T extends ...&gt;</code>).</li>
+<li><strong>Drill:</strong> narrow a <code>string | number</code> union with <code>typeof</code> guards.</li>
+<li><strong>Drill:</strong> derive new types from one source using <code>Pick</code>, <code>Omit</code>, and <code>Partial</code>.</li>
+</ul>
+<h2 id="95-advanced-typescript">9.5 Advanced TypeScript<a class="headerlink" href="#95-advanced-typescript" title="Permanent link">&para;</a></h2>
+<p><em>Objective: use the type system's power features to model hard cases precisely.</em></p>
+<p>Once the fundamentals are muscle memory, the advanced features let the type system compute types from other types. Conditional types (<code>T extends U ? X : Y</code>) branch on type relationships. Mapped types transform every property of a type at once — the machinery behind the utility types you already use. Template literal types build string types from other types, useful for typed event names or route strings.</p>
+<p>Inference and <code>typeof</code> let you pull a type <em>out of</em> runtime code — <code>type Config = typeof defaultConfig</code> keeps a type in lockstep with the value it describes, so they can never drift apart. This is how you avoid maintaining a type and a value as two separate sources of truth.</p>
+<p>Declaration files (<code>.d.ts</code>) and the <code>@types</code> packages let TypeScript understand libraries written in plain JavaScript. And <code>tsconfig.json</code> is the control panel for the whole checker. The single most important setting is <code>"strict": true</code> — turn it on and leave it on. Loosening strictness to make a red squiggle disappear is trading a five-minute fix now for a production bug later.</p>
+<ul>
+<li><strong>Drill:</strong> write a conditional type that unwraps an array element type.</li>
+<li><strong>Drill:</strong> build a mapped type that makes every property <code>readonly</code>.</li>
+<li><strong>Drill:</strong> construct a template literal type like <code>`on${Capitalize&lt;Event&gt;}`</code>.</li>
+<li><strong>Drill:</strong> derive a type from a value with <code>typeof</code> and index access.</li>
+<li><strong>Drill:</strong> install an <code>@types/*</code> package and enable <code>strict</code> in <code>tsconfig.json</code>.</li>
+</ul>
+<h2 id="96-error-handling-and-debugging">9.6 Error Handling and Debugging<a class="headerlink" href="#96-error-handling-and-debugging" title="Permanent link">&para;</a></h2>
+<p><em>Objective: handle failure gracefully and debug efficiently in dev and production.</em></p>
+<p>Errors are not exceptions to the job — they are the job. <code>try/catch/finally</code> is the base tool, with <code>finally</code> for cleanup that must run either way. But swallowing an error in an empty <code>catch</code> block is how bugs go silent; catch only what you can actually handle, and let the rest propagate. Custom error classes (<code>class NotFoundError extends Error</code>) let calling code branch on <em>what</em> went wrong instead of parsing message strings.</p>
+<p>In React, an error in one component shouldn't blank the whole page. Error boundaries catch render-time errors in a subtree and show a fallback UI, containing the blast radius. Wire them around the risky parts of your interface.</p>
+<p>Debugging is a skill you build deliberately. The browser DevTools are more than <code>console.log</code>: breakpoints, the call stack, watch expressions, and the network panel will find a bug in minutes that logging takes an hour to corner. Source maps connect your minified production bundle back to the original TypeScript, so a stack trace points at the line you wrote instead of <code>bundle.min.js:1:48210</code>. Learn to read both.</p>
+<ul>
+<li><strong>Drill:</strong> write <code>try/catch/finally</code> where <code>finally</code> runs on both success and failure.</li>
+<li><strong>Drill:</strong> define a custom error class and branch on <code>instanceof</code> in the catch.</li>
+<li><strong>Drill:</strong> add a React error boundary around a component that throws.</li>
+<li><strong>Drill:</strong> set a DevTools breakpoint, step through, and inspect the call stack.</li>
+<li><strong>Drill:</strong> confirm source maps map a production error back to your source line.</li>
+</ul>
+<h2 id="hands-on-lab-typescript-utilities">Hands-On Lab: TypeScript Utilities<a class="headerlink" href="#hands-on-lab-typescript-utilities" title="Permanent link">&para;</a></h2>
+<p><em>Objective: ship a small library of strongly-typed, tested utility functions.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A reusable TypeScript utilities package that proves you can wield the type system, not just satisfy it. Deliverables:</p>
+<ul>
+<li><strong>Type-safe transformers</strong> — data transformation functions (grouping, mapping, picking fields) whose input and output types are fully inferred, no <code>any</code>.</li>
+<li><strong>Custom type guards</strong> — user-defined guard functions (<code>value is Foo</code>) that narrow unknown data safely at runtime boundaries.</li>
+<li><strong>Generic data structures</strong> — at least one generic container (stack, queue, or typed map) that preserves its element type across every operation.</li>
+<li><strong>Type tests</strong> — comprehensive tests that assert both runtime behavior and type correctness, so a future change that breaks a type fails the suite instead of shipping.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>Everything here is live in the Vets Who Code app: it runs TypeScript 5 in strict mode, and the same async, immutability, and typing discipline applies whether you're writing a <code>src/pages/api</code> handler or a component. When you add types, install declarations with <code>npm</code> (yarn/pnpm/bun are blocked), and let Biome — not ESLint or Prettier — handle lint and format. Type tests run under Jest with React Testing Library, so the utilities you build in this lab are shaped exactly like the code you'll commit to production.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-code-challenges/" class="btn btn-neutral float-left" title="Code Challenges"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-nextjs-app-dev/" class="btn btn-neutral float-right" title="Next.js Application Development">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-code-challenges/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-nextjs-app-dev/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

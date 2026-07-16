@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-ethics/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Ethics, Safety & Governance - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Ethics, Safety \u0026 Governance";
+        var mkdocs_page_input_path = "hashflag-python-ethics.md";
+        var mkdocs_page_url = "/hashflag-python-ethics/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Ethics, Safety & Governance</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#251-bias-and-fairness">25.1 Bias and Fairness</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#252-security-threats">25.2 Security Threats</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#253-explainability">25.3 Explainability</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#254-governance">25.4 Governance</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-safety-implementation">Hands-On Lab: Safety Implementation</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">Ethics, Safety & Governance</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="ethics-safety-governance">Ethics, Safety &amp; Governance<a class="headerlink" href="#ethics-safety-governance" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can ship an AI feature that refuses to leak PII, resists a prompt-injection attack, logs every decision it makes, and has a written plan for the day it goes wrong.</p>
+</blockquote>
+<p>AI systems fail differently than the software you already know. A null-pointer bug crashes and you fix it. A biased model quietly denies the right people, a leaky prompt hands an attacker your training data, and neither one throws a stack trace. Nobody files the ticket because nobody sees the harm until it's already shipped to real users.</p>
+<p>This module is about building responsibly — not because a regulation forces you to, but because you're putting software in front of thousands of veterans and the people who trust them. The engineer who thinks about failure modes before launch is the one who gets handed the important work. Everything here is a habit you build once and carry into every feature after.</p>
+<h2 id="251-bias-and-fairness">25.1 Bias and Fairness<a class="headerlink" href="#251-bias-and-fairness" title="Permanent link">&para;</a></h2>
+<p><em>Objective: identify where AI bias comes from and put concrete measures in place to reduce it.</em></p>
+<p>Bias is not something the model invents — it inherits it. If your training data over-represents one group, encodes historical decisions that were themselves unfair, or simply has holes where a population should be, the model learns those patterns and repeats them at scale. That's the first thing to internalize: the model is a mirror of its data, and a dirty mirror ships a dirty answer.</p>
+<p>You can't fix what you don't measure, so fairness gets treated as a metric, not a feeling. Techniques like demographic parity and equalized odds let you check whether outcomes differ across groups you care about. Once you have a number, mitigation becomes real work: rebalancing or augmenting the training set, reweighting during training, or adjusting decision thresholds per the tradeoff you can defend.</p>
+<p>The gotcha the self-taught engineer hits: they run the fairness check once before launch, see green, and move on. Bias drifts. Your user base shifts, the world changes, and a model that was fair in March is skewed by September. Fairness is a monitor you leave running, not a gate you pass through.</p>
+<p><strong>Drill:</strong> name the three sources of training bias — sampling, historical, and representation gaps; compute a fairness metric such as <code>demographic_parity</code> or <code>equalized_odds</code> on model output; apply one mitigation (reweighting, resampling, or threshold tuning); and wire a recurring fairness check into monitoring instead of a one-time audit.</p>
+<h2 id="252-security-threats">25.2 Security Threats<a class="headerlink" href="#252-security-threats" title="Permanent link">&para;</a></h2>
+<p><em>Objective: recognize the attacks that target AI systems specifically and defend against them.</em></p>
+<p>Traditional appsec still applies, but AI opens new doors. <strong>Prompt injection</strong> is the big one: an attacker buries instructions inside the input — a support ticket, a scraped web page, a file the model reads — and your system follows them instead of your own rules. Treat every piece of model input as untrusted, the same way you already treat form data headed for a database.</p>
+<p>The others cluster around your data and your model as assets. <strong>Data poisoning</strong> corrupts training input so the model learns something an attacker chose. <strong>Model extraction</strong> steals your model's behavior through relentless querying, cloning what you paid to build. <strong>PII leakage</strong> is the quiet killer — a model trained on or fed personal data can regurgitate it, and a chatbot that repeats one user's email to another is a breach, not a bug.</p>
+<p>The common mistake is trusting the model's output as if it were your own code path. If the model can be talked into an action — calling a tool, returning a record, running a query — an attacker will try to talk it into the wrong one. Constrain what the model is allowed to do, validate what comes back, and never let raw model output reach a privileged action unchecked.</p>
+<p><strong>Drill:</strong> write a prompt that attempts injection and confirm your guardrail catches it; separate trusted system instructions from untrusted user input; rate-limit and monitor query patterns to blunt <code>model extraction</code>; scrub PII from both training data and runtime prompts; and add poisoning defenses like provenance checks on training sources.</p>
+<h2 id="253-explainability">25.3 Explainability<a class="headerlink" href="#253-explainability" title="Permanent link">&para;</a></h2>
+<p><em>Objective: make AI decisions transparent to users, auditors, and your future self.</em></p>
+<p>When a model tells a user "no," they deserve to know why — and so do you, six months later, when someone asks how the system reached a decision. Explainability matters most exactly when the stakes are highest: denials, flags, rankings that affect a real person. A black box you can't reason about is a liability you can't defend.</p>
+<p>Explanation techniques range from simple to sophisticated: surfacing the input features that drove a result, showing confidence scores, or using methods like SHAP or LIME to attribute a prediction to its inputs. But the technique is only half the job. The other half is user communication — translating "feature 7 exceeded threshold" into a sentence a human understands and can act on.</p>
+<p>Behind the user-facing explanation sits the audit trail: a durable record of what the model saw, what it decided, and when. This is your evidence when a decision is questioned, and the raw material for debugging when behavior drifts. The mistake here is treating logs as an afterthought — by the time you need them, it's too late to start collecting.</p>
+<p><strong>Drill:</strong> state why explainability matters for high-stakes decisions; produce a feature-attribution explanation with <code>SHAP</code> or <code>LIME</code>; rewrite a technical explanation into plain user-facing language; and record every decision to a durable audit trail with input, output, and timestamp.</p>
+<h2 id="254-governance">25.4 Governance<a class="headerlink" href="#254-governance" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand the regulations and standards that apply to AI and build to comply with them.</em></p>
+<p>Governance is the paperwork that keeps you out of court and keeps users safe. <strong>GDPR</strong> reaches AI directly: users have rights over their data, including a say in automated decisions and the right to have their data forgotten — which means your system needs to actually be able to delete someone. Design for that on day one; retrofitting deletion into a model pipeline is brutal.</p>
+<p>Standards give you a framework instead of a scramble. <strong>ISO 42001</strong> is the AI management-system standard — a structured way to govern how AI gets built and operated. <strong>Model cards</strong> are the lightweight, practical companion: a short document that states what a model does, what data trained it, how it performs, and where it should not be used. Ship one with anything that makes real decisions.</p>
+<p>The last piece is <strong>incident response</strong> — the plan for when, not if, something goes wrong. Who gets paged, how you shut a model off, how you notify affected users, how you do the post-mortem. The engineer who has this written before launch looks calm during the incident. The one who doesn't is improvising while users are being harmed.</p>
+<p><strong>Drill:</strong> map <code>GDPR</code> requirements — consent, automated-decision rights, and right-to-erasure — to your data flow; outline what an <code>ISO 42001</code> management system covers; write a model card documenting purpose, training data, performance, and limits; and draft an incident-response plan naming owners and escalation steps.</p>
+<h2 id="hands-on-lab-safety-implementation">Hands-On Lab: Safety Implementation<a class="headerlink" href="#hands-on-lab-safety-implementation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: implement the production safety measures that turn these principles into running code.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A safety layer wrapped around an AI feature, made of four working parts:</p>
+<ul>
+<li><strong>Content safety filters</strong> that screen model input and output for disallowed content before either reaches a user.</li>
+<li><strong>Prompt-injection detection</strong> that flags or blocks inputs attempting to override system instructions.</li>
+<li><strong>Audit logging</strong> that records every model decision — input, output, timestamp, and outcome — to durable storage.</li>
+<li><strong>An incident runbook</strong>: a written, step-by-step document covering detection, containment, user notification, and post-mortem, with named owners for each step.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>This module teaches AI safety patterns using framework-neutral examples. When you bring them into the Vets Who Code app, remember it runs the Next.js <strong>Pages Router</strong> today — your safety checks and audit-logging live in <code>src/pages/api</code> route handlers, not App Router route handlers, and any server-side gating happens in <code>getServerSideProps</code>, not Server Components. Persist audit logs through the shared Prisma singleton (<code>import prisma from "@/lib/prisma"</code>), never a per-file <code>new PrismaClient()</code>, and keep domain logic like your injection detector in <code>src/lib/</code> rather than inlining it in the handler.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-production/" class="btn btn-neutral float-left" title="Production Deployment"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../ai-playbook-overview/" class="btn btn-neutral float-right" title="The Playbook">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-production/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../ai-playbook-overview/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

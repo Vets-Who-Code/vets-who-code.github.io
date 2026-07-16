@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-production/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Production Deployment - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Production Deployment";
+        var mkdocs_page_input_path = "hashflag-python-production.md";
+        var mkdocs_page_url = "/hashflag-python-production/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Production Deployment</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#241-docker-for-ai">24.1 Docker for AI</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#242-google-cloud-run">24.2 Google Cloud Run</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#243-cicd-for-ai">24.3 CI/CD for AI</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#244-production-checklist">24.4 Production Checklist</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-production-launch">Hands-On Lab: Production Launch</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">Production Deployment</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="production-deployment">Production Deployment<a class="headerlink" href="#production-deployment" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can take an AI service running on your laptop, package it into a container, ship it to a cloud platform behind a real URL, and wire up the pipeline so the next change deploys itself — without waking anyone up at 2 a.m.</p>
+</blockquote>
+<p>Getting a model into production is a different job than getting it to run. On your machine you have the right Python version, the weights already downloaded, and every environment variable set by hand. Production has none of that unless you build it in. The gap between "works on my box" and "serves thousands of veterans reliably" is exactly the ground this module covers: containers, cloud runtimes, automated pipelines, and the discipline of a launch checklist.</p>
+<p>Treat this as the last mile. The model is the easy part now. Shipping it so it stays up, scales when traffic spikes, and rolls back cleanly when you break something — that is the work that separates a demo from a product.</p>
+<h2 id="241-docker-for-ai">24.1 Docker for AI<a class="headerlink" href="#241-docker-for-ai" title="Permanent link">&para;</a></h2>
+<p><em>Objective: package an AI application into a container that runs the same everywhere.</em></p>
+<p>A container freezes your app and everything it needs — Python, system libraries, model dependencies — into one image that runs identically on your laptop and in the cloud. For AI work this matters more than usual, because your dependency tree is heavy and version-sensitive; a mismatched <code>torch</code> or <code>numpy</code> in production is a whole class of bug you can delete by shipping the exact environment you tested.</p>
+<p>The <code>Dockerfile</code> is the recipe. The best ones are boring: pin a slim base image, install dependencies before copying source so the layer cache does its job, and never bake secrets into the image. The mistake self-taught engineers hit is a fat final image — pulling in build toolchains, caches, and dev dependencies that balloon a container to several gigabytes and slow every deploy. <strong>Multi-stage builds</strong> fix this: compile and install in a build stage, then copy only the finished artifacts into a clean runtime stage.</p>
+<p>For dependency management, install from a locked requirements file so the build is reproducible. For local development, <strong>Docker Compose</strong> lets you stand up your app plus its database and other services with one command, mirroring production topology without cloud costs.</p>
+<pre><code class="language-dockerfile">FROM python:3.12-slim AS build
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+FROM python:3.12-slim
+WORKDIR /app
+COPY --from=build /usr/local/lib/python3.12/site-packages /usr/local/lib/python3.12/site-packages
+COPY . .
+CMD [&quot;python&quot;, &quot;-m&quot;, &quot;uvicorn&quot;, &quot;main:app&quot;, &quot;--host&quot;, &quot;0.0.0.0&quot;, &quot;--port&quot;, &quot;8080&quot;]
+</code></pre>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a multi-stage <code>Dockerfile</code> and compare final image size against a single-stage build.</li>
+<li>Order layers so <code>pip install</code> is cached when only source changes.</li>
+<li>Pin dependencies with a locked <code>requirements.txt</code> and <code>pip install --no-cache-dir</code>.</li>
+<li>Shrink an image with a <code>-slim</code> base and a <code>.dockerignore</code>.</li>
+<li>Bring up app plus database locally with <code>docker compose up</code>.</li>
+</ul>
+<h2 id="242-google-cloud-run">24.2 Google Cloud Run<a class="headerlink" href="#242-google-cloud-run" title="Permanent link">&para;</a></h2>
+<p><em>Objective: deploy a container to Cloud Run and configure it for real traffic.</em></p>
+<p>Cloud Run takes a container image and runs it as a managed service — you hand it an image, it hands you an HTTPS URL, and it scales the number of instances up and down with demand, including down to zero when nobody is calling. You do not manage servers. For an AI backend that sees bursty traffic, this is the cheapest way to get production-grade hosting without babysitting infrastructure.</p>
+<p>Service configuration is where the details live. Your container must listen on the port Cloud Run gives it (the <code>PORT</code> env var, typically <code>8080</code>) or it will never come up — that is the number-one first-deploy failure. <strong>Environment variables</strong> carry non-sensitive config; <strong>secrets</strong> like API keys and database passwords come from Secret Manager, never from the image or the repo. <strong>Scaling settings</strong> — min and max instances, concurrency, memory, and CPU — let you trade cost against latency; a model that needs to stay warm wants a minimum instance count above zero.</p>
+<p>Once the service runs, you map a <strong>custom domain</strong> so users hit your name instead of a generated URL, and you connect <strong>Cloud SQL</strong> through the built-in connector when your app needs a managed Postgres database.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Deploy an image with <code>gcloud run deploy</code> and confirm the service listens on <code>$PORT</code>.</li>
+<li>Set plain config via <code>--set-env-vars</code> and pull secrets with <code>--set-secrets</code> from Secret Manager.</li>
+<li>Tune <code>--min-instances</code>, <code>--max-instances</code>, <code>--concurrency</code>, and <code>--memory</code>.</li>
+<li>Map a custom domain to the service.</li>
+<li>Attach a Cloud SQL instance with <code>--add-cloudsql-instances</code>.</li>
+</ul>
+<h2 id="243-cicd-for-ai">24.3 CI/CD for AI<a class="headerlink" href="#243-cicd-for-ai" title="Permanent link">&para;</a></h2>
+<p><em>Objective: automate the path from a merged commit to a running deployment.</em></p>
+<p>Continuous integration and continuous deployment mean the pipeline does what you used to do by hand: run the tests, build the image, push it, and deploy — every time, the same way. Manual deploys drift and get skipped under pressure; an automated pipeline is the only version that stays honest when you are tired.</p>
+<p><strong>GitHub Actions</strong> is the workhorse. A workflow triggers on push or pull request, sets up Python, installs dependencies, and runs your test suite so nothing broken ever reaches production. On a merge to the main branch, the next stage <strong>builds the container, pushes it</strong> to a registry, and <strong>deploys</strong> the new image to Cloud Run automatically.</p>
+<p>The piece beginners skip is <strong>rollback</strong>. Every deploy should be reversible: keep tagged image versions and know the one command that points the service back at the last good revision. A deploy strategy without a tested rollback is not a strategy — it is a hope. Store your cloud credentials as encrypted repository secrets, never in the workflow file.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a GitHub Actions workflow that runs <code>pytest</code> on every pull request.</li>
+<li>Gate deploys on the test job passing.</li>
+<li>Build and push a container to a registry from the workflow.</li>
+<li>Deploy to Cloud Run on merge to the main branch.</li>
+<li>Roll back to a previous Cloud Run revision with one command.</li>
+</ul>
+<h2 id="244-production-checklist">24.4 Production Checklist<a class="headerlink" href="#244-production-checklist" title="Permanent link">&para;</a></h2>
+<p><em>Objective: launch an AI system safely by clearing a checklist, not by crossing your fingers.</em></p>
+<p>A launch is a checklist, not a moment of courage. Before real users touch the system, walk the list. A <strong>security review</strong> confirms secrets are in a manager and not the repo, endpoints are authenticated, and dependencies have no known critical vulnerabilities. <strong>Performance benchmarks</strong> establish what "normal" latency and throughput look like, so you can tell later when something has gone wrong.</p>
+<p><strong>Monitoring verification</strong> means you have actually confirmed that logs, metrics, and alerts fire — not just that you configured them. The classic failure is discovering during an outage that the alert was never wired up. An <strong>incident response plan</strong> answers, in advance, who gets paged, where you look first, and how you roll back — decided while calm, not invented mid-fire.</p>
+<p>Last, <strong>documentation completeness</strong>: a runbook that lets someone who is not you deploy, debug, and recover the system. If the only operator is the person who built it, you have a single point of failure with a heartbeat.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Run a dependency vulnerability scan and confirm no secrets are committed.</li>
+<li>Capture baseline latency and throughput numbers under load.</li>
+<li>Trigger a test alert and confirm it actually reaches a human.</li>
+<li>Write a one-page incident runbook: who, where, how to roll back.</li>
+<li>Document deploy and recovery steps well enough for a teammate to follow.</li>
+</ul>
+<h2 id="hands-on-lab-production-launch">Hands-On Lab: Production Launch<a class="headerlink" href="#hands-on-lab-production-launch" title="Permanent link">&para;</a></h2>
+<p><em>Objective: deploy a complete AI application end to end, from container to monitored service.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A running, publicly reachable AI application backed by an automated pipeline. Deliverables:</p>
+<ul>
+<li>A <strong>FastAPI backend containerized</strong> with a multi-stage <code>Dockerfile</code> and a <code>.dockerignore</code>.</li>
+<li>The service <strong>deployed to Cloud Run</strong> with secrets from Secret Manager and sane scaling settings.</li>
+<li>A <strong>CI/CD pipeline</strong> in GitHub Actions that tests on every PR and deploys on merge to main, with a documented rollback.</li>
+<li><strong>Monitoring and alerts verified</strong> — a test alert that provably reaches you, plus a one-page runbook.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app ships on the same discipline you practice here: Biome and the test suite (Jest, React Testing Library, Playwright) gate every change before it can deploy, exactly like the CI step above. One translation to keep straight — the curriculum deploys a Python FastAPI service, but the VWC app is a Next.js 15 application on the <strong>Pages Router</strong>, so its server code lives in <code>src/pages/api/</code> handlers and its server-side data loading runs through <code>getServerSideProps</code> / <code>getStaticProps</code>, not in a separate Python backend. The containerization, secrets-in-a-manager, and rollback habits carry over unchanged whatever the runtime.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-llmops/" class="btn btn-neutral float-left" title="LLMOps & Observability"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-ethics/" class="btn btn-neutral float-right" title="Ethics, Safety & Governance">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-llmops/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-ethics/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-gemini/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Google Gemini Integration - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Google Gemini Integration";
+        var mkdocs_page_input_path = "hashflag-python-gemini.md";
+        var mkdocs_page_url = "/hashflag-python-gemini/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Google Gemini Integration</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#171-gemini-api-fundamentals">17.1 Gemini API Fundamentals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#172-text-generation">17.2 Text Generation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#173-structured-output">17.3 Structured Output</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#174-multimodal-capabilities">17.4 Multimodal Capabilities</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#175-function-calling">17.5 Function Calling</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#176-hands-on-lab-multimodal-assistant">17.6 Hands-On Lab: Multimodal Assistant</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">Google Gemini Integration</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="google-gemini-integration">Google Gemini Integration<a class="headerlink" href="#google-gemini-integration" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can wire a real endpoint to Gemini and get back text, streamed tokens, validated JSON, or a read of an image, a PDF, or a video — and when Gemini calls a tool you wrote, you handle it without the whole thing falling over.</p>
+</blockquote>
+<p>Most of what you build from here forward has an AI model sitting somewhere in the request path. That model is not magic and it is not a chatbot toy. It is an HTTP dependency with latency, cost, failure modes, and an output you cannot fully trust until you validate it. Treating it like any other service you have to babysit in production is the whole game.</p>
+<p>This module walks Gemini from the first authenticated call to a multimodal endpoint that streams responses and reaches out to your own functions. Learn it the way you would learn any external system: know the knobs, know the costs, and know what happens when it hands you garbage.</p>
+<h2 id="171-gemini-api-fundamentals">17.1 Gemini API Fundamentals<a class="headerlink" href="#171-gemini-api-fundamentals" title="Permanent link">&para;</a></h2>
+<p><em>Objective: connect to a Gemini model and configure how it behaves.</em></p>
+<p>Gemini ships in variants, and picking the wrong one burns money and time. <code>Pro</code> is the heavyweight — deeper reasoning, higher cost, slower. <code>Flash</code> is the workhorse — fast and cheap, and good enough for the large majority of endpoints you will build. Default to Flash and only reach for Pro when a task genuinely needs the extra reasoning.</p>
+<p>Authentication is an API key, which means it is a secret. It belongs in an environment variable, never in source, never in a commit. You configure a <code>GenerativeModel</code> once with the model name and your generation settings, then reuse it. Spinning up a fresh client per request is the same mistake as <code>new PrismaClient()</code> in every file — wasteful and sloppy.</p>
+<p>The generation parameters control the shape of the output. <code>temperature</code> is the big one: low for deterministic, factual work; higher when you want variety. <code>top_p</code> and <code>top_k</code> narrow the pool of tokens the model samples from. Safety settings let you tune how aggressively Gemini blocks content — the gotcha is that overly strict defaults will silently refuse legitimate requests, so know they exist before you spend an hour debugging an empty response.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Load your key from an env var and configure a <code>GenerativeModel</code></li>
+<li>Instantiate both a <code>Flash</code> and a <code>Pro</code> model and compare latency on the same prompt</li>
+<li>Set <code>temperature</code>, <code>top_p</code>, and <code>top_k</code> and watch the output change</li>
+<li>Inspect and adjust <code>safety_settings</code></li>
+</ul>
+<h2 id="172-text-generation">17.2 Text Generation<a class="headerlink" href="#172-text-generation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: generate text with Gemini across the calling patterns you will actually use.</em></p>
+<p>The basic call gives you text back. The first real decision is synchronous versus asynchronous — a blocking call is fine for a script, but inside a request handler serving users you want async so one slow model call does not tie up the whole worker.</p>
+<p>Streaming is where the user experience lives. <code>generate_content_stream()</code> yields tokens as they are produced instead of making the user stare at a spinner for ten seconds. For any user-facing generation, stream it. Chat sessions carry context across turns so the model remembers what was said earlier, and system instructions set the model's role and rules up front instead of you re-explaining in every prompt.</p>
+<p>Tokens are money. Every request and response is billed by token count, so <code>count_tokens()</code> before you send is how you estimate cost and stay inside limits. The classic self-taught mistake is shipping a feature that works great in testing and then watching the bill explode because nobody counted tokens on real traffic.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Generate text synchronously, then convert the call to async</li>
+<li>Stream a response with <code>generate_content_stream()</code></li>
+<li>Start a chat session and hold context across several turns</li>
+<li>Set a system instruction to fix the model's role</li>
+<li>Call <code>count_tokens()</code> and estimate the cost of a request</li>
+</ul>
+<h2 id="173-structured-output">17.3 Structured Output<a class="headerlink" href="#173-structured-output" title="Permanent link">&para;</a></h2>
+<p><em>Objective: get reliable, validated JSON out of Gemini instead of prose you have to parse.</em></p>
+<p>When your code needs data — not a paragraph — you tell Gemini to return JSON by setting <code>response_mime_type</code> to <code>'application/json'</code>. That alone stops the model from wrapping the answer in chatty markdown. Pairing it with a <code>response_schema</code> defined as a Pydantic model constrains the shape so the fields you expect are the fields you get.</p>
+<p>Constrained does not mean guaranteed. The model can still hand back something that fails validation, so you parse the response through your Pydantic model and catch the error rather than assuming success. This is the same discipline as validating an API request body — you never trust input just because it usually looks right.</p>
+<p>Fallback strategies are the part beginners skip. When validation fails, decide up front what happens: retry with a tighter prompt, return a safe default, or surface a clean error to the caller. A structured-output feature without a fallback path is a production incident waiting for its moment.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Set <code>response_mime_type</code> to <code>'application/json'</code></li>
+<li>Define a <code>response_schema</code> with a Pydantic model</li>
+<li>Validate the response and catch schema validation errors</li>
+<li>Write a fallback path for when validation fails</li>
+</ul>
+<h2 id="174-multimodal-capabilities">17.4 Multimodal Capabilities<a class="headerlink" href="#174-multimodal-capabilities" title="Permanent link">&para;</a></h2>
+<p><em>Objective: process images, documents, video, and audio — not just text.</em></p>
+<p>Gemini takes more than strings. You can hand it an image and ask what is in it, feed it a PDF or document and have it pull out structured facts, or pass video and get a description of what happens across frames. Audio transcription turns speech into text you can then process like any other input.</p>
+<p>The reason this matters on real projects is that the messy inputs users actually have — a scanned form, a screenshot, a recorded call — become things your code can reason about without a separate OCR or transcription service bolted on. One model, several input types.</p>
+<p>Combining modalities is where it gets powerful and where costs climb. You can send an image and a question together, or a document plus instructions. The gotcha is size: media eats tokens fast, so count them and lean on <code>Flash</code> unless the task truly needs <code>Pro</code>.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Send an image and ask the model to describe it</li>
+<li>Process a PDF or document and extract structured fields</li>
+<li>Pass a video and summarize what happens</li>
+<li>Transcribe an audio clip</li>
+<li>Combine an image and a text prompt in one request</li>
+</ul>
+<h2 id="175-function-calling">17.5 Function Calling<a class="headerlink" href="#175-function-calling" title="Permanent link">&para;</a></h2>
+<p><em>Objective: let Gemini call your own tools to reach data and actions it cannot see on its own.</em></p>
+<p>Function calling is how the model reaches outside itself. You write function declarations — name, description, parameters — that tell Gemini what tools exist. When a prompt needs one, the model does not run your code; it returns a structured request saying "call this function with these arguments." Your job is to handle that call, run the real function, and feed the result back so the model can finish its answer.</p>
+<p>Real assistants need more than one tool, so multi-tool orchestration and parallel calling matter: Gemini can ask for several functions at once, and you dispatch them together instead of one slow round trip at a time. Think of the declarations as a menu — the model picks, you cook.</p>
+<p>Error handling is non-negotiable here. Your function can fail, the arguments can be wrong, an external service can time out. When it does, you return that failure to the model cleanly so it can recover or explain, rather than crashing the whole exchange. A tool that has no failure story will take the endpoint down with it.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a function declaration with typed parameters</li>
+<li>Detect a function-call request and dispatch the real function</li>
+<li>Feed the function result back and get a final answer</li>
+<li>Orchestrate multiple tools and handle parallel calls</li>
+<li>Return tool errors to the model gracefully</li>
+</ul>
+<h2 id="176-hands-on-lab-multimodal-assistant">17.6 Hands-On Lab: Multimodal Assistant<a class="headerlink" href="#176-hands-on-lab-multimodal-assistant" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build an assistant endpoint that accepts multiple input types, calls your tools, and streams its answers.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A working assistant endpoint that ties the whole module together:</p>
+<ul>
+<li>A multimodal endpoint that accepts text plus at least one of image, PDF, or audio</li>
+<li>Function calling wired in so the assistant can answer data queries against a tool you wrote</li>
+<li>Streaming responses so the caller sees tokens as they arrive, not after a long wait</li>
+<li>Graceful error handling across the board — bad input, failed tool calls, and schema validation failures all return clean errors instead of crashing</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>This module teaches Gemini through Python and the App Router patterns common in AI tutorials. The Vets Who Code production app runs the <strong>Pages Router</strong>, so when you bring these ideas home, an AI endpoint lives in <code>src/pages/api/</code> as a Pages Router API handler rather than an App Router route handler, and any server-side data the model needs is fetched through <code>getServerSideProps</code> or <code>getStaticProps</code> — not React Server Components. Keep secrets like the Gemini API key in environment variables, and wrap the handler with the RBAC helpers the same way you would any other API route.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-fastapi/" class="btn btn-neutral float-left" title="FastAPI — Production AI APIs"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-prompting/" class="btn btn-neutral float-right" title="Professional Prompt Engineering">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-fastapi/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-prompting/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

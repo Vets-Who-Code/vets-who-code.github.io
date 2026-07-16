@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-nextjs-deployment/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Deployment & CI/CD - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Deployment \u0026 CI/CD";
+        var mkdocs_page_input_path = "hashflag-nextjs-deployment.md";
+        var mkdocs_page_url = "/hashflag-nextjs-deployment/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Deployment & CI/CD</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#121-vercel-deployment">12.1 Vercel Deployment</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#122-github-actions">12.2 GitHub Actions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#123-ci-pipeline">12.3 CI Pipeline</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#124-cd-pipeline">12.4 CD Pipeline</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-pipeline-setup">Hands-On Lab: Pipeline Setup</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Next.js</li>
+      <li class="breadcrumb-item active">Deployment & CI/CD</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="deployment-cicd">Deployment &amp; CI/CD<a class="headerlink" href="#deployment-cicd" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can take a Next.js app from a commit on your laptop to a live production URL that other people depend on, with a pipeline that lints, type-checks, tests, builds, and deploys itself every time you push.</p>
+</blockquote>
+<p>Writing code is half the job. The other half is getting it in front of users without breaking what already works. Shipping to production is where the rubber meets the road, and automation is what separates people who ship reliably from people who ship on a wing and a prayer. You set the pipeline up once, then it protects you on every commit for the life of the project.</p>
+<p>This module wires up the full path: a hosting platform that understands Next.js, a workflow engine that runs your checks, and the gates that stop bad code from reaching real users. When you finish, you own the machine that turns a green PR into a live deploy.</p>
+<h2 id="121-vercel-deployment">12.1 Vercel Deployment<a class="headerlink" href="#121-vercel-deployment" title="Permanent link">&para;</a></h2>
+<p><em>Objective: deploy Next.js applications to Vercel and drive the platform confidently.</em></p>
+<p>Vercel is the platform built by the team behind Next.js, so it understands the framework natively — connect a Git repo and it detects the build, runs it, and serves the output on a CDN. The core mental model is that every branch and every pull request gets its own <strong>preview deployment</strong> at a unique URL, while your default branch maps to the <strong>production deployment</strong>. That preview-per-branch flow is the single biggest reason to use it: reviewers click a link and see the actual running app, not a screenshot.</p>
+<p>Configuration lives partly in <code>vercel.json</code> and partly in the dashboard. The part that bites people most is <strong>environment variables</strong>. Vercel scopes them by environment (Development, Preview, Production), and a variable set for Production simply is not there in Preview unless you add it. A build that works locally and dies in the cloud is almost always a missing or mis-scoped env var. Secrets never belong in the repo — they go in the platform.</p>
+<p>Beyond the basics, Vercel gives you <strong>custom domains</strong> with automatic TLS, and <strong>edge functions and middleware</strong> that run close to the user for things like auth checks, redirects, and A/B routing before a request ever hits your app. Reach for the edge when latency matters; keep heavy logic in normal server code.</p>
+<ul>
+<li><strong>Drill:</strong> connect a repo and ship a first deploy; inspect the auto-detected build settings</li>
+<li><strong>Drill:</strong> set an env var scoped to Preview vs Production and confirm which build sees it</li>
+<li><strong>Drill:</strong> open a PR and visit its preview URL; promote a build to production</li>
+<li><strong>Drill:</strong> attach a custom domain and verify TLS</li>
+<li><strong>Drill:</strong> write a <code>middleware.ts</code> that redirects or rewrites based on the request</li>
+</ul>
+<h2 id="122-github-actions">12.2 GitHub Actions<a class="headerlink" href="#122-github-actions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: automate build, test, and delivery workflows with GitHub Actions.</em></p>
+<p>GitHub Actions runs YAML <strong>workflows</strong> stored in <code>.github/workflows/</code>. A workflow is a set of <strong>jobs</strong>, each job is a sequence of <strong>steps</strong>, and steps either run shell commands or call a reusable <strong>action</strong> from the marketplace (like <code>actions/checkout</code> or <code>actions/setup-node</code>). The structure is simple once you see it: triggers at the top, jobs below, steps inside each job.</p>
+<p>Workflows fire on <strong>triggers</strong>. The three you will use constantly are <code>push</code>, <code>pull_request</code>, and <code>schedule</code> (cron). Pull-request triggers are what power CI on every proposed change; schedule is for nightly jobs and housekeeping. The common beginner mistake is running the full suite on every event including irrelevant ones, which burns minutes and slows feedback — scope your triggers.</p>
+<p>Two features earn their keep fast. <strong>Secrets management</strong> keeps tokens out of the repo: reference <code>${{ secrets.MY_TOKEN }}</code> and GitHub injects it at runtime, masked in logs. <strong>Caching</strong> (<code>actions/cache</code>, or the cache option in <code>setup-node</code>) reuses your installed dependencies between runs so you are not reinstalling <code>node_modules</code> from scratch every time. <strong>Matrix builds</strong> let one job fan out across several versions or OSes — the same test suite on Node 18 and 20, for example — without duplicating the YAML.</p>
+<ul>
+<li><strong>Drill:</strong> author a workflow triggered on <code>push</code> and <code>pull_request</code></li>
+<li><strong>Drill:</strong> add a step that consumes <code>${{ secrets.TOKEN }}</code> and confirm it is masked in logs</li>
+<li><strong>Drill:</strong> cache dependencies with <code>actions/cache</code> and measure the time saved</li>
+<li><strong>Drill:</strong> define a <code>strategy.matrix</code> across two Node versions</li>
+<li><strong>Drill:</strong> pull a reusable action from the marketplace instead of hand-rolling a step</li>
+</ul>
+<h2 id="123-ci-pipeline">12.3 CI Pipeline<a class="headerlink" href="#123-ci-pipeline" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a continuous integration pipeline that blocks broken code before merge.</em></p>
+<p>Continuous integration means every change is automatically verified before it joins the main line. A solid CI pipeline runs four checks in order: <strong>lint</strong> for style and correctness, <strong>type checking</strong> with the TypeScript compiler, the <strong>test suite</strong>, and a full <strong>build verification</strong> to prove the app actually compiles for production. The curriculum names ESLint as the linter; know that many modern repos — Vets Who Code included — use Biome instead, but the pipeline shape is identical: a lint step, a typecheck step, a test step, a build step.</p>
+<p><strong>Code coverage reporting</strong> tells you how much of your code the tests actually exercise. Wire your test runner to emit a coverage report in CI so you can see gaps and, optionally, fail the build when coverage drops below a threshold. Coverage is a signal, not a scoreboard — chasing 100% is a trap, but a sudden drop is worth a look.</p>
+<p>None of this protects anyone unless the results are enforced. <strong>Status checks</strong> are the pass/fail results each job reports back to the pull request, and <strong>branch protection rules</strong> let you require those checks to pass before merge is allowed. Without branch protection, CI is just advice people ignore under deadline. With it, red means the merge button is disabled — full stop.</p>
+<ul>
+<li><strong>Drill:</strong> add lint, typecheck, test, and build steps as CI jobs</li>
+<li><strong>Drill:</strong> emit a coverage report and read it in the run summary</li>
+<li><strong>Drill:</strong> mark the CI jobs as required status checks</li>
+<li><strong>Drill:</strong> enable branch protection so a red check blocks merge</li>
+</ul>
+<h2 id="124-cd-pipeline">12.4 CD Pipeline<a class="headerlink" href="#124-cd-pipeline" title="Permanent link">&para;</a></h2>
+<p><em>Objective: implement continuous deployment with safe promotion and fast recovery.</em></p>
+<p>Continuous deployment picks up where CI leaves off: once checks are green, the change flows toward production automatically. <strong>Automatic preview deployments</strong> give every PR a live environment for review; <strong>production deployment gates</strong> are the guardrails — required checks, approvals, or manual promotion — that decide when a build is allowed to become the live version. The point is that promotion is deliberate and earned, not accidental.</p>
+<p>Things break anyway, so plan for it. A <strong>rollback strategy</strong> is your answer to "the deploy is bad" — on Vercel that can be as simple as promoting the previous known-good deployment back to production. <strong>Blue-green deployments</strong> take this further: you run two production environments and switch traffic from the old ("blue") to the new ("green") only after the new one is verified, so a bad release is a traffic switch away from reversal instead of a scramble.</p>
+<p><strong>Feature flags</strong> decouple deploying code from releasing a feature — you ship the code dark, then flip it on for some or all users when you are ready, and flip it off instantly if it misbehaves. Finally, none of this is done at deploy time: <strong>post-deployment monitoring</strong> (errors, latency, logs) is how you learn a release is bad before your users tell you. Ship, watch, be ready to reverse.</p>
+<ul>
+<li><strong>Drill:</strong> confirm PRs auto-deploy previews and only default-branch merges hit production</li>
+<li><strong>Drill:</strong> roll back by promoting a prior deployment to production</li>
+<li><strong>Drill:</strong> gate a feature behind a flag and toggle it without redeploying</li>
+<li><strong>Drill:</strong> watch error and latency signals on a fresh deploy and define your reverse trigger</li>
+</ul>
+<h2 id="hands-on-lab-pipeline-setup">Hands-On Lab: Pipeline Setup<a class="headerlink" href="#hands-on-lab-pipeline-setup" title="Permanent link">&para;</a></h2>
+<p><em>Objective: stand up a complete, working CI/CD pipeline for a Next.js application end to end.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A Next.js repo with a real pipeline in place:</p>
+<ul>
+<li>A GitHub Actions workflow in <code>.github/workflows/</code> triggered on <code>push</code> and <code>pull_request</code>.</li>
+<li>Jobs for linting, type checking, and running the test suite — each reporting a status check.</li>
+<li>Automatic Vercel deployments: preview URLs on every PR, production on merge to the default branch.</li>
+<li>Branch protection rules requiring the CI checks to pass before anyone can merge.</li>
+</ul>
+<p>Prove it works by opening a PR that fails a check, watching the merge button lock, fixing it, and watching the same PR go green and deploy.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code production app runs this pipeline shape for real, with two swaps from the generic curriculum: <strong>Biome</strong> does the lint-and-format step instead of ESLint/Prettier, and the project is <strong>npm-only</strong> (<code>yarn</code>/<code>pnpm</code>/<code>bun</code> are blocked), so your <code>setup-node</code> and cache steps must use npm. Everything you build here — real software deployed to a live platform that serves thousands of veterans — is the same discipline that keeps that app shippable on every commit.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-nextjs-testing/" class="btn btn-neutral float-left" title="Testing Fundamentals"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-nextjs-media-analytics/" class="btn btn-neutral float-right" title="Media Management & Analytics">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-nextjs-testing/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-nextjs-media-analytics/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-ai-foundations/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>AI Foundations - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "AI Foundations";
+        var mkdocs_page_input_path = "hashflag-python-ai-foundations.md";
+        var mkdocs_page_url = "/hashflag-python-ai-foundations/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">AI Foundations</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#141-the-ai-hierarchy">14.1 The AI Hierarchy</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#142-learning-paradigms">14.2 Learning Paradigms</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#143-the-transformer-architecture">14.3 The Transformer Architecture</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#144-tokens-and-embeddings">14.4 Tokens and Embeddings</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#145-the-llm-landscape">14.5 The LLM Landscape</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#146-hands-on-lab-token-exploration">14.6 Hands-On Lab: Token Exploration</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">AI Foundations</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="ai-foundations">AI Foundations<a class="headerlink" href="#ai-foundations" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can explain, in plain English, what a large language model actually does under the hood — how it turns text into tokens, why a transformer beats what came before, and which model to reach for on a real job — without leaning on hype.</p>
+</blockquote>
+<p>Everybody is shipping "AI features" right now, and most of the people building them can't tell you what the model is doing. That's a trap. You end up copying prompt snippets off the internet, blowing your API budget on a task a cheaper model would have nailed, and having no idea why the output went sideways. Before you write a single line of AI code, you need the mental models to reason about it.</p>
+<p>This module is the map, not the terrain. No training runs, no fine-tuning yet — just the concepts you'll stand on for everything that follows. Get these right and the rest of the AI track stops feeling like magic and starts feeling like engineering.</p>
+<h2 id="141-the-ai-hierarchy">14.1 The AI Hierarchy<a class="headerlink" href="#141-the-ai-hierarchy" title="Permanent link">&para;</a></h2>
+<p><em>Objective: tell AI, machine learning, deep learning, and LLMs apart instead of using the words interchangeably.</em></p>
+<p>These four terms are nested circles, not synonyms. <strong>Artificial Intelligence</strong> is the broad outer ring — any system that mimics human cognitive functions, including old-school rule engines with zero learning. <strong>Machine Learning</strong> sits inside it: systems that learn patterns from data instead of being hand-coded. <strong>Deep Learning</strong> is a subset of ML built on multi-layered neural networks, and <strong>Large Language Models</strong> are foundation models — deep networks trained on enormous text corpora — that live inside that innermost ring.</p>
+<p>Why this matters on the job: when a stakeholder says "let's add AI," your first job is to figure out which ring they actually need. A regex might solve it. A classic ML classifier might solve it cheaper and faster than an LLM. Reaching for a language model on every problem is the most common and most expensive rookie mistake.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Draw the four nested rings from memory: AI ⊃ ML ⊃ Deep Learning ⊃ LLMs.</li>
+<li>For three real products you use, name which ring their "AI" lives in.</li>
+<li>Explain to a non-technical person why a spam filter is ML but not necessarily deep learning.</li>
+</ul>
+<h2 id="142-learning-paradigms">14.2 Learning Paradigms<a class="headerlink" href="#142-learning-paradigms" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand the different ways an AI system actually learns.</em></p>
+<p>There are four paradigms worth knowing. <strong>Supervised learning</strong> trains on labeled data — inputs paired with correct answers — and is how most classifiers and predictors are built. <strong>Unsupervised learning</strong> finds structure in data with no labels at all, like clustering customers into groups nobody defined in advance. <strong>Reinforcement learning</strong> trains an agent through reward signals, learning by trial and consequence rather than from a labeled answer key.</p>
+<p>The one that trips people up is <strong>in-context learning</strong>. When you drop a few examples into a prompt and the LLM suddenly follows the pattern, no weights are being updated — the model is learning from context at inference time, not from training. Understanding that distinction is what separates "I gave it examples in the prompt" from "I fine-tuned it," and confusing the two leads to a lot of wasted effort.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Sort five example tasks into supervised, unsupervised, or reinforcement learning.</li>
+<li>Write a prompt that uses in-context learning with two or three examples and watch the pattern hold.</li>
+<li>State plainly why in-context learning does not change the model's weights.</li>
+</ul>
+<h2 id="143-the-transformer-architecture">14.3 The Transformer Architecture<a class="headerlink" href="#143-the-transformer-architecture" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand why transformers set off the current wave of AI.</em></p>
+<p>The transformer's breakthrough is <strong>self-attention</strong> — the mechanism that lets the model weigh which other words in the input matter when interpreting each word. That's how it keeps track of "it" referring to something twelve words back. Just as important, transformers <strong>parallelize</strong>: unlike the sequential models before them, they process a whole sequence at once, which maps perfectly onto GPU hardware and makes training at scale actually feasible.</p>
+<p>Two more ideas ride on top. <strong>Scaling laws</strong> are the empirical finding that more compute and data reliably buy better performance — the engine behind the model size arms race. And <strong>transfer learning</strong> is the payoff: pre-train one massive foundation model, then adapt it to many downstream tasks instead of training from scratch every time. You don't need to derive the math, but you should be able to say why "attention plus parallelism plus scale" changed everything.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Explain self-attention using one sentence with an ambiguous pronoun.</li>
+<li>Describe why parallelization was the practical unlock, not just a nice-to-have.</li>
+<li>State the scaling-law relationship and what transfer learning saves you.</li>
+</ul>
+<h2 id="144-tokens-and-embeddings">14.4 Tokens and Embeddings<a class="headerlink" href="#144-tokens-and-embeddings" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand how an LLM ingests and represents text.</em></p>
+<p>Models don't read words — they read tokens. <strong>Tokenization</strong> chops text into chunks (often sub-word pieces) and maps each to a numerical ID. Those IDs become <strong>embeddings</strong>: dense vectors where distance encodes meaning, so "king" and "queen" land near each other in the space. This is the layer where language becomes math.</p>
+<p>Two practical limits fall out of this. The <strong>context window</strong> is the maximum number of tokens a model can hold at once — prompt plus response — and blowing past it is a real failure mode you'll hit constantly. And <strong>token economics</strong> is where the money is: APIs bill per token, so a bloated prompt or a chatty system message costs real dollars at scale. Learning to think in tokens instead of characters is what keeps a feature under budget.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Run text through a tokenizer and see how words split into tokens.</li>
+<li>Find a case where a common word is one token and a rare word is several.</li>
+<li>Estimate the token count of a prompt before sending it, then check your guess.</li>
+</ul>
+<h2 id="145-the-llm-landscape">14.5 The LLM Landscape<a class="headerlink" href="#145-the-llm-landscape" title="Permanent link">&para;</a></h2>
+<p><em>Objective: navigate the ecosystem of available models and pick the right one.</em></p>
+<p>The field is not one model, it's a market. <strong>OpenAI</strong> ships the GPT-4 family, including GPT-4 Turbo. <strong>Anthropic</strong> builds the Claude 3 family. <strong>Google</strong> offers Gemini 1.5 Pro and the lighter, faster Flash. And the <strong>open-source</strong> camp — Llama, Mistral — lets you self-host and control your own weights instead of renting an API.</p>
+<p>The skill isn't memorizing spec sheets, it's matching model to job. A cheap, fast model handles high-volume classification and simple extraction; a top-tier model earns its cost on hard reasoning, long-context work, or anything user-facing where quality shows. Open-source wins when data can't leave your servers or when per-call API costs won't scale. Defaulting to the biggest, most expensive model for everything is the same mistake as 14.1, just one layer up.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Match three task types (bulk tagging, legal summarization, on-prem chat) to a sensible model tier.</li>
+<li>List one concrete reason to choose open-source over a hosted API.</li>
+<li>Explain the cost-versus-quality trade between a Flash-class and a frontier model.</li>
+</ul>
+<h2 id="146-hands-on-lab-token-exploration">14.6 Hands-On Lab: Token Exploration<a class="headerlink" href="#146-hands-on-lab-token-exploration" title="Permanent link">&para;</a></h2>
+<p><em>Objective: explore tokenization, context limits, and cost empirically instead of taking them on faith.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A small Python script that makes the abstract concrete. Use <code>tiktoken</code> to tokenize several strings and print both the token IDs and the human-readable pieces, so you can see exactly where words split. Feed it a few different content types — plain English, code, JSON, and text with emoji — and compare how many tokens each burns per character. Push a deliberately oversized input toward a model's context-window limit and observe what happens as you approach it. Finally, take a published per-token price and calculate the real dollar cost of a handful of sample prompts, so "token economics" stops being a phrase and becomes a number you can defend in a planning meeting.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>When you bring an AI feature into the Vets Who Code app, remember it currently runs the Next.js <strong>Pages Router</strong>, so model calls belong in an API handler under <code>src/pages/api/</code> — never in the browser, where your API key would be exposed. If a page needs model output at load time, fetch it server-side in <code>getServerSideProps</code> (or <code>getStaticProps</code> for content that can be precomputed) rather than reaching for App Router route handlers or Server Components. The token-cost thinking from this lab is exactly what keeps such an endpoint from quietly becoming the most expensive line item in the app.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-nextjs-fullstack-ai/" class="btn btn-neutral float-left" title="Full-Stack AI Integration"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-fastapi/" class="btn btn-neutral float-right" title="FastAPI — Production AI APIs">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-nextjs-fullstack-ai/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-fastapi/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

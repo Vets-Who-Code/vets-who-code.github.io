@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-nextjs-testing/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Testing Fundamentals - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Testing Fundamentals";
+        var mkdocs_page_input_path = "hashflag-nextjs-testing.md";
+        var mkdocs_page_url = "/hashflag-nextjs-testing/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Testing Fundamentals</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#111-testing-philosophy">11.1 Testing Philosophy</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#112-unit-testing-with-jest">11.2 Unit Testing with Jest</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#113-react-component-testing">11.3 React Component Testing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#114-integration-testing">11.4 Integration Testing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#115-end-to-end-testing-with-playwright">11.5 End-to-End Testing with Playwright</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#116-hands-on-lab-test-suite">11.6 Hands-On Lab: Test Suite</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Next.js</li>
+      <li class="breadcrumb-item active">Testing Fundamentals</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="testing-fundamentals">Testing Fundamentals<a class="headerlink" href="#testing-fundamentals" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can prove a Next.js feature works before anyone else touches it — unit, component, and end-to-end — and wire those tests into CI so nothing merges broken.</p>
+</blockquote>
+<p>Untested code is broken code you haven't caught yet. When you ship to a platform serving thousands of veterans, "it worked on my machine" is not a status report. Tests are how you move fast without lying to yourself about whether the thing still works.</p>
+<p>Testing is not overhead you add at the end. It's the tool that lets you refactor, upgrade a dependency, or hand code to a teammate without holding your breath. This module takes you from writing your first assertion to running a full suite in continuous integration.</p>
+<h2 id="111-testing-philosophy">11.1 Testing Philosophy<a class="headerlink" href="#111-testing-philosophy" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand why you test and what is actually worth testing.</em></p>
+<p>The testing pyramid tells you where to spend effort. Many fast <strong>unit</strong> tests at the base, fewer <strong>integration</strong> tests in the middle, a handful of slow <strong>E2E</strong> tests at the top. Invert that pyramid — all E2E, no units — and your suite gets slow, flaky, and expensive to keep green.</p>
+<p><strong>Test-driven development (TDD)</strong> flips the order: write the failing test first, then the code that makes it pass. It forces you to define "done" before you start. You won't do it for everything, but for a tricky function or a bug fix it's the cleanest way to work.</p>
+<p>The trap for self-taught engineers is worshipping <strong>code coverage</strong>. A hundred percent coverage means every line ran during tests, not that the behavior is correct. Chasing the number leads to tests that assert nothing. Spend your budget on <strong>testing economics</strong> — test the logic that breaks in painful ways, skip the trivial getters. And treat <strong>flaky tests</strong> (pass sometimes, fail sometimes) as bugs: usually a timing race or shared state leaking between tests. A flaky suite is worse than no suite because people stop trusting it.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Sketch the testing pyramid and label where <code>unit</code>, <code>integration</code>, and <code>E2E</code> tests live.</li>
+<li>Do one feature TDD-style: red, green, refactor.</li>
+<li>Read a coverage report and name two lines that are covered but untested in behavior.</li>
+<li>Identify one flaky test cause: shared state, timing, or test-order dependence.</li>
+</ul>
+<h2 id="112-unit-testing-with-jest">11.2 Unit Testing with Jest<a class="headerlink" href="#112-unit-testing-with-jest" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write effective unit tests for JavaScript and TypeScript.</em></p>
+<p><strong>Jest</strong> is the runner. It finds your test files, executes them, and reports pass/fail. Once configured, you write tests with <code>describe</code> to group, <code>it</code> (or <code>test</code>) to name a case, and <code>expect</code> to assert. That structure reads like a sentence: describe the thing, state what it should do, expect a result.</p>
+<p><strong>Matchers</strong> are the verbs of <code>expect</code>. Use <code>toBe</code> for primitives (strict equality), <code>toEqual</code> for deep object/array comparison, and <code>toThrow</code> for functions that should error. Picking <code>toBe</code> on an object is a classic early mistake — it compares references, not contents, so two identical objects fail.</p>
+<p>Real code has setup. <code>beforeEach</code> and <code>afterEach</code> run before and after every test to build fixtures and clean them up, so tests don't bleed into each other. When a function depends on something you don't want to actually run — a network call, a clock, a module — <strong>mock</strong> it. <code>jest.fn()</code> makes a fake function you can inspect; <code>jest.mock()</code> replaces a whole module. For <strong>async code</strong>, <code>await</code> the promise inside your test and assert on the result, or your test will pass before the work finishes.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Configure Jest and run a single file with <code>jest path/to/file</code>.</li>
+<li>Write a <code>describe</code>/<code>it</code>/<code>expect</code> block for a pure function.</li>
+<li>Use <code>toBe</code>, <code>toEqual</code>, and <code>toThrow</code> each at least once.</li>
+<li>Reset state between tests with <code>beforeEach</code> / <code>afterEach</code>.</li>
+<li>Fake a dependency with <code>jest.fn()</code> and a module with <code>jest.mock()</code>.</li>
+<li>Test an <code>async</code> function by awaiting its resolved value.</li>
+</ul>
+<h2 id="113-react-component-testing">11.3 React Component Testing<a class="headerlink" href="#113-react-component-testing" title="Permanent link">&para;</a></h2>
+<p><em>Objective: test React components the way a user actually uses them.</em></p>
+<p><strong>React Testing Library (RTL)</strong> has one core idea: test behavior, not implementation. Don't reach into component internals or state — render the component and interact with it the way a user would. That way your tests survive refactors and only break when the user-visible behavior breaks.</p>
+<p>You <code>render</code> a component into a virtual DOM, then <strong>query</strong> for elements. The three query families matter: <code>getBy*</code> throws if the element is missing (use when it should be there now), <code>queryBy*</code> returns null instead of throwing (use to assert absence), and <code>findBy*</code> returns a promise (use for elements that appear after an async update). Mixing these up causes half of all confusing RTL failures.</p>
+<p>Drive <strong>user interactions</strong> with <code>click</code>, <code>type</code>, and <code>select</code> from <code>@testing-library/user-event</code>, then assert on what the user would see. You can test custom <strong>hooks</strong> in isolation with <code>renderHook</code>. <strong>Snapshot testing</strong> captures rendered output and flags any change — useful for stable markup, but a liability when overused, because a giant auto-updated snapshot asserts nothing and everyone just blesses the diff.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li><code>render</code> a component and query it with <code>getByRole</code> / <code>getByText</code>.</li>
+<li>Choose correctly between <code>getBy</code>, <code>queryBy</code>, and <code>findBy</code>.</li>
+<li>Simulate <code>click</code>, <code>type</code>, and <code>select</code> with <code>user-event</code>.</li>
+<li>Test a custom hook with <code>renderHook</code>.</li>
+<li>Add one snapshot test and justify why that component deserves one.</li>
+</ul>
+<h2 id="114-integration-testing">11.4 Integration Testing<a class="headerlink" href="#114-integration-testing" title="Permanent link">&para;</a></h2>
+<p><em>Objective: test how pieces work together — components, data, and auth.</em></p>
+<p>Unit tests prove functions work alone. Integration tests prove they work together: a form that hits an <strong>API route</strong>, a handler that reads the database, a flow that depends on who's logged in. This is where real bugs hide, because the seams between parts are where assumptions collide.</p>
+<p>The curriculum teaches App Router <strong>Server Actions</strong> and route handlers. Learn them — they're a valuable modern skill. Just know that when you bring this back to the VWC app, the app currently runs the <strong>Pages Router</strong>, so the thing you're integration-testing is a handler in <code>src/pages/api/</code> and server data comes from <code>getServerSideProps</code> / <code>getStaticProps</code>, not Server Components or Server Actions. The testing shape is the same: call the handler, assert on the response and side effects.</p>
+<p><strong>Database testing</strong> needs discipline. Use a test database, not production, and reset state between runs. <strong>Fixtures and factories</strong> give you consistent, readable test data instead of hand-built objects scattered everywhere. For <strong>authenticated flows</strong>, seed a session or mock the auth guard so you can test both the allowed and forbidden paths.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Test an API handler in <code>src/pages/api/</code> by invoking it and asserting the response.</li>
+<li>Translate an App Router route handler mentally to its Pages Router equivalent.</li>
+<li>Reset the database between tests against a dedicated test DB.</li>
+<li>Build a factory that produces a valid record with sane defaults.</li>
+<li>Test one authenticated flow: allowed for a role, blocked without it.</li>
+</ul>
+<h2 id="115-end-to-end-testing-with-playwright">11.5 End-to-End Testing with Playwright<a class="headerlink" href="#115-end-to-end-testing-with-playwright" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write E2E tests that catch real regressions without going flaky.</em></p>
+<p><strong>Playwright</strong> drives a real browser through a real app — the closest thing to a user clicking around. These tests are your last line of defense before production, and also your slowest and most fragile, so you keep them few and focused on critical paths.</p>
+<p>Structure them with the <strong>Page Object Model</strong>: wrap each page's selectors and actions in a class, so when the UI changes you fix one file instead of fifty tests. Prefer <strong>locators</strong> built on roles and accessible text over brittle CSS or XPath — they survive redesigns and double as an accessibility check. Playwright's <strong>assertions</strong> auto-wait for the condition, which kills a whole category of timing flakiness you'd hit with manual sleeps.</p>
+<p>Beyond clicks, Playwright does <strong>visual regression testing</strong> (screenshot diffs that catch unintended layout changes) and runs tests in <strong>parallel</strong> across workers to keep the suite fast. The payoff lands in <strong>CI/CD</strong>: wire the suite into your pipeline so every pull request runs it, and broken user flows get blocked before merge instead of discovered by a veteran mid-signup.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Set up Playwright and run <code>npx playwright test</code>.</li>
+<li>Write a Page Object for one screen and use it in a test.</li>
+<li>Prefer <code>getByRole</code> / <code>getByText</code> locators over raw CSS selectors.</li>
+<li>Use auto-waiting assertions like <code>expect(locator).toBeVisible()</code>.</li>
+<li>Add one visual regression snapshot and run the suite in parallel.</li>
+<li>Run the E2E suite in CI on every pull request.</li>
+</ul>
+<h2 id="116-hands-on-lab-test-suite">11.6 Hands-On Lab: Test Suite<a class="headerlink" href="#116-hands-on-lab-test-suite" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a comprehensive test suite for a Next.js feature, unit through E2E, running in CI.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A layered test suite for one real feature:</p>
+<ul>
+<li>Unit tests with Jest for the feature's utility functions, covering the tricky branches and edge cases.</li>
+<li>Component tests with React Testing Library that render the UI and drive it through real user interactions.</li>
+<li>End-to-end tests with Playwright that walk the full user flow in a browser.</li>
+<li>A CI job that runs all three on every pull request, so nothing merges red.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The VWC app already tests exactly this way: Jest plus React Testing Library for units and components, Playwright for end-to-end. Remember the app runs the <strong>Pages Router</strong>, so your integration tests target handlers in <code>src/pages/api/</code> and data loaders like <code>getServerSideProps</code> — not App Router route handlers or Server Actions. Use the shared Prisma singleton in tests too; never <code>new PrismaClient()</code> per file.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-nextjs-app-dev/" class="btn btn-neutral float-left" title="Next.js Application Development"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-nextjs-deployment/" class="btn btn-neutral float-right" title="Deployment & CI/CD">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-nextjs-app-dev/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-nextjs-deployment/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

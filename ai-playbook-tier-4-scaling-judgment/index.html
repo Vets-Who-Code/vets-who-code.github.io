@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/ai-playbook-tier-4-scaling-judgment/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tier IV — Scaling Judgment - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tier IV \u2014 Scaling Judgment";
+        var mkdocs_page_input_path = "ai-playbook-tier-4-scaling-judgment.md";
+        var mkdocs_page_url = "/ai-playbook-tier-4-scaling-judgment/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tier IV — Scaling Judgment</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#l6-composition">L6 — Composition</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#what-youre-actually-learning">What you're actually learning</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#concepts-to-master">Concepts to master</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#clear-it-when">Clear it when</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#where-people-get-stuck">Where people get stuck</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#l7-the-inversion">L7 — The Inversion</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#what-youre-actually-learning_1">What you're actually learning</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#concepts-to-master_1">Concepts to master</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#clear-it-when_1">Clear it when</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#where-people-get-stuck_1">Where people get stuck</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">AI Engineering</li>
+      <li class="breadcrumb-item active">Tier IV — Scaling Judgment</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tier-iv-scaling-judgment">Tier IV — Scaling Judgment<a class="headerlink" href="#tier-iv-scaling-judgment" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you compose agents deliberately, and you start from the spec instead of the code.</p>
+</blockquote>
+<h2 id="l6-composition">L6 — Composition<a class="headerlink" href="#l6-composition" title="Permanent link">&para;</a></h2>
+<p><strong>CORE</strong> — <em>You compose agents — deliberately, not reflexively.</em></p>
+<blockquote>
+<p>There is really <strong>one primitive</strong> — the agent — and three ways it elaborates: a thing <strong>below</strong> it (skills), a <strong>role</strong> it plays (subagent), and a <strong>specialization</strong> of it (orchestrator). They stack at different altitudes, and the discipline of this rung is <strong>restraint</strong>: composing only what the task earns. The trap of the current moment is multi-agent architecture as <code>premature optimization</code>.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ORCHESTRATOR</strong></td>
+<td>An agent whose action space is <strong>other agents</strong>. Loop: decompose → dispatch → collect → synthesize → done.</td>
+</tr>
+<tr>
+<td><strong>SUBAGENT</strong></td>
+<td>The agent in the <strong>child position</strong> — own window, own loop, returns a distilled result. A tool from the outside.</td>
+</tr>
+<tr>
+<td><strong>AGENT</strong></td>
+<td><strong>The base unit</strong> — model + harness + loop. The smallest thing that can pursue a goal on its own.</td>
+</tr>
+<tr>
+<td><strong>SKILLS / TOOLS</strong></td>
+<td>Capability packages loaded on demand — <strong>no loop of their own</strong>. Below the agent, like libraries to a program.</td>
+</tr>
+</tbody>
+</table>
+<p><em>One primitive (the agent). Below it: skills. A role it plays: subagent. A specialization: orchestrator. Earn each layer.</em></p>
+<h3 id="what-youre-actually-learning">What you're actually learning<a class="headerlink" href="#what-youre-actually-learning" title="Permanent link">&para;</a></h3>
+<p><strong>Skills — capability packaging</strong>, below the agent: instructions plus optional scripts and resources, bundled and loaded on demand, with <strong>no loop of their own</strong> — inert until invoked. Skills are to agents what libraries are to programs, and a skill definition is itself a <strong>spec at the capability grain</strong> (SDD, one level down). Progressive disclosure — load the capability only when relevant — protects context.</p>
+<p><strong>Subagents — the agent in the child position</strong>, a role rather than a new type: its own context window, its own loop, returning a <strong>distilled</strong> result to its caller. From the parent it looks like a tool; inside it's a full agent. The real reason it exists is usually <strong>context isolation</strong> — delegate so the parent's window stays clean and gets back a compressed answer — which is why so much "multi-agent architecture" is really <strong>context architecture</strong>, a direct callback to L3. The second reason is <strong>parallelism</strong>: fan out independent subtasks.</p>
+<p><strong>Orchestrators — an agent whose action space is other agents</strong>, a specialization whose loop is decompose → dispatch → collect → synthesize → decide-done, sitting at the top of the coordination layer. And <strong>termination goes fractal</strong>: every composed agent (except skills, which don't loop) must know when <em>it's</em> done, and the orchestrator faces the harder nested version — <strong>when is the collective done?</strong> That's L2's problem raised a level, and it's where multi-agent systems actually break.</p>
+<h3 id="concepts-to-master">Concepts to master<a class="headerlink" href="#concepts-to-master" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Skills</strong> — loaded-on-demand capability packages with no loop.</li>
+<li><strong>Progressive disclosure</strong> — load capability only when relevant.</li>
+<li><strong>Subagent</strong> — agent in child position; own window/loop; <code>distilled return</code>.</li>
+<li><strong>Multi-agent as context architecture</strong> — isolation + parallelism.</li>
+<li><strong>Orchestrator</strong> — decompose / dispatch / collect / synthesize.</li>
+<li><strong>Fractal termination</strong> — per-agent <em>and</em> collective done-ness.</li>
+<li><strong>Earned-complexity discipline</strong> — justify every layer in one sentence.</li>
+<li><strong>Result contracts</strong> — the schema a subagent returns to its caller.</li>
+<li><strong>Failure isolation</strong> — a dead subagent must not kill the run.</li>
+<li><strong>Shared vs. isolated memory</strong> — what state crosses agent boundaries.</li>
+<li><strong>Cost of coordination</strong> — every hop adds latency, tokens, failure surface.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">What you build</p>
+<p>Take a system that's grown unwieldy and: <strong>(1)</strong> extract one bloated capability into a reusable <strong>skill</strong>; <strong>(2)</strong> isolate a context-heavy subtask into a <strong>subagent</strong> that returns a compressed result; <strong>(3)</strong> add an <strong>orchestrator</strong> only if the task genuinely decomposes into independent parts — and if it doesn't, deliberately don't. Then <strong>remove at least one layer</strong> that isn't earning its place.</p>
+</div>
+<h3 id="clear-it-when">Clear it when<a class="headerlink" href="#clear-it-when" title="Permanent link">&para;</a></h3>
+<ul>
+<li>☐ You can justify every added layer in one sentence — packaging, isolation/parallelism, or genuine decomposition.</li>
+<li>☐ You've <strong>removed</strong> a layer that wasn't pulling its weight.</li>
+<li>☐ Your orchestrator has a real answer to "<strong>when is the collective done?</strong>"</li>
+<li>☐ You can explain why a given task got a single loop instead of a swarm.</li>
+</ul>
+<h3 id="where-people-get-stuck">Where people get stuck<a class="headerlink" href="#where-people-get-stuck" title="Permanent link">&para;</a></h3>
+<ul>
+<li>✗ <strong>A subagent swarm under an orchestrator</strong> where one loop would have shipped.</li>
+<li>✗ <strong>Multi-agent as a capability story</strong> when it's really a context story.</li>
+<li>✗ <strong>No collective-termination logic</strong> — the orchestrator that never cleanly finishes.</li>
+<li>✗ <strong>Skills, subagents, and tools conflated</strong> instead of placed at their altitudes.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Connects</p>
+<p><em>This spans the full height of the harness — skills at its floor, orchestrator at the top of coordination. It's the last thing before the inversion: once you can build </em><em>and compose</em><em> one solid, measured agent, you're ready to stop climbing and work from the spec.</em></p>
+</div>
+<h2 id="l7-the-inversion">L7 — The Inversion<a class="headerlink" href="#l7-the-inversion" title="Permanent link">&para;</a></h2>
+<p><strong>EXPERT</strong> — <em>Expert. You don't climb the ladder anymore — you start at the top and drive down.</em></p>
+<blockquote>
+<p>Every rung so far was <strong>bottom-up</strong>: assemble primitives because you don't yet know what's buildable. Expertise is the <strong>inversion</strong> — you start from intent, from a spec, and drive downward, because the primitives are now internalized. The whole playbook exists to be climbed once and then <strong>run in reverse</strong>. Spec-driven development is the governance that makes it possible; <code>evals-first</code> is how you think.</p>
+</blockquote>
+<pre><code class="language-text">SPEC → BUILD EVAL → SHIP → OBSERVE → REVISE ↻
+</code></pre>
+<p><em><strong>The outer loop.</strong> The spec (gold) is the single source of truth feeding BUILD and EVAL alike; production signal flows back to revise it.</em></p>
+<h3 id="what-youre-actually-learning_1">What you're actually learning<a class="headerlink" href="#what-youre-actually-learning_1" title="Permanent link">&para;</a></h3>
+<p><strong>Spec-driven development as governance</strong>: the spec is a single durable artifact — behavior contracts, acceptance criteria, success metrics, constraint budget — that drives <strong>both</strong> the implementation and the evals. The same document your build follows is the document your eval suite derives from, and that shared source of truth is what makes the system verifiable.</p>
+<p><strong>The outer lifecycle loop</strong>: spec → build → eval → ship → observe → revise spec → … — the slow loop that wraps everything. Inside it sits the fast <strong>inner dev loop</strong> (prompt/harness iteration, dozens of times a day), and inside <em>that</em>, at runtime, the <strong>agent loop from L2</strong>. Three loops at three timescales; SDD governs the outer one. <strong>Evals-first thinking</strong> is the L5 skill promoted to a default stance — you specify the test of "done" before you build.</p>
+<p>And <strong>the inversion itself</strong>: why beginners must go bottom-up (they don't yet know the shape of the buildable) and why experts go top-down (intent → governed build). Being able to hand a spec to another engineer — or to an agent — and get the intended system back is the mark of the level. Finally, <strong>revising the spec from production signal</strong>: the observability from L5 feeds spec revision, closing the outer loop without breaking it.</p>
+<h3 id="concepts-to-master_1">Concepts to master<a class="headerlink" href="#concepts-to-master_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Spec as single source of truth</strong> — for build <em>and</em> eval.</li>
+<li><strong>Contracts + criteria + budgets</strong> — the anatomy of a spec.</li>
+<li><strong>Three nested loops</strong> — <code>runtime / dev / lifecycle</code> and their timescales.</li>
+<li><strong>Evals-first</strong> — specify "done" before building.</li>
+<li><strong>Spec-driven delegation</strong> — to humans and to agents.</li>
+<li><strong>Closing the outer loop</strong> — revise from production signal.</li>
+<li><strong>Executable acceptance criteria</strong> — criteria that <em>are</em> evals.</li>
+<li><strong>Constraint budget</strong> — latency, cost, and safety as first-class spec terms.</li>
+<li><strong>Versioned artifacts</strong> — prompt, model, and data pinned like code.</li>
+<li><strong>Spec change log</strong> — every revision traceable to a signal.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">What you build</p>
+<p>Run a real feature <strong>spec-first</strong>. Write the behavior contract, acceptance criteria, and eval targets <strong>before</strong> any implementation. Let the spec drive both the build and the eval suite. Ship it, observe it in production, and <strong>revise the spec from the signal</strong> — one full turn of the outer loop, deliberately.</p>
+</div>
+<h3 id="clear-it-when_1">Clear it when<a class="headerlink" href="#clear-it-when_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>☐ You start from a <strong>spec, not a prompt</strong>.</li>
+<li>☐ Your evals <strong>derive from</strong> your spec.</li>
+<li>☐ You can hand the spec to another engineer or an agent and get the intended system back.</li>
+<li>☐ You revise the spec from production signal without breaking the loop.</li>
+</ul>
+<h3 id="where-people-get-stuck_1">Where people get stuck<a class="headerlink" href="#where-people-get-stuck_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>✗ <strong>Staying a builder</strong> — starting from code forever, never inverting.</li>
+<li>✗ <strong>A spec that governs the build but not the evals</strong> (or vice versa) — the two drift.</li>
+<li>✗ <strong>The spec as a one-time document</strong> instead of the thing you revise each cycle.</li>
+<li>✗ <strong>Skipping the spec entirely</strong> — the one thing that makes the loop closeable.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Connects</p>
+<p><em>Phase 0, wrapping the entire outer loop — the discipline that governs every rung below it. This is the destination the whole ladder was built to reach: the point where you no longer think in rungs, only in </em><em>specs and loops</em><em>.</em></p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../ai-playbook-tier-3-making-it-real/" class="btn btn-neutral float-left" title="Tier III — Making It Real"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../ai-playbook-software-engineering/" class="btn btn-neutral float-right" title="Still Software Engineering">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../ai-playbook-tier-3-making-it-real/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../ai-playbook-software-engineering/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

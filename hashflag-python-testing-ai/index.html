@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-testing-ai/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Testing AI Systems - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Testing AI Systems";
+        var mkdocs_page_input_path = "hashflag-python-testing-ai.md";
+        var mkdocs_page_url = "/hashflag-python-testing-ai/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Testing AI Systems</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#221-python-testing">22.1 Python Testing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#222-api-testing">22.2 API Testing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#223-load-testing-with-k6">22.3 Load Testing with K6</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#224-llm-output-evaluation">22.4 LLM Output Evaluation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-test-suite">Hands-On Lab: Test Suite</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">Testing AI Systems</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="testing-ai-systems">Testing AI Systems<a class="headerlink" href="#testing-ai-systems" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can prove an AI feature works before it ships — unit tests on the Python, contract tests on the API, load tests under real traffic, and an evaluation harness that catches a model quietly going stupid.</p>
+</blockquote>
+<p>Testing normal code is a solved problem: same input, same output, assert and move on. AI systems break that contract. A model returns different words every call, an upstream API times out, a prompt that worked last week starts hallucinating after a version bump. You cannot eyeball your way out of that at scale, and you cannot ship it to thousands of veterans on a hope.</p>
+<p>This module builds the full ladder — from the fast unit test that runs on every commit to the evaluation suite that scores whether the model's answers are actually good. The goal is confidence you can defend, not a green checkmark you crossed your fingers for.</p>
+<h2 id="221-python-testing">22.1 Python Testing<a class="headerlink" href="#221-python-testing" title="Permanent link">&para;</a></h2>
+<p><em>Objective: test Python AI code effectively, including the parts that talk to models and networks.</em></p>
+<p><code>pytest</code> is the standard runner. You configure it once in <code>pyproject.toml</code> or <code>pytest.ini</code> — test discovery paths, markers, and default flags — so the whole team runs the suite the same way. Fixtures are <code>pytest</code>'s best idea: a function decorated with <code>@pytest.fixture</code> builds a piece of setup (a client, a temp database, a fake payload) once and hands it to any test that names it as an argument. Factories go a step further, generating fresh test objects on demand so tests don't fight over shared state.</p>
+<p>The part that trips up self-taught engineers is the network. Your tests must never call the real OpenAI or Anthropic API — it's slow, it costs money, and it's non-deterministic, which means your suite goes red for reasons that have nothing to do with your code. Mock the boundary: patch the client with <code>unittest.mock</code> or <code>monkeypatch</code> and return a canned response. You're testing <em>your</em> logic around the model, not the model itself.</p>
+<p>AI code is heavily async, so you'll reach for <code>pytest-asyncio</code> and mark coroutine tests with <code>@pytest.mark.asyncio</code>. Finally, run coverage (<code>pytest --cov</code>) to see which branches never execute — but treat the number as a map of untested risk, not a score to game. Ninety percent coverage of the happy path still ships the error handler that crashes in production.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Configure <code>pytest</code> in <code>pyproject.toml</code> with markers and <code>testpaths</code>.</li>
+<li>Write a <code>@pytest.fixture</code> and a small factory that builds test objects.</li>
+<li>Mock an external API call with <code>monkeypatch</code> / <code>unittest.mock</code> so no real request fires.</li>
+<li>Test an <code>async</code> function with <code>pytest-asyncio</code> and <code>@pytest.mark.asyncio</code>.</li>
+<li>Generate a coverage report with <code>pytest --cov</code> and read the missed lines.</li>
+</ul>
+<h2 id="222-api-testing">22.2 API Testing<a class="headerlink" href="#222-api-testing" title="Permanent link">&para;</a></h2>
+<p><em>Objective: test FastAPI endpoints comprehensively, from a plain GET to a streamed token feed.</em></p>
+<p>FastAPI ships <code>TestClient</code>, a wrapper around your app that lets you fire requests in-process — no server, no ports, milliseconds per call. You assert on status codes, JSON bodies, and headers exactly as a real client would see them. This is where you lock down contracts: the shape of a response, the error you return on bad input, the 401 on a missing token.</p>
+<p>Streaming endpoints need special handling. An LLM endpoint often returns Server-Sent Events or a chunked stream, so you test it by iterating the response and asserting the sequence of chunks arrives correctly and terminates cleanly. Authentication is its own test surface: prove that a valid token gets through, an expired or missing one gets rejected, and a user can't reach data they don't own.</p>
+<p>Integration tests wire several pieces together — endpoint, business logic, a test database — to catch the bugs that unit tests miss because they mocked everything. The common mistake is stopping at unit tests and assuming the seams hold. They don't. The bug is almost always in the wiring.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Hit an endpoint with <code>TestClient</code> and assert status, JSON, and headers.</li>
+<li>Iterate a streaming response and assert the chunk sequence and clean close.</li>
+<li>Test the auth path: valid token passes, missing/expired token returns 401.</li>
+<li>Write one integration test spanning endpoint → logic → test database.</li>
+</ul>
+<h2 id="223-load-testing-with-k6">22.3 Load Testing with K6<a class="headerlink" href="#223-load-testing-with-k6" title="Permanent link">&para;</a></h2>
+<p><em>Objective: verify the system holds up under realistic and peak traffic.</em></p>
+<p>Functional tests prove one request works. Load tests prove a thousand concurrent requests work. K6 is a load-testing tool where you write scenarios in JavaScript: a <code>default</code> function is the work each virtual user performs, and the exported <code>options</code> object defines how many virtual users (VUs) run and for how long. Scenarios let you model different traffic shapes — a steady ramp, a sudden spike, a soak test that runs for an hour.</p>
+<p>The teeth of a K6 test are <code>checks</code> and <code>thresholds</code>. Checks are per-request assertions (status is 200, body isn't empty). Thresholds are pass/fail gates on aggregate metrics — for example, 95th-percentile latency must stay under 500ms, error rate under one percent. If a threshold is breached, K6 exits non-zero, which is exactly what you want so the run fails a pipeline instead of quietly logging a warning.</p>
+<p>Streaming endpoints matter here too: a model that responds fine for one user can fall over when fifty are streaming tokens at once, because each open connection holds resources. Wire the whole thing into CI so a performance regression is caught on a pull request, not by a veteran watching a spinner in production.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a K6 script with a <code>default</code> function and an <code>options</code> block.</li>
+<li>Set <code>stages</code> to ramp virtual users and define a load scenario.</li>
+<li>Add <code>check()</code> assertions and a <code>thresholds</code> gate on p95 latency and error rate.</li>
+<li>Load-test a streaming endpoint under concurrent VUs.</li>
+<li>Run K6 in CI so a breached threshold fails the build.</li>
+</ul>
+<h2 id="224-llm-output-evaluation">22.4 LLM Output Evaluation<a class="headerlink" href="#224-llm-output-evaluation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: evaluate AI-generated content systematically instead of by vibes.</em></p>
+<p>This is the part that has no equivalent in normal software. The endpoint returned 200 and valid JSON — but was the answer <em>correct</em>? <em>Relevant</em>? <em>Made up?</em> Evaluation frameworks give you structure for asking those questions repeatably. You build a dataset of inputs with known-good expectations and score every model output against it, so a prompt change or model upgrade gets measured, not guessed.</p>
+<p>Three axes carry most of the weight. Factuality checking asks whether the claims in the output are true and grounded in the source material — critical for anything retrieval-backed, where hallucination is the failure mode that erodes trust fastest. Relevance scoring asks whether the answer actually addressed what was asked. Both can be automated, often using a second LLM as a judge, but automation has blind spots.</p>
+<p>That's why human evaluation stays in the loop: a person rating a sample of outputs catches the subtle wrongness a scoring rubric misses. The mature setup is an automated evaluation pipeline that runs on every meaningful change and flags regressions, with humans spot-checking the edges. The mistake is treating one good demo as proof — a model that answered five questions well can still fail the sixth in a way that matters.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Stand up an evaluation framework with a labeled input/expected dataset.</li>
+<li>Write a factuality check that verifies claims against source material.</li>
+<li>Score output relevance against the original query.</li>
+<li>Run a human evaluation pass on a sampled batch and record ratings.</li>
+<li>Automate the eval as a pipeline that flags regressions on each change.</li>
+</ul>
+<h2 id="hands-on-lab-test-suite">Hands-On Lab: Test Suite<a class="headerlink" href="#hands-on-lab-test-suite" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a comprehensive, layered test suite for a real AI application.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A complete test suite for an AI feature, covering every layer of the ladder:</p>
+<ul>
+<li><strong>Unit tests</strong> for the AI components — mocked model calls, async paths, and coverage reporting, so the Python logic is provably correct without touching a real API.</li>
+<li><strong>Integration tests</strong> for the pipeline — endpoint through business logic to a test database — proving the seams hold.</li>
+<li><strong>K6 load tests</strong> with thresholds on latency and error rate, including a streaming endpoint under concurrent virtual users, wired to fail on regression.</li>
+<li><strong>An LLM evaluation suite</strong> scoring factuality and relevance against a labeled dataset, runnable on demand so a prompt or model change gets measured before it ships.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app already runs this discipline on its own stack: Jest with React Testing Library for units and Playwright for end-to-end flows. The layering you learn here maps straight across — a Jest unit test mocks its boundaries exactly like a mocked model call, and a Playwright run is the browser-level cousin of a K6 scenario. Note that API tests target <code>src/pages/api/</code> handlers (the app runs the Pages Router, not the App Router), and server-side data paths are exercised through <code>getServerSideProps</code> / <code>getStaticProps</code> rather than server components.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-agents/" class="btn btn-neutral float-left" title="AI Agents & Workflows"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-llmops/" class="btn btn-neutral float-right" title="LLMOps & Observability">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-agents/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-llmops/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-llmops/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>LLMOps & Observability - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "LLMOps \u0026 Observability";
+        var mkdocs_page_input_path = "hashflag-python-llmops.md";
+        var mkdocs_page_url = "/hashflag-python-llmops/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">LLMOps & Observability</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#231-langsmith">23.1 LangSmith</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#232-structured-logging">23.2 Structured Logging</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#233-metrics-and-alerting">23.3 Metrics and Alerting</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#234-cost-management">23.4 Cost Management</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-monitoring-dashboard">Hands-On Lab: Monitoring Dashboard</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">LLMOps & Observability</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="llmops-observability">LLMOps &amp; Observability<a class="headerlink" href="#llmops-observability" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can take an LLM feature that "works on your machine" and stand up the tracing, logging, metrics, and cost controls that let you debug it, prove it's healthy, and keep the bill from surprising you once real users are hitting it.</p>
+</blockquote>
+<p>An AI feature that runs in a demo and an AI feature you can operate in production are two different things. The demo tells you nothing about what happens at 2 a.m. when a prompt starts returning garbage, latency triples, or a runaway loop burns through your token budget. Observability is how you find out — and how you fix it before a veteran on the other end notices.</p>
+<p>This module is the discipline of running LLM systems the way you'd run any other production service: instrument everything, log the right things, watch the numbers, and control the spend. You can't improve what you can't measure. By the end you can wire a feature so that every request leaves a trail you can follow.</p>
+<h2 id="231-langsmith">23.1 LangSmith<a class="headerlink" href="#231-langsmith" title="Permanent link">&para;</a></h2>
+<p><em>Objective: trace and debug LLM applications end to end instead of guessing at black-box behavior.</em></p>
+<p>LangSmith is a tracing platform built for LLM apps. When a request fans out across a chain — retrieval, a prompt, a model call, a parser — a trace captures every step with its inputs, outputs, timing, and token counts. Setting up tracing is mostly environment configuration; once it's on, runs show up in a UI where you can visualize exactly what the model saw and returned. That run visualization is the single biggest upgrade over <code>print</code>-debugging a prompt.</p>
+<p>Beyond debugging, LangSmith holds evaluation datasets — curated input/expected-output pairs you replay against a chain to catch regressions before you ship a prompt change. Pair that with prompt versioning so you always know which prompt produced which behavior, and cost tracking so each run's token spend is visible next to its output.</p>
+<p>The common mistake is treating tracing as a one-time bolt-on you enable while debugging and forget. Leave it on in staging and production (with sampling if volume is high). The trace you didn't capture is the incident you can't explain.</p>
+<ul>
+<li><strong>Drill:</strong> set the LangSmith environment variables (<code>LANGCHAIN_TRACING_V2</code>, <code>LANGCHAIN_API_KEY</code>) and confirm runs appear in the dashboard.</li>
+<li><strong>Drill:</strong> open a multi-step run and read each step's inputs, outputs, latency, and tokens.</li>
+<li><strong>Drill:</strong> build a small evaluation dataset and run it against two prompt versions to compare.</li>
+<li><strong>Drill:</strong> use prompt versioning and per-run cost tracking to tie a behavior change to a specific prompt.</li>
+</ul>
+<h2 id="232-structured-logging">23.2 Structured Logging<a class="headerlink" href="#232-structured-logging" title="Permanent link">&para;</a></h2>
+<p><em>Objective: log in a way that makes debugging fast instead of a grep-through-noise slog.</em></p>
+<p>Structured logs are logs as data, not sentences. Emit JSON — <code>{"level":"info","event":"llm_call","request_id":"...","tokens":812}</code> — and your aggregator can filter, sort, and alert on fields instead of forcing you to regex freeform text. Use log levels deliberately: <code>debug</code> for local detail, <code>info</code> for normal events, <code>warn</code> and <code>error</code> for things that need attention, and filter by level so production isn't drowning in noise.</p>
+<p>Request correlation is the piece self-taught engineers usually miss. Generate a request ID at the entry point and attach it to every log line for that request, so one user's journey through retrieval, model call, and response is a single filter query — not detective work across unrelated lines.</p>
+<p>Handle sensitive data on purpose. Prompts and completions can carry PII; never log raw secrets, tokens, or personal data you wouldn't want in a breach. Redact at the logging boundary. Then ship logs to an aggregator so they're searchable in one place instead of scattered across containers that die on redeploy.</p>
+<ul>
+<li><strong>Drill:</strong> emit logs as JSON with consistent field names.</li>
+<li><strong>Drill:</strong> wire log levels and filter production down to <code>info</code> and above.</li>
+<li><strong>Drill:</strong> thread a <code>request_id</code> through every log line in a request's lifecycle.</li>
+<li><strong>Drill:</strong> redact sensitive fields before they hit the logs, and forward logs to an aggregator.</li>
+</ul>
+<h2 id="233-metrics-and-alerting">23.3 Metrics and Alerting<a class="headerlink" href="#233-metrics-and-alerting" title="Permanent link">&para;</a></h2>
+<p><em>Objective: monitor system health so you learn about problems from a dashboard, not from an angry user.</em></p>
+<p>Logs tell you what happened in one request; metrics tell you how the whole system is trending. For AI systems the numbers that matter are latency (how long calls take), token usage (how much you're consuming), and error rate (how often calls fail or time out). Watch those three and you'll catch most degradations early.</p>
+<p>Prometheus is the standard way to collect them: your app exposes a metrics endpoint, Prometheus scrapes it on an interval, and you build custom dashboards on top to see trends over time. A dashboard nobody looks at is worthless, so put the handful of metrics that predict user pain front and center.</p>
+<p>The point of metrics is alerting. Configure alerts on thresholds — p95 latency over budget, error rate spiking, token consumption abnormal — so the system pages you. The gotcha is alert fatigue: alert on symptoms users feel, not on every twitch, or your team learns to ignore the pager and misses the real fire.</p>
+<ul>
+<li><strong>Drill:</strong> instrument latency, token, and error metrics for your LLM calls.</li>
+<li><strong>Drill:</strong> expose a Prometheus metrics endpoint and confirm it's being scraped.</li>
+<li><strong>Drill:</strong> build a dashboard showing latency, tokens, and error rate over time.</li>
+<li><strong>Drill:</strong> configure an alert that fires on a realistic threshold breach.</li>
+</ul>
+<h2 id="234-cost-management">23.4 Cost Management<a class="headerlink" href="#234-cost-management" title="Permanent link">&para;</a></h2>
+<p><em>Objective: control AI infrastructure costs before they control you.</em></p>
+<p>Token-based pricing means every request has a dollar cost, and at scale small inefficiencies compound fast. Start by tracking token usage per feature so you know where the money goes. Then compare model costs — a cheaper, smaller model often handles routine work fine, and reserving the expensive model for hard cases can cut spend dramatically with no quality loss users notice.</p>
+<p>Caching is the highest-leverage optimization. Identical or near-identical prompts don't need a fresh model call every time; cache responses and you eliminate whole categories of spend and latency at once. Layer in other techniques — trimming prompt bloat, capping output length, batching — where they pay off.</p>
+<p>Put a floor under it with budget alerts so a runaway loop or traffic spike triggers a warning instead of a shocking invoice. The classic self-taught mistake is optimizing blind: never guess where the cost is. Measure token usage first, then cut the biggest line item.</p>
+<ul>
+<li><strong>Drill:</strong> track token usage broken down per feature or endpoint.</li>
+<li><strong>Drill:</strong> compare per-request cost across two models on the same task.</li>
+<li><strong>Drill:</strong> add a response cache for repeated prompts and measure the savings.</li>
+<li><strong>Drill:</strong> set a budget alert that fires when spend crosses a threshold.</li>
+</ul>
+<h2 id="hands-on-lab-monitoring-dashboard">Hands-On Lab: Monitoring Dashboard<a class="headerlink" href="#hands-on-lab-monitoring-dashboard" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build production observability for an LLM feature, front to back.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A working observability stack around one LLM feature, wired so an operator could actually run it:</p>
+<ul>
+<li>LangSmith tracing configured and capturing real runs, so any request can be replayed and inspected step by step.</li>
+<li>Structured JSON logging with request correlation IDs and sensitive-data redaction, forwarded to an aggregator.</li>
+<li>A metrics dashboard tracking latency, token usage, and error rate over time from Prometheus-scraped metrics.</li>
+<li>Cost alerts that fire on a budget threshold, backed by per-feature token tracking.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app runs Next.js 15 on the <strong>Pages Router</strong>, so an LLM feature lives behind an API handler in <code>src/pages/api/</code>, not an App Router route handler. That handler is your instrumentation seam: generate the request ID, emit structured logs, and record latency/token/error metrics there. Keep secrets like <code>LANGCHAIN_API_KEY</code> in environment variables, never in code or logs — the same redaction discipline applies whether the data is a Prisma record or a raw prompt.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-testing-ai/" class="btn btn-neutral float-left" title="Testing AI Systems"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-production/" class="btn btn-neutral float-right" title="Production Deployment">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-testing-ai/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-production/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

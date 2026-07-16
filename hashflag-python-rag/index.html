@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-rag/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Retrieval-Augmented Generation - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Retrieval-Augmented Generation";
+        var mkdocs_page_input_path = "hashflag-python-rag.md";
+        var mkdocs_page_url = "/hashflag-python-rag/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Retrieval-Augmented Generation</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#191-rag-architecture">19.1 RAG Architecture</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#192-vector-databases">19.2 Vector Databases</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#193-advanced-retrieval">19.3 Advanced Retrieval</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#194-evaluation">19.4 Evaluation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-document-qa">Hands-On Lab: Document Q&amp;A</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">Retrieval-Augmented Generation</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="retrieval-augmented-generation">Retrieval-Augmented Generation<a class="headerlink" href="#retrieval-augmented-generation" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can stand up a RAG system that answers questions from your own documents — grounded in real sources, fast enough to ship, and measured well enough that you know when it's wrong.</p>
+</blockquote>
+<p>A language model only knows what it was trained on. The moment you need it to answer questions about <em>your</em> handbook, <em>your</em> codebase, or <em>your</em> support tickets, you have two choices: retrain the model (expensive, slow, brittle) or hand it the right context at question time. Retrieval-Augmented Generation is the second path, and it's the one that ships.</p>
+<p>RAG is the difference between a chatbot that hallucinates confident nonsense and a system that cites the paragraph it pulled its answer from. Get it right and you can point a model at any body of knowledge and trust the output. This module walks the whole pipeline — ingest, store, retrieve, generate, and prove it works.</p>
+<h2 id="191-rag-architecture">19.1 RAG Architecture<a class="headerlink" href="#191-rag-architecture" title="Permanent link">&para;</a></h2>
+<p><em>Objective: design a retriever-generator system end to end.</em></p>
+<p>Every RAG system is the same shape: take raw documents, break them into pieces, turn each piece into a vector, store those vectors, and at query time pull back the pieces most relevant to the question and paste them into the prompt. The model then answers <em>from</em> that context instead of from memory. That last step — context injection — is what keeps it honest.</p>
+<p>The part that quietly decides whether your whole system works is chunking. Split too big and you bury the relevant sentence in noise the retriever can't score well; split too small and you sever the context a paragraph needed to make sense. Chunk on natural boundaries (headings, paragraphs), keep a little overlap between chunks so a thought isn't guillotined mid-sentence, and store metadata (source, section, date) alongside every chunk so you can filter and cite later.</p>
+<p>Embedding generation is where meaning becomes math: a model maps each chunk to a point in high-dimensional space where similar meanings sit close together. The common rookie mistake is embedding your documents with one model and your queries with another — the vectors won't live in the same space and retrieval turns to garbage. Pick one embedding model and use it on both sides.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Build a document ingestion pipeline that reads raw files and normalizes them to clean text</li>
+<li>Implement a chunking strategy with overlap; compare fixed-size vs. structure-aware splits</li>
+<li>Generate embeddings for each chunk with a single consistent model</li>
+<li>Write the retrieval step: embed the query, pull top-k chunks, inject them into the prompt as context</li>
+</ul>
+<h2 id="192-vector-databases">19.2 Vector Databases<a class="headerlink" href="#192-vector-databases" title="Permanent link">&para;</a></h2>
+<p><em>Objective: store vector embeddings and query them by similarity.</em></p>
+<p>Once you have embeddings you need somewhere to put them that can answer "which vectors are closest to this one" fast. For a production app already on Postgres, <code>pgvector</code> is the pragmatic winner — it's a Postgres extension, so your vectors live in the same database as the rest of your data, inside the same backups and the same transactions. <code>ChromaDB</code> is a lightweight option for local development and prototyping, and <code>Pinecone</code> is a managed service when you need to scale past what a single Postgres box handles comfortably.</p>
+<p>The reason you don't just brute-force compare against every vector is indexing. An <code>IVF</code> index buckets vectors into clusters and only searches the nearest buckets; <code>HNSW</code> builds a navigable graph that's faster and more accurate but uses more memory to build and hold. Both are <em>approximate</em> — they trade a sliver of recall for a massive speedup. Know that trade-off exists so you're not surprised when the "closest" result occasionally isn't.</p>
+<p>Metadata filtering is the feature people forget until they need it. Storing <code>source</code>, <code>author</code>, <code>date</code>, or <code>tenant_id</code> next to each vector lets you say "search only this user's documents" or "only docs from this year" <em>before</em> similarity scoring. Without it, a multi-tenant RAG system will happily leak one customer's data into another's answers.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Enable <code>pgvector</code> on a Postgres database and create a table with a <code>vector</code> column</li>
+<li>Insert embeddings and run a nearest-neighbor query with the <code>&lt;-&gt;</code> distance operator</li>
+<li>Build the same collection in <code>ChromaDB</code> for local iteration</li>
+<li>Add an <code>HNSW</code> index and compare query latency against an unindexed scan</li>
+<li>Attach metadata to vectors and filter on it inside a similarity query</li>
+</ul>
+<h2 id="193-advanced-retrieval">19.3 Advanced Retrieval<a class="headerlink" href="#193-advanced-retrieval" title="Permanent link">&para;</a></h2>
+<p><em>Objective: raise retrieval accuracy past naive top-k.</em></p>
+<p>Pure semantic search has a blind spot: it's great at meaning, bad at exact tokens. Ask about error code <code>E4021</code> and embeddings may shrug because that string carries no semantic weight. Hybrid search fixes this by combining keyword search (which nails exact matches) with semantic search (which catches paraphrases) and merging the two rankings. It's the single highest-leverage upgrade over a basic retriever.</p>
+<p>Reranking is the second pass. Your first retrieval is fast and approximate, so pull more candidates than you need — say the top 20 — then run a cross-encoder over each query-document pair to score them precisely and keep the best 4. Cross-encoders are too slow to run over your whole corpus, which is exactly why you use them only on the shortlist.</p>
+<p>The other two levers work on the query itself. Query expansion rewrites or enriches the question before searching — <code>HyDE</code> (Hypothetical Document Embeddings) generates a fake ideal answer and searches with <em>that</em>, on the theory that answers embed closer to answers than questions do. Multi-vector retrieval stores several embeddings per document — a small chunk for precise matching plus a parent or summary embedding for context — so you match on the sharp detail but return the fuller passage.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Implement hybrid search: combine keyword and semantic results and merge the rankings</li>
+<li>Add a cross-encoder reranker over an over-fetched candidate set</li>
+<li>Wire up query rewriting and a <code>HyDE</code>-style expansion step</li>
+<li>Build multi-vector retrieval with parent/summary embeddings pointing back to full passages</li>
+</ul>
+<h2 id="194-evaluation">19.4 Evaluation<a class="headerlink" href="#194-evaluation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: measure RAG quality instead of eyeballing it.</em></p>
+<p>You cannot improve what you don't measure, and "it looked good in the demo" is not measurement. RAG splits cleanly into two things to evaluate: did retrieval pull the right chunks, and did generation use them faithfully.</p>
+<p>For retrieval, borrow the information-retrieval metrics. <code>Precision@k</code> asks what fraction of the top-k results were actually relevant; <code>Recall@k</code> asks what fraction of all relevant chunks you managed to surface; <code>MRR</code> (Mean Reciprocal Rank) rewards putting the right answer near the top. These require a labeled set — questions paired with the chunks that should answer them — which is why building an evaluation dataset is the unglamorous work that makes everything else honest.</p>
+<p>For generation, the two questions are faithfulness (did the answer stick to the retrieved context, or did the model invent things?) and relevance (did it actually answer what was asked?). Faithfulness is the metric that catches hallucination, and it's the whole point of RAG. Tools like <code>LangSmith</code> let you run these evaluations over a dataset automatically and track whether a change to your chunking or reranker helped or quietly regressed you.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Build an evaluation dataset of questions paired with their ground-truth source chunks</li>
+<li>Compute <code>Precision@k</code>, <code>Recall@k</code>, and <code>MRR</code> on your retriever</li>
+<li>Score generated answers for faithfulness and relevance</li>
+<li>Run an automated eval pass with <code>LangSmith</code> and compare two retriever configurations</li>
+</ul>
+<h2 id="hands-on-lab-document-qa">Hands-On Lab: Document Q&amp;A<a class="headerlink" href="#hands-on-lab-document-qa" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a production RAG system that answers questions over a real document set.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A working document Q&amp;A system with four parts:</p>
+<ul>
+<li>An <strong>ingestion pipeline</strong> that reads documents, chunks them with overlap, embeds each chunk, and writes vectors plus metadata to storage.</li>
+<li><strong>Hybrid search over <code>pgvector</code></strong> — keyword and semantic retrieval merged, running against Postgres so your vectors live beside your relational data.</li>
+<li>A <strong>chat interface</strong> (the curriculum builds this on Next.js) where a user asks a question and gets back a grounded, source-cited answer.</li>
+<li>An <strong>evaluation dashboard</strong> showing retrieval metrics (<code>Precision@k</code>, <code>Recall@k</code>, <code>MRR</code>) and generation faithfulness so you can prove the system works and catch regressions.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app already runs Postgres through Prisma, so <code>pgvector</code> is a natural fit — you'd add the extension to the same database and reach it through the shared Prisma singleton rather than opening a second data store. One translation to keep straight: the curriculum builds the chat UI with the Next.js App Router, but the production app runs the <strong>Pages Router</strong>. Your RAG query endpoint belongs in <code>src/pages/api/</code> as an API route, and any server-side data loading uses <code>getServerSideProps</code>, not Server Components. The retrieval logic itself is domain code — it lives in <code>src/lib/</code>, not in the API handler.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-prompting/" class="btn btn-neutral float-left" title="Professional Prompt Engineering"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-agents/" class="btn btn-neutral float-right" title="AI Agents & Workflows">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-prompting/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-agents/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

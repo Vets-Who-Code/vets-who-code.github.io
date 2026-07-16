@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-html-css/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>HTML & CSS - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "HTML \u0026 CSS";
+        var mkdocs_page_input_path = "hashflag-foundations-html-css.md";
+        var mkdocs_page_url = "/hashflag-foundations-html-css/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">HTML & CSS</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#41-html-document-structure">4.1 HTML Document Structure</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#42-html-elements">4.2 HTML Elements</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#43-html-forms-deep-dive">4.3 HTML Forms Deep Dive</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#44-css-selectors">4.4 CSS Selectors</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#45-the-box-model">4.5 The Box Model</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#46-css-layout-fundamentals">4.6 CSS Layout Fundamentals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#47-flexbox">4.7 Flexbox</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#48-css-grid">4.8 CSS Grid</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#49-responsive-design">4.9 Responsive Design</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#410-css-typography-and-colors">4.10 CSS Typography and Colors</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#411-css-transitions-and-animations">4.11 CSS Transitions and Animations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#412-hands-on-lab-static-website">4.12 Hands-On Lab: Static Website</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">HTML & CSS</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="html-css-fundamentals">HTML &amp; CSS Fundamentals<a class="headerlink" href="#html-css-fundamentals" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can hand-build a semantic, accessible, responsive multi-page site from a blank file — no framework, no template, no AI — and explain why every element and rule is there.</p>
+</blockquote>
+<p>Everything a user sees on the web is HTML structure wearing CSS. Frameworks like React and Tailwind are conveniences stacked on top of these two languages; when a layout breaks in production, the fix lives down here, not in the framework. If you don't know what the browser is actually doing, you'll spend your career guessing.</p>
+<p>So we start raw. No frameworks until you understand the machine underneath. This module takes you from an empty document to a styled, responsive page you built by hand — the muscle memory every shipping frontend engineer relies on without thinking about it.</p>
+<h2 id="41-html-document-structure">4.1 HTML Document Structure<a class="headerlink" href="#41-html-document-structure" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build properly structured HTML documents from the DOCTYPE down.</em></p>
+<p>Every page opens with <code>&lt;!DOCTYPE html&gt;</code> and a root <code>&lt;html&gt;</code> element split into two halves. The <code>&lt;head&gt;</code> is metadata the user never sees directly — <code>&lt;meta&gt;</code> tags (charset, viewport, description), the <code>&lt;title&gt;</code>, <code>&lt;link&gt;</code> for stylesheets, and <code>&lt;script&gt;</code> for behavior. The <code>&lt;body&gt;</code> holds everything visible.</p>
+<p>Structure the body with semantic elements — <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code> — instead of a pile of anonymous <code>&lt;div&gt;</code>s. Semantics give you a real document outline: screen readers navigate by it, search engines rank by it, and other engineers read it faster. The common self-taught mistake is "div soup," where nothing communicates meaning and accessibility is impossible to bolt on later.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Scaffold a valid page: <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html lang&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code>.</li>
+<li>Fill the head with <code>&lt;meta charset&gt;</code>, <code>&lt;meta name="viewport"&gt;</code>, <code>&lt;title&gt;</code>, and a <code>&lt;link rel="stylesheet"&gt;</code>.</li>
+<li>Lay out a page skeleton using <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>.</li>
+<li>Run your markup through the W3C validator and read the document outline.</li>
+</ul>
+<h2 id="42-html-elements">4.2 HTML Elements<a class="headerlink" href="#42-html-elements" title="Permanent link">&para;</a></h2>
+<p><em>Objective: use the right element for the job, semantically.</em></p>
+<p>Headings <code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code> are hierarchy, not font size — one <code>&lt;h1&gt;</code> per page, and never skip levels to get a smaller heading. Text lives in <code>&lt;p&gt;</code>; use <code>&lt;span&gt;</code> for inline hooks and <code>&lt;div&gt;</code> for generic grouping only when no semantic element fits. Lists come in three flavors: <code>&lt;ul&gt;</code> unordered, <code>&lt;ol&gt;</code> ordered, and <code>&lt;dl&gt;</code> for term/definition pairs.</p>
+<p>Links are <code>&lt;a href&gt;</code>, optionally with <code>target</code> and — critically — <code>rel="noopener"</code> when you open new tabs. Images need <code>&lt;img src&gt;</code> and a meaningful <code>alt</code> for accessibility, plus <code>loading="lazy"</code> for anything below the fold. Tabular data belongs in <code>&lt;table&gt;</code> with <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, and <code>&lt;td&gt;</code> — never use tables for layout. Forms pull in <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;select&gt;</code>, and <code>&lt;textarea&gt;</code>.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Build a correct heading hierarchy <code>h1</code>–<code>h6</code> with no skipped levels.</li>
+<li>Write <code>ul</code>, <code>ol</code>, and <code>dl</code> lists.</li>
+<li>Add links with <code>href</code>, <code>target</code>, and <code>rel</code>; images with <code>src</code>, <code>alt</code>, <code>loading</code>.</li>
+<li>Mark up a data table with <code>thead</code>, <code>tbody</code>, <code>th</code>, and <code>td</code>.</li>
+</ul>
+<h2 id="43-html-forms-deep-dive">4.3 HTML Forms Deep Dive<a class="headerlink" href="#43-html-forms-deep-dive" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build forms that are accessible and functional before any JavaScript touches them.</em></p>
+<p>Pick the right <code>&lt;input type&gt;</code> — <code>text</code>, <code>email</code>, <code>password</code>, <code>number</code>, <code>date</code>, <code>checkbox</code>, <code>radio</code> — and the browser gives you correct keyboards, pickers, and validation for free. Every input needs a real <code>&lt;label&gt;</code> tied to it (wrap it or link <code>for</code> to <code>id</code>); a placeholder is a hint, not a label, and disappears the moment someone types. Group related fields with <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code> so radio sets and sections announce themselves to assistive tech.</p>
+<p>You get a validation layer with zero code: <code>required</code>, <code>pattern</code>, <code>min</code>, and <code>max</code> attributes let the browser block bad submissions. The form itself carries <code>action</code> (where data goes) and <code>method</code> (<code>GET</code> or <code>POST</code>). Nail this HTML layer first — JavaScript validation is an enhancement on top of it, never a replacement.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Use <code>type="email"</code>, <code>type="number"</code>, <code>type="date"</code>, <code>checkbox</code>, and <code>radio</code> inputs.</li>
+<li>Pair every input with a <code>&lt;label&gt;</code>; group with <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code>.</li>
+<li>Add native validation: <code>required</code>, <code>pattern</code>, <code>min</code>, <code>max</code>.</li>
+<li>Set <code>action</code> and <code>method</code> and submit to see the payload.</li>
+</ul>
+<h2 id="44-css-selectors">4.4 CSS Selectors<a class="headerlink" href="#44-css-selectors" title="Permanent link">&para;</a></h2>
+<p><em>Objective: target exactly the elements you mean, and nothing else.</em></p>
+<p>CSS starts with three base selectors — element (<code>p</code>), class (<code>.btn</code>), and ID (<code>#header</code>) — combined by relationship: descendant (<code>nav a</code>) reaches any depth, child (<code>nav &gt; a</code>) only direct children, and attribute selectors (<code>input[type="email"]</code>) match on attributes. Pseudo-classes describe state or position: <code>:hover</code>, <code>:focus</code>, <code>:active</code>, <code>:first-child</code>, <code>:nth-child</code>. Pseudo-elements like <code>::before</code> and <code>::after</code> inject styleable content that isn't in the HTML.</p>
+<p>The concept that trips everyone up is specificity — the scoring system browsers use to decide which rule wins when several match. IDs beat classes beat elements; that's why your rule "isn't working" even though it's clearly there. Combine specificity with the cascade and inheritance, and you can reason about any style conflict instead of reaching for <code>!important</code>.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Select by element, <code>.class</code>, and <code>#id</code>.</li>
+<li>Distinguish descendant (<code>nav a</code>) from child (<code>nav &gt; a</code>) combinators.</li>
+<li>Match with attribute selectors and <code>:hover</code>/<code>:focus</code>/<code>:nth-child</code>.</li>
+<li>Add content with <code>::before</code>/<code>::after</code>; resolve a real specificity conflict by hand.</li>
+</ul>
+<h2 id="45-the-box-model">4.5 The Box Model<a class="headerlink" href="#45-the-box-model" title="Permanent link">&para;</a></h2>
+<p><em>Objective: see every element as a box made of four layers.</em></p>
+<p>Every element is a rectangle wrapping four concentric layers: content, then <code>padding</code>, then <code>border</code>, then <code>margin</code>. Understand which layer you're adjusting and spacing stops being trial-and-error. Set <code>box-sizing: border-box</code> on everything early — with the default <code>content-box</code>, adding padding or a border grows the box past the <code>width</code> you set, which is the single most common "why is my layout wrong" bug.</p>
+<p>Padding is space inside the border (background shows through); margin is space outside (transparent, and it separates elements). Reach for padding to make a box bigger inside, margin to push boxes apart. Watch for margin collapse: adjacent vertical margins merge into the larger of the two rather than adding. Live in the DevTools box-model diagram — it shows all four layers on any element you inspect.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Toggle <code>box-sizing: content-box</code> vs <code>border-box</code> and measure the difference.</li>
+<li>Adjust <code>padding</code>, <code>border</code>, and <code>margin</code> independently on one box.</li>
+<li>Reproduce margin collapse between two stacked elements.</li>
+<li>Inspect the box-model visualization in DevTools.</li>
+</ul>
+<h2 id="46-css-layout-fundamentals">4.6 CSS Layout Fundamentals<a class="headerlink" href="#46-css-layout-fundamentals" title="Permanent link">&para;</a></h2>
+<p><em>Objective: control where elements sit before you reach for Flexbox or Grid.</em></p>
+<p><code>display</code> sets the fundamental behavior: <code>block</code> stacks and takes full width, <code>inline</code> flows in text and ignores width/height, <code>inline-block</code> flows but accepts dimensions, and <code>none</code> removes the element entirely. <code>position</code> changes the coordinate system: <code>static</code> is default, <code>relative</code> nudges from the normal spot, <code>absolute</code> positions against the nearest positioned ancestor, <code>fixed</code> pins to the viewport, and <code>sticky</code> toggles between relative and fixed as you scroll.</p>
+<p>Floats are legacy layout — you won't build with them anymore, but you must recognize them and <code>clear</code> in older code. When elements overlap, <code>z-index</code> decides the winner, but only within a stacking context, which is why a high <code>z-index</code> sometimes still loses. Finally, <code>overflow</code> (<code>visible</code>, <code>hidden</code>, <code>scroll</code>, <code>auto</code>) controls what happens when content exceeds its box.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Compare <code>block</code>, <code>inline</code>, <code>inline-block</code>, and <code>none</code>.</li>
+<li>Position an element with each of <code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code>.</li>
+<li>Read and clear a <code>float</code>-based legacy layout.</li>
+<li>Force and fix an overlap bug with <code>z-index</code> and a stacking context; contain scroll with <code>overflow</code>.</li>
+</ul>
+<h2 id="47-flexbox">4.7 Flexbox<a class="headerlink" href="#47-flexbox" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build one-dimensional layouts — a row or a column — with Flexbox.</em></p>
+<p>Set <code>display: flex</code> on a container and its children become flex items along a main axis, with a perpendicular cross axis. <code>flex-direction</code> chooses which is which (<code>row</code> or <code>column</code>). <code>justify-content</code> distributes items along the main axis (<code>flex-start</code>, <code>center</code>, <code>space-between</code>, <code>space-around</code>); <code>align-items</code> positions them on the cross axis (<code>stretch</code>, <code>center</code>, <code>flex-start</code>, <code>flex-end</code>). This pair handles the overwhelming majority of alignment you'll ever need.</p>
+<p>Items flow onto one line unless you add <code>flex-wrap</code>. Each item's flexibility comes from <code>flex-grow</code>, <code>flex-shrink</code>, and <code>flex-basis</code> — how it expands, contracts, and starts. Use <code>gap</code> for spacing between items instead of margins; it's cleaner and doesn't leak to the edges. The classic confusion is mixing up the axes — remember <code>justify-content</code> follows the direction, <code>align-items</code> crosses it.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Switch <code>flex-direction</code> between <code>row</code> and <code>column</code> and watch the axes swap.</li>
+<li>Center content with <code>justify-content: center</code> and <code>align-items: center</code>.</li>
+<li>Distribute with <code>space-between</code> / <code>space-around</code>; wrap with <code>flex-wrap</code>.</li>
+<li>Tune <code>flex-grow</code>, <code>flex-shrink</code>, <code>flex-basis</code>; space items with <code>gap</code>.</li>
+</ul>
+<h2 id="48-css-grid">4.8 CSS Grid<a class="headerlink" href="#48-css-grid" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build true two-dimensional layouts — rows and columns together.</em></p>
+<p>Where Flexbox handles a line, Grid handles a plane. <code>display: grid</code> plus <code>grid-template-columns</code> and <code>grid-template-rows</code> defines the tracks. The <code>fr</code> unit splits available space proportionally, and <code>repeat()</code> saves you typing <code>repeat(3, 1fr)</code> instead of <code>1fr 1fr 1fr</code>. Space tracks with <code>gap</code>.</p>
+<p>Place items explicitly with <code>grid-column</code> and <code>grid-row</code>, or name regions with <code>grid-template-areas</code> for layouts you can read like a map. For responsive grids that reflow without media queries, <code>auto-fit</code> and <code>auto-fill</code> with <code>minmax()</code> let columns wrap on their own. The rule of thumb: Flexbox for content in one direction (a nav bar, a button row), Grid when you're aligning in two directions at once (a page layout, a card gallery).</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Define columns with <code>grid-template-columns</code>, <code>fr</code> units, and <code>repeat()</code>.</li>
+<li>Space tracks with <code>gap</code>; place items with <code>grid-column</code> / <code>grid-row</code>.</li>
+<li>Build a named layout with <code>grid-template-areas</code>.</li>
+<li>Make a self-reflowing grid with <code>auto-fit</code>/<code>auto-fill</code> and <code>minmax()</code>.</li>
+</ul>
+<h2 id="49-responsive-design">4.9 Responsive Design<a class="headerlink" href="#49-responsive-design" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build layouts that hold up on any screen from phone to desktop.</em></p>
+<p>It starts with one line — <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code> — without which mobile browsers pretend to be desktop and zoom out. Media queries (<code>@media (min-width: …)</code> / <code>max-width</code>) let you change styles at breakpoints. Work mobile-first: write the small-screen layout as the base and layer complexity upward with <code>min-width</code> queries. It's less code and fewer overrides than desktop-first.</p>
+<p>Prefer responsive units — <code>%</code>, <code>vw</code>, <code>vh</code>, <code>rem</code>, <code>em</code> — over fixed pixels so layouts scale with the viewport and the user's font settings. Make images responsive so they never overflow their container, and choose breakpoints based on where your content breaks, not on specific device widths. Then actually test across sizes in DevTools' device toolbar — a layout you never resized is a layout that's broken on somebody's screen.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Add the viewport <code>&lt;meta&gt;</code> and confirm mobile scaling.</li>
+<li>Write mobile-first <code>@media (min-width: …)</code> breakpoints.</li>
+<li>Size with <code>%</code>, <code>vw</code>, <code>vh</code>, <code>rem</code>, <code>em</code> instead of fixed <code>px</code>.</li>
+<li>Make images responsive and test every breakpoint in the device toolbar.</li>
+</ul>
+<h2 id="410-css-typography-and-colors">4.10 CSS Typography and Colors<a class="headerlink" href="#410-css-typography-and-colors" title="Permanent link">&para;</a></h2>
+<p><em>Objective: style text and apply color with intent.</em></p>
+<p>Type is set with <code>font-family</code>, <code>font-size</code>, and <code>font-weight</code>, tuned for readability with <code>line-height</code> and <code>letter-spacing</code>, and shaped with <code>text-align</code>, <code>text-decoration</code>, and <code>text-transform</code>. Good <code>line-height</code> (roughly 1.5 for body text) does more for readability than any font choice.</p>
+<p>Colors come in <code>hex</code>, <code>rgb</code>, <code>rgba</code> (with alpha), and <code>hsl</code> — <code>hsl</code> is easiest to reason about when you want a lighter or more saturated variant of the same color. Backgrounds take colors and images. Define CSS custom properties (variables) like <code>--brand: #1a2b3c</code> and reference them with <code>var(--brand)</code> so your palette lives in one place instead of being copy-pasted everywhere. Load custom fonts with <code>@font-face</code> or a web-font link, and set a system-font fallback so text renders before the font arrives.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Control <code>font-family</code>, <code>font-size</code>, <code>font-weight</code>, <code>line-height</code>, <code>letter-spacing</code>.</li>
+<li>Use <code>text-align</code>, <code>text-decoration</code>, <code>text-transform</code>.</li>
+<li>Write colors as <code>hex</code>, <code>rgb</code>, <code>rgba</code>, and <code>hsl</code>.</li>
+<li>Define custom properties with <code>--var</code> / <code>var()</code>; load a web font via <code>@font-face</code>.</li>
+</ul>
+<h2 id="411-css-transitions-and-animations">4.11 CSS Transitions and Animations<a class="headerlink" href="#411-css-transitions-and-animations" title="Permanent link">&para;</a></h2>
+<p><em>Objective: add motion that guides attention without hurting performance.</em></p>
+<p>A <code>transition</code> smooths a property change over time — <code>transition: background-color 200ms ease</code> turns an instant hover swap into a gentle fade. You control the property, duration, timing-function, and delay. This covers most interface motion: hover effects, color and size changes, focus states.</p>
+<p>For multi-step or looping motion, define <code>@keyframes</code> and drive them with the <code>animation</code> shorthand (name, duration, iteration count). Animate with <code>transform</code> — <code>translate</code>, <code>rotate</code>, <code>scale</code> — and <code>opacity</code> whenever you can, because the browser handles those on the GPU without re-running layout. Animating properties like <code>width</code>, <code>height</code>, or <code>top</code> forces expensive reflows and makes motion stutter. Keep it subtle: animation should reinforce what happened, not show off.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Animate a hover with <code>transition</code> (property, duration, timing-function, delay).</li>
+<li>Write <code>@keyframes</code> and run them via the <code>animation</code> property with an iteration count.</li>
+<li>Move things with <code>transform: translate</code> / <code>rotate</code> / <code>scale</code>.</li>
+<li>Compare animating <code>transform</code>/<code>opacity</code> vs <code>width</code>/<code>top</code> in DevTools performance.</li>
+</ul>
+<h2 id="412-hands-on-lab-static-website">4.12 Hands-On Lab: Static Website<a class="headerlink" href="#412-hands-on-lab-static-website" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a complete, responsive, multi-page website with HTML and CSS only — every line by hand.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A multi-page static site that proves you own the fundamentals, built with no frameworks and no AI tools:</p>
+<ul>
+<li>Semantic HTML structure across every page — real <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code>, correct heading hierarchy.</li>
+<li>Hand-written CSS with no framework: your own selectors, box model, and custom properties.</li>
+<li>A responsive navigation bar that works on mobile and desktop.</li>
+<li>A responsive grid layout that reflows across breakpoints.</li>
+<li>A form with native validation and validation styling.</li>
+<li>Hover states and transitions that respond to interaction.</li>
+</ul>
+<p>Every line written by hand. This is the site you can point to and say you understand exactly how it works, top to bottom.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code production app renders its UI with React and Tailwind CSS (note the <code>tw-</code> class prefix — unprefixed utility classes silently do nothing). Every Tailwind class you'll write there is a shorthand for the raw CSS in this module: <code>tw-flex tw-justify-center</code> is <code>display: flex; justify-content: center</code>, and <code>tw-p-4</code> sets <code>padding</code>. When a component looks wrong in the real repo, you debug it in the browser's box-model and computed-styles panels — the exact skills you drilled here. The framework is a convenience; this is the machine underneath it.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-git/" class="btn btn-neutral float-left" title="Git & GitHub"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-javascript/" class="btn btn-neutral float-right" title="JavaScript">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-git/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-javascript/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

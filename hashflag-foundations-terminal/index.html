@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-terminal/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Terminal Mastery - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Terminal Mastery";
+        var mkdocs_page_input_path = "hashflag-foundations-terminal.md";
+        var mkdocs_page_url = "/hashflag-foundations-terminal/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Terminal Mastery</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#11-file-system-navigation">1.1 File System Navigation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#12-file-operations">1.2 File Operations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#13-text-processing">1.3 Text Processing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#14-piping-and-redirection">1.4 Piping and Redirection</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#15-shell-configuration">1.5 Shell Configuration</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#16-package-management">1.6 Package Management</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#17-process-management">1.7 Process Management</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#18-remote-operations">1.8 Remote Operations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#19-shell-scripting-fundamentals">1.9 Shell Scripting Fundamentals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#110-hands-on-lab-environment-setup-automation">1.10 Hands-On Lab: Environment Setup &amp; Automation</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">Terminal Mastery</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="terminal-mastery">Terminal Mastery<a class="headerlink" href="#terminal-mastery" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can drive any Unix box entirely from the keyboard — navigate, edit, search, chain, and automate — faster than you could ever do it with a mouse.</p>
+</blockquote>
+<p>Every serious tool you will touch as an engineer ships a command-line interface. Git, npm, Prisma, Playwright, your cloud provider, your database — all of them speak terminal first and GUI second, if at all. The engineers who ship fast are the ones who stopped fearing the black window and started living in it.</p>
+<p>This module is where you earn that fluency. Not memorizing commands for a quiz, but building the muscle memory to move through a filesystem, transform text, wire commands together, and automate the boring parts. Clear this and the rest of the stack stops feeling like magic and starts feeling like tools you own.</p>
+<h2 id="11-file-system-navigation">1.1 File System Navigation<a class="headerlink" href="#11-file-system-navigation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: move through any Unix filesystem with confidence and speed.</em></p>
+<p>A Unix system is a single tree. Everything hangs off the root <code>/</code>: your work lives under <code>/home</code>, installed programs under <code>/usr</code>, system config under <code>/etc</code>, logs and variable data under <code>/var</code>. Knowing that map means you never wonder where a file "went" — there is one tree, and every path is a route through it.</p>
+<p>The three verbs you run thousands of times a day are <code>cd</code>, <code>pwd</code>, and <code>ls</code>. Learn <code>ls</code> with flags cold: <code>-la</code> shows everything including permissions and dotfiles, <code>-lh</code> prints human-readable sizes, <code>-R</code> walks subdirectories. The dotfiles that <code>-a</code> reveals are not junk — they are where your shell, your git config, and your tools keep their settings.</p>
+<p>The mistake self-taught engineers make is retyping full paths. Absolute paths start at <code>/</code> and always mean the same place; relative paths start from where you are. Tab completion finishes names for you, and history navigation with the up arrow or <code>Ctrl-r</code> recalls what you already ran. Typing less means fewer typos and faster work.</p>
+<p><strong>Drill:</strong> navigate with <code>cd</code>, <code>pwd</code>, <code>ls -la</code>, <code>ls -lh</code>, <code>ls -R</code>; reach the same file by both absolute and relative path; reveal dotfiles with <code>-a</code>; finish names with <code>Tab</code> and search history with <code>Ctrl-r</code>.</p>
+<h2 id="12-file-operations">1.2 File Operations<a class="headerlink" href="#12-file-operations" title="Permanent link">&para;</a></h2>
+<p><em>Objective: create, modify, move, and delete files and directories without leaving the keyboard.</em></p>
+<p>Making things is cheap: <code>touch</code> creates an empty file, <code>mkdir</code> makes a directory, and <code>mkdir -p</code> creates a whole nested path in one shot instead of one level at a time. Moving and copying use <code>cp</code> and <code>mv</code>, and both need <code>-r</code> to recurse into directories rather than choking on them.</p>
+<p>Viewing is its own skill. <code>cat</code> dumps a whole file, <code>less</code> pages through it so you can scroll and search, <code>head</code> and <code>tail</code> show the top or bottom, and <code>tail -f</code> follows a file live — the single fastest way to watch a log while your app runs.</p>
+<p>Finding files means <code>find</code> for real-time recursive search, <code>locate</code> for a fast indexed lookup, and <code>which</code> / <code>whereis</code> to answer "where does this command actually live." The one command that deserves genuine fear is <code>rm -rf</code>: it deletes recursively and without asking. There is no undo. Read every <code>rm -rf</code> twice before you hit enter, and never run one built from a variable you haven't checked.</p>
+<p><strong>Drill:</strong> <code>touch</code>, <code>mkdir -p</code>, <code>cp -r</code>, <code>mv</code>, <code>rmdir</code>, and <code>rm</code> (with real caution on <code>rm -rf</code>); view with <code>cat</code>, <code>less</code>, <code>head</code>, <code>tail</code>, and <code>tail -f</code>; locate things with <code>find</code>, <code>locate</code>, <code>which</code>, <code>whereis</code>.</p>
+<h2 id="13-text-processing">1.3 Text Processing<a class="headerlink" href="#13-text-processing" title="Permanent link">&para;</a></h2>
+<p><em>Objective: search and transform text from the command line instead of by hand.</em></p>
+<p>Most of an engineer's data is text — logs, config, source, CSV — and the terminal has sharp tools for slicing it. <code>grep</code> finds lines matching a pattern; <code>grep -r</code> searches a whole tree; <code>grep -E</code> unlocks extended regular expressions when a plain string isn't enough. This one command will save you more time than any IDE feature.</p>
+<p>For changing text in a stream, <code>sed</code> does find-and-replace without opening an editor, and <code>awk</code> pulls columns out of structured data like log lines or delimited files. Pair them with <code>sort</code> to order lines and <code>uniq</code> to collapse duplicates (remember <code>uniq</code> only dedupes adjacent lines, so you almost always <code>sort</code> first).</p>
+<p>Rounding it out: <code>wc</code> counts lines, words, and characters, and <code>diff</code> and <code>comm</code> compare files so you can see exactly what changed between two versions. The gotcha here is regex — beginners reach for it too early. Try a plain <code>grep</code> first, and only escalate to <code>-E</code> and full patterns when the simple search genuinely can't do the job.</p>
+<p><strong>Drill:</strong> <code>grep</code>, <code>grep -r</code>, <code>grep -E</code>; <code>sed</code> for substitution; <code>awk</code> for column extraction; <code>sort</code>, <code>uniq</code>, <code>wc</code>; compare with <code>diff</code> and <code>comm</code>.</p>
+<h2 id="14-piping-and-redirection">1.4 Piping and Redirection<a class="headerlink" href="#14-piping-and-redirection" title="Permanent link">&para;</a></h2>
+<p><em>Objective: chain small commands into data pipelines that do real work.</em></p>
+<p>The Unix philosophy is small tools that do one thing, glued together. That glue is three standard streams: <code>stdin</code> (input), <code>stdout</code> (normal output), and <code>stderr</code> (errors). Understanding that errors travel on a separate channel is what lets you handle them separately.</p>
+<p>Redirection sends those streams to files: <code>&gt;</code> overwrites, <code>&gt;&gt;</code> appends, <code>2&gt;</code> captures errors, and <code>2&gt;&amp;1</code> merges errors into the normal output stream. The pipe <code>|</code> feeds one command's output straight into the next — <code>command1 | command2</code> — and this is where the terminal becomes powerful. A <code>grep</code> piped into <code>sort</code> piped into <code>uniq -c</code> answers real questions in one line.</p>
+<p>Two more building blocks finish the toolkit. Command substitution <code>$(command)</code> drops one command's output into another as text. And <code>xargs</code> takes a list on stdin and turns it into arguments for a command that doesn't read stdin — the classic being <code>find ... | xargs rm</code>. The common trap is <code>&gt;</code> versus <code>&gt;&gt;</code>: one silently destroys the file's contents, the other adds to it. Know which you meant.</p>
+<p><strong>Drill:</strong> redirect with <code>&gt;</code>, <code>&gt;&gt;</code>, <code>2&gt;</code>, <code>2&gt;&amp;1</code>; pipe with <code>|</code>; capture output with <code>$(command)</code>; fan arguments out with <code>xargs</code>; describe <code>stdin</code>, <code>stdout</code>, and <code>stderr</code> from memory.</p>
+<h2 id="15-shell-configuration">1.5 Shell Configuration<a class="headerlink" href="#15-shell-configuration" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build and tune a zsh environment from an empty file.</em></p>
+<p>Your shell reads startup files when it launches. On zsh the main one is <code>.zshrc</code>; <code>.zprofile</code> runs at login and <code>.zshenv</code> runs for every shell including scripts. Knowing which file runs when is how you stop guessing why a setting "didn't take." You will build a <code>.zshrc</code> from scratch in the lab, so treat it as yours to own.</p>
+<p>The two highest-leverage customizations are environment variables and your <code>PATH</code>. <code>export</code> sets a variable, <code>printenv</code> lists what's set, and <code>PATH</code> is the ordered list of directories your shell searches for commands — order matters, because the first match wins. Get <code>PATH</code> wrong and the terminal "can't find" tools that are clearly installed.</p>
+<p>After that comes ergonomics. Aliases (<code>alias gs='git status'</code>) collapse commands you type constantly; shell functions handle logic an alias can't. You can customize your prompt through <code>PROMPT</code> (zsh's <code>PS1</code>) to show your branch and directory. Any change to <code>.zshrc</code> needs <code>source ~/.zshrc</code> to take effect in the current shell. <code>Oh My Zsh</code> is an optional framework that bundles themes and plugins — useful, but understand the raw config first so the framework never becomes a black box.</p>
+<p><strong>Drill:</strong> write a <code>.zshrc</code> from scratch; know when <code>.zshrc</code>, <code>.zprofile</code>, and <code>.zshenv</code> run; <code>export</code> and <code>printenv</code>; extend <code>PATH</code> in the right order; define <code>alias</code>es for git and navigation; write a shell function; customize <code>PROMPT</code>; reload with <code>source ~/.zshrc</code>.</p>
+<h2 id="16-package-management">1.6 Package Management<a class="headerlink" href="#16-package-management" title="Permanent link">&para;</a></h2>
+<p><em>Objective: install and manage software across the systems you'll actually work on.</em></p>
+<p>Every platform has a package manager, and refusing to learn them means installing things by hand and breaking them by hand. On Linux it's <code>apt</code> (Ubuntu/Debian); on macOS it's <code>brew</code>. Those handle system-level tools. Learn the install/update/remove verbs for whichever your machine runs.</p>
+<p>At the project level you'll live in <code>npm</code> for Node and <code>pip</code> for Python. The single most important distinction is global versus local: an <code>npm</code> package installed globally is available everywhere, while a local install belongs to one project and is tracked in that project's <code>package.json</code>. Python's equivalent manifest is <code>requirements.txt</code>.</p>
+<p>The gotcha that bites everyone is installing project dependencies globally, then wondering why a teammate can't reproduce your setup. Dependencies belong in the project manifest so anyone can recreate the exact environment. On Vets Who Code that discipline is enforced — the app is npm-only, and yarn, pnpm, and bun are blocked outright.</p>
+<p><strong>Drill:</strong> install/update/remove with <code>apt</code> and <code>brew</code>; <code>npm install</code> global vs local and read a <code>package.json</code>; <code>pip install</code> and read a <code>requirements.txt</code>.</p>
+<h2 id="17-process-management">1.7 Process Management<a class="headerlink" href="#17-process-management" title="Permanent link">&para;</a></h2>
+<p><em>Objective: see what's running and take control of it.</em></p>
+<p>When a dev server hangs or a port is stuck, you fix it by managing processes. <code>ps</code> gives a snapshot, <code>top</code> shows a live view, and <code>htop</code> (if installed) makes that view readable and interactive. These answer "what is running and what is it eating?"</p>
+<p>Jobs and signals give you control. Appending <code>&amp;</code> runs a command in the background; <code>jobs</code>, <code>fg</code>, and <code>bg</code> move work between foreground and background. To stop a process you send it a signal: <code>kill</code> asks politely, <code>kill -9</code> forces it dead, and <code>killall</code> targets by name. Reach for <code>-9</code> last, not first — a clean shutdown lets a program release its resources.</p>
+<p>For monitoring and capacity, <code>watch</code> re-runs a command on an interval so you can observe change, <code>df</code> reports disk space, <code>du</code> shows what a directory is consuming, and <code>free</code> reports memory. The classic self-taught mistake is <code>kill -9</code> on everything; learn the gentle signal first.</p>
+<p><strong>Drill:</strong> inspect with <code>ps</code>, <code>top</code>, <code>htop</code>; background and foreground with <code>&amp;</code>, <code>jobs</code>, <code>fg</code>, <code>bg</code>; terminate with <code>kill</code>, <code>kill -9</code>, <code>killall</code>; monitor with <code>watch</code>; check resources with <code>df</code>, <code>du</code>, <code>free</code>.</p>
+<h2 id="18-remote-operations">1.8 Remote Operations<a class="headerlink" href="#18-remote-operations" title="Permanent link">&para;</a></h2>
+<p><em>Objective: work on remote machines securely and keep sessions alive.</em></p>
+<p>Sooner or later your code runs on a box you can't touch physically. <code>ssh</code> is how you get a secure shell on it. The professional way in is key-based auth: generate a keypair, keep the private key secret, put the public key on the server, and let <code>ssh-agent</code> hold the unlocked key so you aren't retyping a passphrase all day.</p>
+<p>Moving files across that connection uses <code>scp</code> for simple copies and <code>rsync</code> for efficient syncing that only transfers what changed. When you connect to the same hosts repeatedly, an <code>~/.ssh/config</code> file lets you define short aliases with the hostname, user, and key baked in — so <code>ssh prod</code> just works.</p>
+<p>The piece beginners skip is session persistence. Close your laptop mid-SSH and your remote work dies with the connection. <code>tmux</code> (or the older <code>screen</code>) keeps a session running on the server so you can detach, disconnect, and reattach later exactly where you left off. On long-running jobs this isn't a nicety — it's the difference between finishing and starting over.</p>
+<p><strong>Drill:</strong> connect with <code>ssh</code>; generate and manage keys, load them into <code>ssh-agent</code>; transfer with <code>scp</code> and <code>rsync</code>; write an <code>~/.ssh/config</code> entry; keep sessions alive with <code>tmux</code> or <code>screen</code>.</p>
+<h2 id="19-shell-scripting-fundamentals">1.9 Shell Scripting Fundamentals<a class="headerlink" href="#19-shell-scripting-fundamentals" title="Permanent link">&para;</a></h2>
+<p><em>Objective: turn repeated command sequences into scripts that run themselves.</em></p>
+<p>A shell script is just commands in a file, made repeatable. It starts with a shebang like <code>#!/bin/zsh</code> telling the system which interpreter to use, and it becomes runnable with <code>chmod +x</code>. The moment you catch yourself typing the same three commands twice, that's a script waiting to be written.</p>
+<p>The language is small. Variables and parameter expansion (<code>$1</code>, <code>${VAR}</code>) hold and reshape values. Conditionals with <code>if</code>, <code>test</code>, and <code>[[ ]]</code> let the script make decisions, and loops with <code>for</code> and <code>while</code> let it repeat over lists or until a condition changes. Functions group logic so a script stays readable instead of becoming one long wall.</p>
+<p>What separates a script that works once from one you can trust is error handling. Every command returns an exit code — <code>0</code> for success, non-zero for failure — and good scripts check those codes and stop rather than charging ahead after something broke. Adding <code>set -e</code> to fail fast is a habit worth building early.</p>
+<p><strong>Drill:</strong> write a script with a shebang and <code>chmod +x</code>; use variables and <code>$1</code>-style parameter expansion; branch with <code>if</code>/<code>test</code>/<code>[[ ]]</code>; iterate with <code>for</code> and <code>while</code>; define functions; check exit codes and handle errors.</p>
+<h2 id="110-hands-on-lab-environment-setup-automation">1.10 Hands-On Lab: Environment Setup &amp; Automation<a class="headerlink" href="#110-hands-on-lab-environment-setup-automation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: stand up your real development environment and back it with automation scripts you'll keep using.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A working, personalized shell environment plus a small kit of automation:</p>
+<ul>
+<li>A <code>.zshrc</code> written from scratch, with custom aliases for git, navigation, and other commands you run daily.</li>
+<li>A <code>PATH</code> configured to include your development tools, in the right order.</li>
+<li>A project scaffolding script that stamps out a new project's directory structure on demand.</li>
+<li>A log analysis pipeline that chains <code>grep</code>, <code>sort</code>, <code>uniq</code>, <code>awk</code>, and friends to pull signal out of a log file.</li>
+<li>A helper that automates the repetitive git operations you do every day.</li>
+<li>A deployment helper script that wraps your ship steps behind one command.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>Everything here is what it takes to work in the Vets Who Code app the way the team does. The app runs on npm only — yarn, pnpm, and bun are blocked — so the package-management fluency from 1.6 is exactly the workflow you'll use, and your shell aliases will wrap the real <code>npm run</code> scripts (typecheck, lint with Biome, test with Jest, and Playwright end-to-end). The terminal isn't a detour on the way to shipping software that serves thousands of veterans. It is the cockpit you'll ship it from.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-stack/" class="btn btn-neutral float-left" title="Overview"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-vscode/" class="btn btn-neutral float-right" title="VS Code Mastery">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-stack/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-vscode/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

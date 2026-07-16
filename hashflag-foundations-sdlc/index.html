@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-sdlc/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Software Development Lifecycle - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Software Development Lifecycle";
+        var mkdocs_page_input_path = "hashflag-foundations-sdlc.md";
+        var mkdocs_page_url = "/hashflag-foundations-sdlc/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Software Development Lifecycle</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#71-requirements-and-planning">7.1 Requirements and Planning</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#72-design-and-architecture">7.2 Design and Architecture</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#73-agile-and-kanban">7.3 Agile and Kanban</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#74-technical-documentation">7.4 Technical Documentation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#75-code-review">7.5 Code Review</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hands-on-lab-project-kickoff">Hands-On Lab: Project Kickoff</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">Software Development Lifecycle</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="software-development-lifecycle">Software Development Lifecycle<a class="headerlink" href="#software-development-lifecycle" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can take a feature from a one-line request to a planned, documented, reviewed, and shipped change — and explain every decision you made along the way.</p>
+</blockquote>
+<p>Writing code is the loud part of the job. It is not the whole job. The engineers who get trusted with real work are the ones who know what happens <em>before</em> the first line and <em>after</em> the last one: how a vague request becomes a clear plan, how a plan becomes a design, how a design gets built in small reviewed pieces, and how the whole thing stays documented so the next person isn't lost.</p>
+<p>This module walks the lifecycle end to end. You are learning the same rhythm a team uses to ship software that thousands of veterans actually depend on. Master it and you stop being someone who <em>can</em> code — you become someone a team can hand a problem to and trust to bring it home.</p>
+<h2 id="71-requirements-and-planning">7.1 Requirements and Planning<a class="headerlink" href="#71-requirements-and-planning" title="Permanent link">&para;</a></h2>
+<p><em>Objective: gather and document requirements so the thing you build is the thing that was actually needed.</em></p>
+<p>Most wasted engineering effort traces back to a fuzzy start. Somebody said "add profiles" and everybody imagined something different. The fix is a <strong>user story</strong>: a short statement in the form <em>As a [role], I want [action], so that [benefit]</em>, paired with <strong>acceptance criteria</strong> — the concrete, checkable conditions that mean "done." When you can't write the acceptance criteria, you don't understand the request yet.</p>
+<p>Big requests are <strong>epics</strong>. You decompose an epic into stories small enough to finish in a day or two. Then you prioritize, because you can never do everything at once. <strong>MoSCoW</strong> — Must, Should, Could, Won't — forces stakeholders to say out loud what actually matters this round. That conversation is <strong>stakeholder communication</strong>, and it is where you defend the <strong>MVP</strong>: the smallest version that delivers real value. The classic self-taught mistake is silent scope creep — building the "Could haves" nobody asked for while the "Must haves" slip.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a user story in the <code>As a / I want / so that</code> form with 3+ acceptance criteria.</li>
+<li>Break one epic into 4-6 stories, each independently shippable.</li>
+<li>Rank a backlog with <code>MoSCoW</code> and defend the cut line to a stakeholder.</li>
+<li>Write a one-paragraph MVP definition that names what is explicitly <em>out</em> of scope.</li>
+</ul>
+<h2 id="72-design-and-architecture">7.2 Design and Architecture<a class="headerlink" href="#72-design-and-architecture" title="Permanent link">&para;</a></h2>
+<p><em>Objective: design the system on paper before you commit it to code.</em></p>
+<p>Ten minutes of design saves hours of rework. Before building, sketch a <strong>system architecture diagram</strong> showing the major pieces and how data flows between them. Then do <strong>component design</strong> — deciding what each part is responsible for and where the boundaries sit — so responsibilities don't bleed together.</p>
+<p>Two contracts deserve special care. <strong>API contract design</strong> locks down request and response shapes so front end and back end can build in parallel without guessing. <strong>Database schema design</strong> decides your tables, columns, and relationships up front, because migrations against live data are the expensive kind of mistake. Get these wrong and every downstream decision inherits the flaw.</p>
+<p>Finally, write down <em>why</em>. An <strong>Architecture Decision Record (ADR)</strong> is a short doc capturing a decision, the alternatives you weighed, and the tradeoff you accepted. Six months later, when someone asks "why Postgres and not a document store," the ADR answers instead of a shrug. That is <strong>design documentation</strong> doing its job: recording intent, not just structure.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Diagram a feature's architecture (boxes for services, arrows for data flow).</li>
+<li>Write an API contract: endpoint, method, request body, response shape, error cases.</li>
+<li>Model a database schema — tables, columns, keys, relationships.</li>
+<li>Write one <code>ADR</code> with Context, Decision, and Consequences sections.</li>
+</ul>
+<h2 id="73-agile-and-kanban">7.3 Agile and Kanban<a class="headerlink" href="#73-agile-and-kanban" title="Permanent link">&para;</a></h2>
+<p><em>Objective: work effectively inside the cadence real teams use.</em></p>
+<p><strong>Agile</strong> is a mindset from the Agile Manifesto: ship working software in small increments, respond to change, keep humans talking. Two frameworks put it into practice. <strong>Scrum</strong> organizes work into fixed-length <strong>sprints</strong> with defined <strong>roles</strong> (product owner, scrum master, developers) and <strong>ceremonies</strong> — sprint planning, daily standup, review, retrospective. <strong>Kanban</strong> is lighter: a board of columns from <em>To Do</em> to <em>Done</em>, with <strong>WIP limits</strong> that cap how much can be in progress at once so work actually finishes instead of piling up half-done.</p>
+<p><strong>Sprint planning and estimation</strong> is where the team commits to what fits, usually sizing stories in relative points rather than hours. The <strong>daily standup</strong> is a 15-minute sync — what you did, what's next, what's blocking you — not a status report to a manager. <strong>Retrospectives</strong> are where the team improves its own process honestly.</p>
+<p>You track progress with <strong>velocity</strong> (points completed per sprint, which makes future planning realistic) and <strong>burndown charts</strong> (work remaining over time). The rookie error is treating standup as theater and retros as optional. The teams that improve are the ones that use them for real.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Run a mock standup answering the three questions in under two minutes.</li>
+<li>Estimate a set of stories in relative points and explain your reasoning.</li>
+<li>Set up a Kanban board with a <code>WIP limit</code> on the in-progress column.</li>
+<li>Read a burndown chart and say whether the sprint is on track.</li>
+</ul>
+<h2 id="74-technical-documentation">7.4 Technical Documentation<a class="headerlink" href="#74-technical-documentation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write documentation people actually read.</em></p>
+<p>Docs fail when they're written for no one. A good <strong>README</strong> is the front door: what the project is, how to run it, how to contribute — enough that a new engineer is productive without asking. <strong>API documentation</strong> tells consumers what each endpoint takes and returns. Neither should make the reader guess.</p>
+<p><strong>Code comments</strong> explain <em>why</em>, not <em>what</em> — the code already says what it does; the comment captures the reasoning the code can't. <strong>Architecture documentation</strong> keeps the big-picture map current so the system stays understandable as it grows. <strong>Runbooks and playbooks</strong> are the operational docs: step-by-step procedures for when something breaks at 2 a.m. and you need to act, not think.</p>
+<p>The unifying idea is <strong>documentation as code</strong> — docs live in the repo next to what they describe, get reviewed in the same pull requests, and stay in version control. Docs in a forgotten wiki rot; docs beside the code get updated when the code does.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a <code>README</code> with sections: what, install, run, contribute.</li>
+<li>Document one API endpoint with request, response, and error examples.</li>
+<li>Add a "why" comment to a piece of non-obvious code and delete a redundant "what" comment.</li>
+<li>Draft a runbook for one recurring operational task.</li>
+</ul>
+<h2 id="75-code-review">7.5 Code Review<a class="headerlink" href="#75-code-review" title="Permanent link">&para;</a></h2>
+<p><em>Objective: give and receive code reviews that make the code and the team better.</em></p>
+<p>Code review is quality control and knowledge-sharing at once. As a reviewer, look for correctness, clarity, edge cases, and unnecessary complexity — not personal style preferences. As an author, make your pull request <strong>reviewable</strong>: keep it small and focused, write a description that explains the change and why, and never drop a thousand-line PR on a teammate and expect a real review.</p>
+<p>Feedback is a skill. <strong>Constructive feedback</strong> targets the code, not the person, explains the reasoning, and distinguishes blocking concerns from suggestions. "This will break on empty input" helps; "this is wrong" doesn't. Receiving it well — assuming good intent, asking questions instead of defending — is just as important.</p>
+<p>Run <strong>automated checks before review</strong> so humans aren't wasting attention on things a machine catches. Formatting, linting, type errors, and failing tests should all be caught by CI before a reviewer looks. And respect <strong>turnaround time</strong>: a PR sitting for three days blocks a teammate. Fast, focused reviews keep the whole team moving.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Open a PR under ~400 lines with a description covering what and why.</li>
+<li>Leave three review comments: one blocking, one suggestion, one question.</li>
+<li>Rewrite a blunt comment into constructive feedback.</li>
+<li>Verify lint, format, types, and tests pass locally before requesting review.</li>
+</ul>
+<h2 id="hands-on-lab-project-kickoff">Hands-On Lab: Project Kickoff<a class="headerlink" href="#hands-on-lab-project-kickoff" title="Permanent link">&para;</a></h2>
+<p><em>Objective: run a complete project planning process end to end, from requirements to review.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A full kickoff package for one feature that proves you can run the lifecycle, not just code:</p>
+<ul>
+<li><strong>User stories</strong> for the feature, each with acceptance criteria and a MoSCoW priority.</li>
+<li><strong>Architecture diagrams</strong> showing components and data flow, plus at least one ADR.</li>
+<li>A <strong>Kanban board</strong> set up with columns and a WIP limit, seeded with your decomposed stories.</li>
+<li><strong>Technical documentation</strong>: a README and an API contract for the feature.</li>
+<li>A <strong>mock code review</strong> — open a small PR, request review, and exchange constructive feedback.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app is where you practice this for real. It runs Next.js 15 on the <strong>Pages Router</strong> (routes in <code>src/pages/</code>, API handlers in <code>src/pages/api/</code>), so an API-contract exercise maps directly to a <code>src/pages/api</code> handler, and server-side data fetching lives in <code>getServerSideProps</code> / <code>getStaticProps</code> rather than in server components. Automated pre-review checks are non-negotiable here: <code>Biome</code> handles lint and format, <code>Jest</code> with React Testing Library covers units, and <code>Playwright</code> covers end-to-end flows. Run them before you request a review — CI will, so beat it to the punch.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-advanced-python/" class="btn btn-neutral float-left" title="Advanced Python"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-code-challenges/" class="btn btn-neutral float-right" title="Code Challenges">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-advanced-python/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-code-challenges/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

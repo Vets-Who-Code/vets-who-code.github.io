@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-advanced-python/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Advanced Python - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Advanced Python";
+        var mkdocs_page_input_path = "hashflag-foundations-advanced-python.md";
+        var mkdocs_page_url = "/hashflag-foundations-advanced-python/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Advanced Python</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#151-modern-python-patterns">15.1 Modern Python Patterns</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#152-type-hints">15.2 Type Hints</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#153-pydantic-v2-data-validation">15.3 Pydantic v2: Data Validation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#154-async-python">15.4 Async Python</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#155-hands-on-lab-pydantic-schema-library">15.5 Hands-On Lab: Pydantic Schema Library</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">Advanced Python</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="advanced-python">Advanced Python<a class="headerlink" href="#advanced-python" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can write production-grade Python that validates its own inputs, catches type errors before runtime, and makes dozens of AI API calls in parallel without falling over.</p>
+</blockquote>
+<p>You already know Python fundamentals — loops, functions, dictionaries. That gets you a script. It does not get you a service that other people depend on. The gap between "works on my machine" and "runs in production" is filled with the patterns in this module: type safety so you catch mistakes before your users do, data validation so bad input never reaches your model, and async so an app waiting on a slow API doesn't waste every second it's given.</p>
+<p>This is the toolkit modern AI engineering actually runs on. Every serious Python codebase you'll join uses type hints, Pydantic, and asyncio. Learn them here and you stop writing scripts and start shipping software.</p>
+<h2 id="151-modern-python-patterns">15.1 Modern Python Patterns<a class="headerlink" href="#151-modern-python-patterns" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write production-quality Python with a clean, reproducible project setup.</em></p>
+<p>Python 3.11+ brought real speed gains and better error messages, and it's the floor for modern AI work. But the language is only half the job — the other half is the environment around it. A production project isn't a folder of loose <code>.py</code> files; it's a defined structure with a locked set of dependencies that installs the same way on your laptop and on a server.</p>
+<p><code>uv</code> is the fast virtual-environment and package manager that has largely replaced the old <code>python -m venv</code> plus <code>pip</code> dance. You declare your dependencies in <code>pyproject.toml</code> — the single source of truth for what your project needs and how it's built — instead of a stray <code>requirements.txt</code> you forgot to update. Formatting and linting are handled by <code>black</code> (opinionated formatting, no arguments about style) and <code>ruff</code> (an extremely fast linter that catches bugs and bad patterns).</p>
+<p>The common self-taught mistake here is installing packages globally with <code>pip install</code> and no virtual environment. Six months later nothing reproduces, versions conflict, and you can't tell which package your code actually depends on. Isolate every project from day one.</p>
+<ul>
+<li><strong>Drill:</strong> create a project with <code>uv init</code>, add dependencies with <code>uv add</code>, and run it in an isolated environment with <code>uv run</code>.</li>
+<li><strong>Drill:</strong> define project metadata and dependencies in <code>pyproject.toml</code> instead of <code>requirements.txt</code>.</li>
+<li><strong>Drill:</strong> format a file with <code>black .</code> and lint it with <code>ruff check .</code>; fix every warning before you commit.</li>
+<li><strong>Drill:</strong> structure an AI app as a real package — a <code>src/</code> layout, a clear entry point, and separated modules rather than one giant file.</li>
+</ul>
+<h2 id="152-type-hints">15.2 Type Hints<a class="headerlink" href="#152-type-hints" title="Permanent link">&para;</a></h2>
+<p><em>Objective: add type safety so the tooling catches errors before your users do.</em></p>
+<p>Python runs fine without types, which is exactly why untyped code rots. Type hints are annotations — <code>name: str</code>, <code>count: int</code> — that tell both the reader and the tooling what a value is supposed to be. They cost you a few extra characters and buy you an editor that autocompletes correctly and a checker that flags mismatches before you ship.</p>
+<p>Start with primitives and collections (<code>list[str]</code>, <code>dict[str, int]</code>), then reach into the <code>typing</code> module for the harder cases: <code>Optional</code> for values that might be <code>None</code>, <code>Union</code> for values that could be one of several types, and generic types for containers that work over any element. <code>Protocol</code> classes let you type by behavior ("anything with a <code>.read()</code> method") instead of by inheritance — structural typing that fits Python's duck-typed nature. <code>TypedDict</code> describes the exact shape of a JSON object, which matters enormously when you're passing model requests and responses around as dictionaries.</p>
+<p><code>mypy</code> is the static analyzer that reads your annotations and tells you where they don't line up. The gotcha: hints are not enforced at runtime — Python won't stop you from passing a string where you promised an int. The type checker is what enforces them, so hints without <code>mypy</code> in your workflow are just documentation. Wire it in.</p>
+<ul>
+<li><strong>Drill:</strong> annotate function signatures with primitives and collection generics (<code>list[str]</code>, <code>dict[str, int]</code>).</li>
+<li><strong>Drill:</strong> use <code>Optional</code>, <code>Union</code>, and generic types from <code>typing</code> for nullable and polymorphic values.</li>
+<li><strong>Drill:</strong> define a <code>Protocol</code> class and type a function against behavior instead of a concrete class.</li>
+<li><strong>Drill:</strong> describe a JSON payload with <code>TypedDict</code>, then run <code>mypy</code> and drive the error count to zero.</li>
+</ul>
+<h2 id="153-pydantic-v2-data-validation">15.3 Pydantic v2: Data Validation<a class="headerlink" href="#153-pydantic-v2-data-validation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: use Pydantic to validate and serialize production data with confidence.</em></p>
+<p>Type hints check your code; Pydantic checks your data. A <code>BaseModel</code> turns a class of typed fields into a runtime schema — hand it a dictionary and it either gives you back a validated, typed object or raises a clear error explaining exactly what was wrong. For AI applications, where inputs arrive as loosely structured JSON from users and models, this is the wall that keeps garbage out of your pipeline.</p>
+<p>Beyond the basic type checks, you attach real rules. <code>@field_validator</code> enforces custom logic on a single field (a token count must be positive, a role must be one of a known set). <code>@model_validator</code> handles cross-field logic where one field's validity depends on another. <code>@computed_field</code> exposes derived values as if they were stored. When you're done, <code>model_dump()</code> and <code>model_dump_json()</code> serialize the object back out cleanly, and <code>model_json_schema()</code> emits a JSON Schema that plugs straight into OpenAPI docs. <code>BaseSettings</code> reads configuration from environment variables with the same validation guarantees, so a missing or malformed config value fails loudly at startup instead of silently at 3 a.m.</p>
+<p>The mistake to avoid: hand-writing <code>if not isinstance(...)</code> checks scattered through your code. That's the exact job Pydantic does declaratively and completely. If you find yourself validating a dict by hand, stop and model it.</p>
+<ul>
+<li><strong>Drill:</strong> define a <code>BaseModel</code> with typed fields and instantiate it from a raw dict.</li>
+<li><strong>Drill:</strong> add <code>@field_validator</code> for single-field rules and <code>@model_validator</code> for cross-field rules.</li>
+<li><strong>Drill:</strong> expose a derived value with <code>@computed_field</code>; serialize with <code>model_dump()</code> and <code>model_dump_json()</code>.</li>
+<li><strong>Drill:</strong> load config with <code>BaseSettings</code> and generate a schema with <code>model_json_schema()</code>.</li>
+</ul>
+<h2 id="154-async-python">15.4 Async Python<a class="headerlink" href="#154-async-python" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write asynchronous code that keeps I/O-bound AI apps fast.</em></p>
+<p>AI apps spend most of their life waiting — on model APIs, databases, HTTP calls. Synchronous code waits on each one in sequence, wasting the whole trip. <code>async</code>/<code>await</code> lets a single thread start a slow operation, go do other work while it's pending, and pick it back up when the result lands. For I/O-bound work, this is the difference between an app that handles one request at a time and one that handles hundreds.</p>
+<p><code>asyncio.gather</code> is the workhorse: fire off many API calls at once and wait for all of them together, instead of one after another. <code>httpx</code> is the async-capable HTTP client you'll use to make those calls (the async cousin of <code>requests</code>). <code>AsyncIterator</code> lets you stream results as they arrive — essential for token-by-token model output where you don't want to wait for the full response before showing anything. And because parallel calls will hammer any real API into a rate-limit error, you pair them with rate limiting and exponential backoff so a burst of <code>429</code> responses becomes a brief, automatic retry instead of a crash.</p>
+<p>The classic trap: calling a blocking, synchronous function inside an async one. It freezes the entire event loop and quietly kills all your concurrency. If a library has an async API, use it; don't mix a blocking call into the middle of your async path.</p>
+<ul>
+<li><strong>Drill:</strong> write <code>async def</code> functions and <code>await</code> them correctly from an event loop.</li>
+<li><strong>Drill:</strong> run many calls in parallel with <code>asyncio.gather</code> and compare wall-clock time to a sequential loop.</li>
+<li><strong>Drill:</strong> make async HTTP requests with <code>httpx</code> and stream a response with an <code>AsyncIterator</code>.</li>
+<li><strong>Drill:</strong> add rate limiting and exponential backoff so bursts survive <code>429</code> responses.</li>
+</ul>
+<h2 id="155-hands-on-lab-pydantic-schema-library">15.5 Hands-On Lab: Pydantic Schema Library<a class="headerlink" href="#155-hands-on-lab-pydantic-schema-library" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a type-safe library of data models for an AI application.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A small, installable Pydantic v2 schema library for an AI chat application. Deliverables:</p>
+<ul>
+<li>Models for chat messages and completions — typed fields, validated on construction.</li>
+<li>Token-limit validators (<code>@field_validator</code> / <code>@model_validator</code>) that reject payloads exceeding a configured maximum before they ever reach a model.</li>
+<li>A <code>BaseSettings</code>-backed configuration layer that reads limits and API config from the environment and fails loudly when something's missing.</li>
+<li>OpenAPI-compatible schemas emitted via <code>model_json_schema()</code>, ready to document an API surface.</li>
+</ul>
+<p>Ship it fully type-annotated, <code>mypy</code>-clean, and formatted with <code>black</code> and <code>ruff</code>.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app is TypeScript on Next.js (Pages Router), not Python — so you won't drop this library into it directly. But the discipline transfers one-to-one. Pydantic's "validate at the boundary" is exactly what you'd enforce in a <code>src/pages/api</code> handler before touching the database: parse and check the request body, reject bad input with a clear error, and only then act. The same instinct that makes you model a payload with a <code>BaseModel</code> in Python makes you validate and type it in a TypeScript API route instead of trusting whatever arrives.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-python/" class="btn btn-neutral float-left" title="Python"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-sdlc/" class="btn btn-neutral float-right" title="Software Development Lifecycle">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-python/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-sdlc/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-python-fastapi/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>FastAPI — Production AI APIs - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "FastAPI \u2014 Production AI APIs";
+        var mkdocs_page_input_path = "hashflag-python-fastapi.md";
+        var mkdocs_page_url = "/hashflag-python-fastapi/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">FastAPI — Production AI APIs</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#161-fastapi-fundamentals">16.1 FastAPI Fundamentals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#162-openapi-integration">16.2 OpenAPI Integration</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#163-streaming-responses">16.3 Streaming Responses</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#164-middleware-and-security">16.4 Middleware and Security</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#165-background-tasks">16.5 Background Tasks</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#166-hands-on-lab-chat-api">16.6 Hands-On Lab: Chat API</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">FastAPI</li>
+      <li class="breadcrumb-item active">FastAPI — Production AI APIs</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="fastapi-production-ai-apis">FastAPI: Production AI APIs<a class="headerlink" href="#fastapi-production-ai-apis" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can stand up a typed, documented, streaming AI API in Python — with auth, rate limiting, and clean shutdown — and hand another engineer a spec they can generate a client from.</p>
+</blockquote>
+<p>Every AI feature you build eventually needs a server between the browser and the model. That server takes a request, checks who's asking, calls the model, streams the answer back, and doesn't fall over under load. FastAPI is the tool the industry reaches for because it is fast, it is type-safe through Pydantic, and it writes its own API documentation from your code instead of from a wiki nobody updates.</p>
+<p>This module takes you from a bare endpoint to a production chat API. The skills carry: the same request/response discipline, streaming, and middleware thinking apply whether you deploy FastAPI on its own or wire a model behind a frontend.</p>
+<h2 id="161-fastapi-fundamentals">16.1 FastAPI Fundamentals<a class="headerlink" href="#161-fastapi-fundamentals" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build real API endpoints with FastAPI.</em></p>
+<p>An app is an <code>APIRouter</code> (or the root <code>app</code>) plus functions decorated with <code>@app.get</code>, <code>@app.post</code>, and friends. Structure matters early: keep routers per feature, not one 800-line file. Path parameters (<code>/users/{id}</code>) and query parameters (<code>?limit=20</code>) are declared as plain function arguments, and FastAPI reads your type hints to parse and validate them for free.</p>
+<p>Request bodies are where Pydantic earns its keep. You declare a <code>BaseModel</code>, and an invalid payload gets rejected with a 422 and a precise error before your code runs. Pair that with a <code>response_model</code> so the shape you return is enforced and documented too. Set explicit <code>status_code</code> values — a POST that creates a resource should return 201, not a silent 200.</p>
+<p>The common self-taught mistake is skipping the dependency injection system and passing a database handle or the current user around by hand. <code>Depends()</code> lets you declare "this endpoint needs an authenticated user" once and reuse it everywhere, which keeps auth and resource setup out of your business logic.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Scaffold an app with <code>APIRouter</code> and mount it on the root <code>app</code>.</li>
+<li>Read path params (<code>/items/{item_id}</code>) and query params with typed function arguments.</li>
+<li>Define a <code>BaseModel</code> request body and a <code>response_model</code> on the route.</li>
+<li>Set <code>status_code=201</code> on creates and return typed responses.</li>
+<li>Write a <code>Depends()</code> dependency and inject it into two endpoints.</li>
+</ul>
+<h2 id="162-openapi-integration">16.2 OpenAPI Integration<a class="headerlink" href="#162-openapi-integration" title="Permanent link">&para;</a></h2>
+<p><em>Objective: generate and customize the API documentation your consumers actually use.</em></p>
+<p>FastAPI emits an OpenAPI 3.1 spec at <code>/openapi.json</code> and renders interactive docs at <code>/docs</code> with zero extra work. That spec is not decoration — it is the contract. Every type hint and Pydantic field you wrote in 16.1 becomes schema automatically, which is why the typing discipline pays off twice.</p>
+<p>You customize it where it counts. Add <code>title</code>, <code>description</code>, and <code>tags</code> so endpoints group sensibly. Attach <code>examples</code> and field <code>description</code>s to your Pydantic models so the docs show a real payload, not an empty skeleton. A consumer who can see a working example in <code>/docs</code> files far fewer "how do I call this" messages.</p>
+<p>The payoff is client generation: point a tool at <code>/openapi.json</code> and generate a typed TypeScript or Python client. The gotcha is drift — if you hand-write docs alongside the code, they rot. Let the schema be generated and keep your annotations honest.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Open <code>/docs</code> and <code>/openapi.json</code> and read the generated schema.</li>
+<li>Add <code>title</code>, <code>description</code>, and route <code>tags</code> to the app.</li>
+<li>Attach <code>examples</code> and field descriptions to a Pydantic model.</li>
+<li>Generate a typed client from the spec with an OpenAPI generator.</li>
+</ul>
+<h2 id="163-streaming-responses">16.3 Streaming Responses<a class="headerlink" href="#163-streaming-responses" title="Permanent link">&para;</a></h2>
+<p><em>Objective: stream LLM output token-by-token instead of making the user wait for the full answer.</em></p>
+<p>A model that takes eight seconds to finish feels broken if the user stares at a spinner the whole time. Streaming fixes the perception and the reality: you send tokens as they arrive. FastAPI's <code>StreamingResponse</code> wraps an async generator, and the standard wire format for this is Server-Sent Events (SSE) — a long-lived HTTP response where each chunk is a <code>data:</code> line.</p>
+<p>The pattern is an <code>AsyncIterator</code>: an <code>async def</code> generator that <code>yield</code>s chunks as the model produces them. Set the media type to <code>text/event-stream</code> so browsers and clients treat it as a stream. On the client, you consume it with the Fetch API's readable stream or an <code>EventSource</code>, appending each chunk as it lands.</p>
+<p>The gotcha nobody warns you about is error handling mid-stream. Once you've sent the first byte, you can't change the status code to 500 — the header's gone. You handle failures inside the generator, emit an error event on the stream, and close cleanly. Test the unhappy path deliberately.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Return a <code>StreamingResponse</code> backed by an <code>async def</code> generator.</li>
+<li>Format chunks as SSE (<code>data: ...\n\n</code>, <code>text/event-stream</code>).</li>
+<li>Build an <code>AsyncIterator</code> that yields model output incrementally.</li>
+<li>Handle an exception raised partway through a stream.</li>
+<li>Consume the stream client-side with <code>fetch</code> / <code>EventSource</code>.</li>
+</ul>
+<h2 id="164-middleware-and-security">16.4 Middleware and Security<a class="headerlink" href="#164-middleware-and-security" title="Permanent link">&para;</a></h2>
+<p><em>Objective: secure and observe your endpoints before they face the open internet.</em></p>
+<p>Middleware runs on every request, which makes it the right place for cross-cutting concerns. First is CORS: a browser will block your frontend from calling the API unless you configure <code>CORSMiddleware</code> with the exact origins allowed — and <code>allow_origins=["*"]</code> is a footgun in production, not a shortcut.</p>
+<p>Auth for an AI API usually starts with an API key checked in a <code>Depends()</code> dependency or middleware, rejecting anything without a valid key. Layer rate limiting on top so one caller can't drain your model budget or knock the service over. Add request logging so you can see who called what and how long it took — you cannot debug production traffic you never recorded.</p>
+<p>Input sanitization is the step people skip until it bites them. Pydantic validates shape and type, but you still bound the things that cost money and memory: cap prompt length, reject oversized payloads, and never echo raw user input into logs or errors unfiltered.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Configure <code>CORSMiddleware</code> with an explicit origin allowlist.</li>
+<li>Enforce an API key via a <code>Depends()</code> dependency.</li>
+<li>Add rate limiting keyed by API key or client IP.</li>
+<li>Write request logging middleware capturing method, path, and latency.</li>
+<li>Bound and sanitize inputs (max prompt length, payload size).</li>
+</ul>
+<h2 id="165-background-tasks">16.5 Background Tasks<a class="headerlink" href="#165-background-tasks" title="Permanent link">&para;</a></h2>
+<p><em>Objective: handle work that shouldn't block the response or the shutdown.</em></p>
+<p>Some work doesn't need to finish before you answer the caller — writing an audit record, sending a notification, warming a cache. <code>BackgroundTasks</code> lets you return the response immediately and run that work after. It is not a job queue; for heavy or retryable work you'd reach for a real worker, but for quick post-response side effects it's exactly right.</p>
+<p>Startup and shutdown are managed with the <code>lifespan</code> context: open your database pool, model client, or HTTP session once when the app boots, hand it to requests, and close it on the way down. This is also where connection pooling lives — you create one pool at startup, not one connection per request, or you'll exhaust the database under load.</p>
+<p>Graceful shutdown is the part that separates a hobby API from a production one. When the platform sends a stop signal, you want in-flight requests to finish and pools to close cleanly. The <code>lifespan</code> teardown block is where that happens; skip it and you leak connections and drop live requests on every deploy.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Queue post-response work with <code>BackgroundTasks</code>.</li>
+<li>Manage startup/shutdown with a <code>lifespan</code> context manager.</li>
+<li>Create a connection pool once at startup and share it via <code>Depends()</code>.</li>
+<li>Close pools and drain work in the lifespan teardown for graceful shutdown.</li>
+</ul>
+<h2 id="166-hands-on-lab-chat-api">16.6 Hands-On Lab: Chat API<a class="headerlink" href="#166-hands-on-lab-chat-api" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a production chat API with streaming, auth, and generated docs.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A running FastAPI service with a <code>POST /chat/completions</code> endpoint that accepts a typed Pydantic request body and returns model output. It streams the response token-by-token as Server-Sent Events, so the caller sees output as it's generated. Every request is authenticated with an API key checked through a <code>Depends()</code> dependency, and unauthorized calls are rejected before any model work happens. The service exposes generated OpenAPI documentation at <code>/docs</code>, with examples and descriptions on the request and response models so another engineer can call it — or generate a client — without asking you how.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app is a Next.js 15 project on the Pages Router, with its API routes under <code>src/pages/api/</code> — TypeScript, not Python. A FastAPI service like this one runs as a separate backend that the Next.js app calls over HTTP. The transferable idea is the boundary: the typed request/response contract, streaming, and API-key auth you build here are the same concerns a <code>src/pages/api/</code> handler must handle when it proxies or streams model output to the browser.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-python-ai-foundations/" class="btn btn-neutral float-left" title="AI Foundations"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-gemini/" class="btn btn-neutral float-right" title="Google Gemini Integration">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-python-ai-foundations/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-gemini/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

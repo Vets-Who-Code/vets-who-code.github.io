@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-nextjs-fullstack-ai/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Full-Stack AI Integration - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Full-Stack AI Integration";
+        var mkdocs_page_input_path = "hashflag-nextjs-fullstack-ai.md";
+        var mkdocs_page_url = "/hashflag-nextjs-fullstack-ai/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Full-Stack AI Integration</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#211-nextjs-ai-patterns">21.1 Next.js AI Patterns</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#212-streaming-chat-ui">21.2 Streaming Chat UI</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#213-type-safe-integration">21.3 Type-Safe Integration</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#214-file-upload">21.4 File Upload</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#215-hands-on-lab-complete-application">21.5 Hands-On Lab: Complete Application</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Next.js</li>
+      <li class="breadcrumb-item active">Full-Stack AI Integration</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="full-stack-ai-integration">Full-Stack AI Integration<a class="headerlink" href="#full-stack-ai-integration" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can wire an AI backend to a real web frontend — stream tokens into a chat UI, keep types honest from the database to the browser, take file uploads, and ship the whole thing behind auth.</p>
+</blockquote>
+<p>A model behind an API is a demo. Nobody but you ever sees it. The job — the thing that separates an engineer from someone who watched a tutorial — is connecting that backend to a frontend a stranger can use without reading the README. This module closes the loop: a FastAPI service that streams tokens, and a Next.js interface that renders them as they land.</p>
+<p>Everything here is about the seam between two systems. That seam is where most self-taught engineers lose the plot: the model works, the page works, but the wire between them drops data, breaks types, or freezes the browser. Get the seam right and you have a product.</p>
+<h2 id="211-nextjs-ai-patterns">21.1 Next.js AI Patterns<a class="headerlink" href="#211-nextjs-ai-patterns" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build AI-powered Next.js applications using the framework's server-side rendering and streaming primitives.</em></p>
+<p>The Next.js App Router gives you four tools for AI work, and they divide cleanly by job. <strong>Server Components</strong> run on the server and never ship their code to the browser — perfect for holding an API key or calling your model without leaking secrets. <strong>Streaming with Suspense</strong> lets you send the page shell instantly and flush the slow AI part in as it generates, so the user sees something in 200ms instead of staring at a spinner for ten seconds. <strong>Server Actions</strong> handle mutations (submit a prompt, save a message) without you hand-writing a fetch endpoint. <strong>Route handlers</strong> are your actual HTTP APIs when you need a raw endpoint, like an SSE stream.</p>
+<p>Learn all four here — they are real, current, marketable skills. But know the ground you'll stand on at work. The Vets Who Code production app runs the <strong>Pages Router</strong>, not the App Router. The concepts translate directly: an App Router route handler becomes a handler in <code>src/pages/api/</code>; server-side data fetching in a Server Component becomes <code>getServerSideProps</code> or <code>getStaticProps</code>. Same idea — code that runs on the server, secrets that never reach the client — different filenames.</p>
+<p>The classic mistake is calling your model from a client component with the API key baked in. It works on localhost, then a stranger opens dev tools and reads your key. Server-side is not a preference here; it is the only correct answer.</p>
+<ul>
+<li><strong>Drill:</strong> build a Server Component that fetches from your FastAPI backend; on VWC's stack, port the same fetch to <code>getServerSideProps</code></li>
+<li><strong>Drill:</strong> wrap a slow AI section in <code>&lt;Suspense&gt;</code> and confirm the shell paints before the content</li>
+<li><strong>Drill:</strong> write a Server Action for a mutation; then write the Pages Router equivalent as an <code>src/pages/api/</code> handler</li>
+<li><strong>Drill:</strong> stand up a route handler that returns a streaming response</li>
+</ul>
+<h2 id="212-streaming-chat-ui">21.2 Streaming Chat UI<a class="headerlink" href="#212-streaming-chat-ui" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build real-time chat interfaces that render model output as it arrives.</em></p>
+<p>Streaming is what makes AI feel alive. The backend sends <strong>Server-Sent Events (SSE)</strong> — a long-lived HTTP response that dribbles out chunks — and React consumes them, appending each token as it arrives. The user watches the answer type itself out. Do it in one shot instead and the same response feels broken, because the user waits in silence for the whole thing.</p>
+<p>You consume SSE in React by reading the response body stream and decoding chunks as they come, updating state per token. Then you render that growing string as <strong>Markdown with syntax highlighting</strong>, because models emit Markdown and code blocks constantly. Keep a <strong>message history</strong> array so the conversation has context, and use <strong>optimistic updates</strong> so the user's own message appears the instant they hit send — before the server confirms anything.</p>
+<p>The gotcha is React re-rendering on every single token. A naive implementation re-parses the entire Markdown tree hundreds of times and the tab heats up. Batch your updates, memoize the rendered history, and only re-parse the message that's actively streaming.</p>
+<ul>
+<li><strong>Drill:</strong> consume an SSE stream in a React component, decoding the body reader chunk by chunk</li>
+<li><strong>Drill:</strong> render tokens <strong>token-by-token</strong> into a growing message bubble</li>
+<li><strong>Drill:</strong> render assistant messages as Markdown with syntax-highlighted code blocks</li>
+<li><strong>Drill:</strong> keep a <code>messages</code> history array and apply an <strong>optimistic update</strong> when the user sends</li>
+</ul>
+<h2 id="213-type-safe-integration">21.3 Type-Safe Integration<a class="headerlink" href="#213-type-safe-integration" title="Permanent link">&para;</a></h2>
+<p><em>Objective: hold type safety across the whole stack, from Python backend to TypeScript frontend.</em></p>
+<p>Your backend speaks Python with Pydantic models. Your frontend speaks TypeScript. Left unmanaged, the two drift: you rename a field in FastAPI, the frontend keeps reading the old name, and nothing complains until a user hits it. The fix is to generate, not hand-write. FastAPI emits an <strong>OpenAPI</strong> schema for free; run a generator against it and you get a typed client, so a backend rename becomes a frontend compile error instead of a production bug.</p>
+<p>On the browser side, <strong>Zod</strong> validates data at runtime and mirrors your Pydantic models — same shape, same constraints, on both ends of the wire. Pydantic guards the Python boundary; Zod guards the TypeScript one. <strong>Shared type definitions</strong> and generated clients give you <strong>end-to-end type safety</strong>: change the contract in one place and every consumer that's now wrong lights up red.</p>
+<p>The trap is trusting network data because TypeScript "typed" it. A type annotation is a compile-time promise the network can break. Parse untrusted responses with Zod at runtime — that's the difference between a type and a guarantee.</p>
+<ul>
+<li><strong>Drill:</strong> generate a typed client from your FastAPI <strong>OpenAPI</strong> schema</li>
+<li><strong>Drill:</strong> write a <strong>Zod</strong> schema that matches a Pydantic model field-for-field</li>
+<li><strong>Drill:</strong> <code>parse()</code> an API response through Zod at the boundary and handle the failure path</li>
+<li><strong>Drill:</strong> share one set of type definitions across frontend and backend consumers</li>
+</ul>
+<h2 id="214-file-upload">21.4 File Upload<a class="headerlink" href="#214-file-upload" title="Permanent link">&para;</a></h2>
+<p><em>Objective: handle multimodal file inputs — images, documents, and audio.</em></p>
+<p>Multimodal means the user hands you more than text. A solid upload surface has four parts. <strong>Drag-and-drop</strong> handling for files dropped onto the page. <strong>Image preview</strong> so the user sees the thumbnail before sending, not a filename they have to trust. <strong>Document upload with a progress</strong> indicator, because a 40MB PDF over hotel wifi with no progress bar looks frozen and the user will refresh and lose it. And an <strong>audio recording UI</strong> when you want voice input straight from the mic.</p>
+<p>Progress is the piece beginners skip, and it's the one that matters most. Any upload past a couple megabytes needs a visible progress state or the user assumes the app died. Wire the browser's upload progress events to a real bar.</p>
+<p>Validate on the server, not just the client. Client-side file-type checks are a nicety for the honest user; a hostile one bypasses them in seconds. The frontend gate is UX, the backend gate is security.</p>
+<ul>
+<li><strong>Drill:</strong> implement <strong>drag-and-drop</strong> file handling with drop-zone states</li>
+<li><strong>Drill:</strong> show an <strong>image preview</strong> from a selected or dropped file</li>
+<li><strong>Drill:</strong> upload a document with a live <strong>progress</strong> bar driven by upload events</li>
+<li><strong>Drill:</strong> build an <strong>audio recording</strong> control that captures from the mic and uploads the clip</li>
+</ul>
+<h2 id="215-hands-on-lab-complete-application">21.5 Hands-On Lab: Complete Application<a class="headerlink" href="#215-hands-on-lab-complete-application" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build and deploy a full-stack, multimodal AI application end to end.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A working AI application that a stranger can log into and use:</p>
+<ul>
+<li>A <strong>multimodal chat interface</strong> that streams responses token-by-token</li>
+<li><strong>Document upload and Q&amp;A</strong> — upload a file, ask questions against it</li>
+<li><strong>Authentication with NextAuth.js</strong> gating the app so it's not open to the world</li>
+<li><strong>Deployed</strong> for real: the Next.js frontend on <strong>Vercel</strong>, the FastAPI backend on <strong>Cloud Run</strong></li>
+</ul>
+<p>This is the capstone of the build phase. It has a frontend, a backend, auth, file handling, and streaming — a full product, not a notebook. Ship it and you have something to point a hiring manager at.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>This module teaches the App Router because it's a strong, current skill worth having. The Vets Who Code production app currently runs the <strong>Pages Router</strong> — API routes live in <code>src/pages/api/</code>, and server-side data comes from <code>getServerSideProps</code> / <code>getStaticProps</code> rather than Server Components. When you bring these patterns to the real repo, keep the concepts and translate the filenames. The type-safety discipline from 21.3 carries over cleanly: the app is TypeScript end to end, with Prisma over Postgres holding the backend contract.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-nextjs-media-analytics/" class="btn btn-neutral float-left" title="Media Management & Analytics"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-python-ai-foundations/" class="btn btn-neutral float-right" title="AI Foundations">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-nextjs-media-analytics/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-python-ai-foundations/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

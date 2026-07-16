@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-vscode/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>VS Code Mastery - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "VS Code Mastery";
+        var mkdocs_page_input_path = "hashflag-foundations-vscode.md";
+        var mkdocs_page_url = "/hashflag-foundations-vscode/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">VS Code Mastery</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#21-core-navigation">2.1 Core Navigation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#22-essential-extensions">2.2 Essential Extensions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#23-workspace-configuration">2.3 Workspace Configuration</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#24-integrated-terminal">2.4 Integrated Terminal</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#25-debugging">2.5 Debugging</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#26-keyboard-shortcuts">2.6 Keyboard Shortcuts</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#27-hands-on-lab-custom-configuration">2.7 Hands-On Lab: Custom Configuration</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">VS Code Mastery</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="vs-code-mastery">VS Code Mastery<a class="headerlink" href="#vs-code-mastery" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can navigate, edit, and debug real code in VS Code without reaching for the mouse, and you can hand your whole editor setup to a teammate who gets the same environment on the first clone.</p>
+</blockquote>
+<p>Your editor is the tool you touch more than any other. Every second you waste hunting through menus, mis-clicking tabs, or debugging with <code>console.log</code> is a second stolen from the actual work of shipping software. The good news is that VS Code rewards the small investment: an hour spent learning its keyboard and its config pays back every single day for the rest of your career.</p>
+<p>This module is about turning VS Code from a text box into an instrument. You'll learn to move at the speed of thought, wire up the extensions that catch mistakes before they become bugs, and make your setup portable so it travels with you from your laptop to a teammate's screen to a production codebase.</p>
+<h2 id="21-core-navigation">2.1 Core Navigation<a class="headerlink" href="#21-core-navigation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: move around a codebase faster than you can describe where you're going.</em></p>
+<p>The single most important key in VS Code is the Command Palette. Anything the editor can do, you can trigger by name from <code>Ctrl/Cmd+Shift+P</code> without memorizing where it lives in a menu. When you don't know the shortcut for something, this is where you start.</p>
+<p>The rest of navigation is about jumping, not scrolling. <code>Ctrl/Cmd+P</code> (Quick Open) gets you to any file by typing part of its name. <code>Ctrl/Cmd+Shift+O</code> jumps to a symbol inside the current file; <code>F12</code> follows a function or component to where it's defined. <code>Ctrl/Cmd+G</code> drops you on a line number. Together these mean you almost never scroll to find code, you jump straight to it.</p>
+<p>The common self-taught mistake is living in the file explorer sidebar, clicking folder triangles like it's a filing cabinet. Strong engineers barely open the sidebar. They keep their hands on the keys and let Quick Open and Go to Definition do the walking.</p>
+<p><strong>Drill:</strong> open the Command Palette with <code>Ctrl/Cmd+Shift+P</code>; jump to files with <code>Ctrl/Cmd+P</code>; list symbols with <code>Ctrl/Cmd+Shift+O</code>; follow a definition with <code>F12</code>; go to a line with <code>Ctrl/Cmd+G</code>; add cursors with <code>Alt+Click</code> and select next match with <code>Ctrl/Cmd+D</code>.</p>
+<h2 id="22-essential-extensions">2.2 Essential Extensions<a class="headerlink" href="#22-essential-extensions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: install and configure the extensions that make the editor catch mistakes for you.</em></p>
+<p>Extensions are how VS Code learns your stack. The high-value set for web work is small and specific. <code>ESLint</code> flags JavaScript problems as you type, and <code>Prettier</code> reformats your file on save so nobody argues about spacing in a code review. <code>Error Lens</code> pulls errors and warnings out of the hover tooltip and prints them inline, right on the offending line, so you see the problem the instant you make it.</p>
+<p><code>GitLens</code> layers git history and blame directly into the editor, so you can see who wrote a line and why without leaving your file. <code>Thunder Client</code> gives you a Postman-style API tester inside VS Code, which is handy when you're building or hitting an endpoint. For styling and Python, <code>Tailwind CSS IntelliSense</code> autocompletes utility classes and the Python extension pack wires up linting, formatting, and debugging in one install.</p>
+<p>The gotcha: installing an extension is not the same as configuring it. Prettier does nothing on save until you turn on format-on-save; ESLint can conflict with other formatters if you don't tell VS Code which one wins. An extension you installed but never pointed at your project is just dead weight.</p>
+<p><strong>Drill:</strong> install and verify <code>ESLint</code>, <code>Prettier</code>, <code>GitLens</code>, <code>Error Lens</code>, <code>Thunder Client</code>, <code>Tailwind CSS IntelliSense</code>, and the Python extension pack; confirm format-on-save actually fires; open a file and read a git blame line through GitLens.</p>
+<h2 id="23-workspace-configuration">2.3 Workspace Configuration<a class="headerlink" href="#23-workspace-configuration" title="Permanent link">&para;</a></h2>
+<p><em>Objective: configure VS Code so a whole team gets a consistent environment, not just you.</em></p>
+<p>VS Code has two layers of settings. User settings live on your machine and follow you everywhere. Workspace settings live in the project itself, in a <code>.vscode/settings.json</code> file that gets committed to the repo. The rule of thumb: personal taste (your theme, your font) goes in User settings; anything the whole team must agree on (which formatter runs, tab width) goes in Workspace settings so it's identical for everyone who clones the repo.</p>
+<p>The <code>.vscode/extensions.json</code> file is how you tell teammates which extensions the project expects. When someone opens the repo, VS Code prompts them to install the recommended set. That's the difference between "works on my machine" and an onboarding that just works.</p>
+<pre><code class="language-json">{
+  &quot;editor.formatOnSave&quot;: true,
+  &quot;editor.defaultFormatter&quot;: &quot;esbenp.prettier-vscode&quot;
+}
+</code></pre>
+<p>The mistake here is putting machine-specific paths or personal preferences into committed Workspace settings, which then fights every teammate's setup. Keep committed config to what the project genuinely requires, and leave personal choices in your own User settings.</p>
+<p><strong>Drill:</strong> edit both User and Workspace <code>settings.json</code>; create a <code>.vscode/extensions.json</code> with recommended extensions; add a <code>.vscode/launch.json</code> debug configuration; commit the workspace config and confirm a fresh clone picks it up.</p>
+<h2 id="24-integrated-terminal">2.4 Integrated Terminal<a class="headerlink" href="#24-integrated-terminal" title="Permanent link">&para;</a></h2>
+<p><em>Objective: run your whole workflow without leaving the editor.</em></p>
+<p>The integrated terminal means you never alt-tab to a separate window to run a command. Open one with the terminal shortcut, and it drops you in your project root with the same shell you use everywhere else. You can spin up several terminals and switch between them, which matters when you're running a dev server in one and a test watcher in another.</p>
+<p>Split terminals put two shells side by side in the same panel, which is the natural setup for parallel work: server on the left, logs or a REPL on the right. Terminal profiles let you configure which shell launches and with what arguments, so your integrated terminal matches the environment you configured in your shell dotfiles.</p>
+<p>VS Code can also run defined tasks straight from the terminal, so a build or a test suite becomes a named command instead of something you retype. The gotcha for veterans coming from a customized shell: the integrated terminal reads your shell config, so if your aliases or environment aren't loading, the problem is almost always in your profile, not in VS Code.</p>
+<p><strong>Drill:</strong> create and manage multiple terminals; split a terminal for parallel work; set up a terminal profile; run a defined task from the terminal; confirm your shell config and aliases load inside the integrated terminal.</p>
+<h2 id="25-debugging">2.5 Debugging<a class="headerlink" href="#25-debugging" title="Permanent link">&para;</a></h2>
+<p><em>Objective: debug JavaScript, TypeScript, and Python by inspecting real state instead of guessing.</em></p>
+<p>Debugging with <code>console.log</code> works until it doesn't. The VS Code debugger lets you stop execution and look at exactly what your program is doing. A breakpoint pauses on a line; a conditional breakpoint only pauses when an expression is true (say, when a loop hits the one record that's broken); a logpoint prints a message without pausing at all and without you editing the source.</p>
+<p>Once you're paused, the debugger becomes a cockpit. The debug console lets you run expressions in the live paused state, watch expressions track values as you step, and the call stack shows you the exact chain of calls that got you here so you can climb back up to find where things went wrong.</p>
+<p>You wire all of this up in a <code>launch.json</code> file. For a Node.js app you point it at your entry file or attach to a running process; for Python, VS Code uses <code>debugpy</code> under the hood to hit breakpoints the same way. The common mistake is a <code>launch.json</code> that points at the wrong file or the wrong working directory, so breakpoints show as unbound and never fire. When a breakpoint won't bind, check the config before you doubt the tool.</p>
+<p><strong>Drill:</strong> set line, conditional, and logpoint breakpoints; evaluate expressions in the debug console; add watch expressions; walk the call stack; write a <code>launch.json</code> to debug a Node.js app; debug a Python script through <code>debugpy</code>.</p>
+<h2 id="26-keyboard-shortcuts">2.6 Keyboard Shortcuts<a class="headerlink" href="#26-keyboard-shortcuts" title="Permanent link">&para;</a></h2>
+<p><em>Objective: run the common operations without your hand ever leaving the keyboard.</em></p>
+<p>Speed comes from never breaking rhythm to grab the mouse. That means knowing the shortcuts for file operations (new, save, close, and switching between open files), for editor layout (split the editor, move a file to another group, resize panes), and for the code edits you make constantly: format the document, toggle a comment, and move a line up or down.</p>
+<p>Search is its own cluster worth drilling: find and replace in the current file, and find-in-files across the whole project. Refactoring shortcuts like rename-symbol (which updates every reference at once) and extract are where the keyboard genuinely beats manual editing, because they change many places safely from one keystroke.</p>
+<p>When a command you use often has no shortcut, or has an awkward one, rebind it. Custom keybindings let you shape the editor to your hands. The mistake is memorizing a shortcut you'll use twice a year; drill the handful you use every hour and let the Command Palette cover the rest.</p>
+<p><strong>Drill:</strong> practice file ops (new, save, close, switch); split, move, and resize editors; format, toggle-comment, and move lines; find, replace, and find-in-files; rename and extract via refactoring; add a custom keybinding for a command you run often.</p>
+<h2 id="27-hands-on-lab-custom-configuration">2.7 Hands-On Lab: Custom Configuration<a class="headerlink" href="#27-hands-on-lab-custom-configuration" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a portable, professional VS Code configuration you can carry to any project.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>A complete, reusable editor setup:</p>
+<ul>
+<li>An exported settings configuration you can drop onto a fresh machine and be productive in minutes.</li>
+<li>A workspace template with a <code>.vscode/extensions.json</code> recommending your core extensions to anyone who clones it.</li>
+<li>Working <code>launch.json</code> debug configurations for both a Next.js front end and a FastAPI back end.</li>
+<li>Custom snippets for the patterns you write over and over, so boilerplate is one tab-completion away.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app uses Biome for lint and format, not ESLint and Prettier. When you work in that repo, let its committed <code>.vscode</code> recommendations drive which extensions load, and lean on the Biome extension rather than the generic ESLint/Prettier pair. The debugging, terminal, and navigation skills here carry over unchanged: you'll set breakpoints in the same <code>launch.json</code> style against a Next.js Pages Router app running on <code>src/pages</code>, and Tailwind IntelliSense will autocomplete the project's <code>tw-</code> prefixed classes.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-terminal/" class="btn btn-neutral float-left" title="Terminal Mastery"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-git/" class="btn btn-neutral float-right" title="Git & GitHub">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-terminal/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-git/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

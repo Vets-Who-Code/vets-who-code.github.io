@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-python/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Python - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Python";
+        var mkdocs_page_input_path = "hashflag-foundations-python.md";
+        var mkdocs_page_url = "/hashflag-foundations-python/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Python</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#51-variables-and-data-types">5.1 Variables and Data Types</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#52-operators-and-expressions">5.2 Operators and Expressions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#53-control-flow">5.3 Control Flow</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#54-functions">5.4 Functions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#55-lists-and-tuples">5.5 Lists and Tuples</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#56-dictionaries-and-sets">5.6 Dictionaries and Sets</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#57-string-processing">5.7 String Processing</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#58-file-io">5.8 File I/O</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#59-error-handling">5.9 Error Handling</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#510-object-oriented-basics">5.10 Object-Oriented Basics</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#511-hands-on-lab-python-projects">5.11 Hands-On Lab: Python Projects</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">Python</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="python-fundamentals">Python Fundamentals<a class="headerlink" href="#python-fundamentals" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can write correct, readable Python by hand — variables, control flow, functions, collections, files, errors, and classes — without reaching for an AI assistant to think for you.</p>
+</blockquote>
+<p>Python is the language AI engineering runs on. Before you can build agents, wire up models, or parse data at scale, you need the base language in your hands: what a variable is, how a loop terminates, why a function returns what it returns. This module is the same deal as the ones before it — no AI tools. You type it until it's muscle memory.</p>
+<p>The point isn't to memorize syntax. It's to reach a level where you read a stack trace and know what broke, and where you can express an idea in code without stopping to look up how a <code>for</code> loop works. That fluency is what separates someone who ships from someone who copy-pastes and prays.</p>
+<h2 id="51-variables-and-data-types">5.1 Variables and Data Types<a class="headerlink" href="#51-variables-and-data-types" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand how Python represents and stores data.</em></p>
+<p>Python is dynamically typed: a variable is just a name pointing at a value, and it can point at anything. That freedom is convenient and it bites people. <code>type()</code> tells you what you're actually holding when a bug says otherwise. The primitives you'll live in are <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, and <code>None</code> — and <code>None</code> is not zero, not empty string, it's the explicit absence of a value.</p>
+<p>Conversion is explicit in Python. <code>int("5")</code> gives you a number; adding <code>"5" + 5</code> is a <code>TypeError</code>, not silent coercion. Get comfortable converting at the boundaries where data enters your program. Strings are their own toolkit — f-strings (<code>f"{name} shipped {count} PRs"</code>) are the modern default for building text.</p>
+<p>The gotcha that trips self-taught engineers: mutable vs immutable. Strings, ints, and tuples can't be changed in place; lists and dicts can. Passing a list into a function and mutating it changes the caller's copy. Know which side of that line each type sits on.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Inspect values with <code>type()</code> and convert with <code>int()</code>, <code>float()</code>, <code>str()</code>.</li>
+<li>Build strings with f-strings and common <code>str</code> methods (<code>.upper()</code>, <code>.strip()</code>).</li>
+<li>Predict which of <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, <code>None</code>, <code>list</code>, <code>tuple</code> are mutable.</li>
+</ul>
+<h2 id="52-operators-and-expressions">5.2 Operators and Expressions<a class="headerlink" href="#52-operators-and-expressions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: manipulate data with Python's operators.</em></p>
+<p>Arithmetic mostly reads like math, with two catches: <code>/</code> always gives a float, <code>//</code> floors to an int, and <code>%</code> is the remainder you'll use constantly for cycling and even/odd checks. <code>**</code> is exponent. Comparison operators return <code>bool</code> and chain naturally.</p>
+<p>Logical operators are <code>and</code>, <code>or</code>, <code>not</code> — words, not symbols. Membership (<code>in</code>, <code>not in</code>) is the clean way to ask "is this in that collection." The one that confuses people is identity: <code>is</code> checks whether two names point at the <em>same object</em>, <code>==</code> checks whether values are <em>equal</em>. Use <code>is</code> only for <code>None</code> (<code>x is None</code>), never for comparing numbers or strings.</p>
+<p>When an expression gets dense, operator precedence decides evaluation order. Don't memorize the whole table — reach for parentheses to make intent obvious.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Work every arithmetic operator: <code>+ - * / // % **</code>.</li>
+<li>Combine <code>and</code>, <code>or</code>, <code>not</code> with comparisons in one expression.</li>
+<li>Contrast <code>is</code> vs <code>==</code> on identical-looking values.</li>
+</ul>
+<h2 id="53-control-flow">5.3 Control Flow<a class="headerlink" href="#53-control-flow" title="Permanent link">&para;</a></h2>
+<p><em>Objective: control the order your program executes in.</em></p>
+<p><code>if</code> / <code>elif</code> / <code>else</code> is your branching. Python leans on truthiness: empty collections, <code>0</code>, <code>""</code>, and <code>None</code> are falsy, so <code>if items:</code> is idiomatic for "if the list has anything." Writing <code>if len(items) &gt; 0:</code> works but marks you as new.</p>
+<p><code>for</code> loops iterate over collections directly — you rarely index by number. <code>range()</code> generates numbers when you genuinely need a counter. <code>while</code> runs until a condition flips; forget to change the condition and you've got an infinite loop. <code>break</code> exits, <code>continue</code> skips to the next pass, <code>pass</code> is a do-nothing placeholder.</p>
+<p>List comprehensions are Python's signature move: <code>[x*2 for x in nums if x &gt; 0]</code> builds a list in one readable line. Learn them, but don't nest three deep — at that point a plain loop is clearer.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Branch with <code>if</code>/<code>elif</code>/<code>else</code> using truthy/falsy checks.</li>
+<li>Loop with <code>for</code>, <code>range()</code>, and <code>while</code>; control with <code>break</code>, <code>continue</code>, <code>pass</code>.</li>
+<li>Rewrite a filtering loop as a list comprehension, including a nested loop.</li>
+</ul>
+<h2 id="54-functions">5.4 Functions<a class="headerlink" href="#54-functions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write reusable functions.</em></p>
+<p><code>def</code> defines a function. Parameters come in flavors: positional, keyword, and default (<code>def greet(name, greeting="Hello")</code>). <code>*args</code> collects extra positional arguments into a tuple; <code>**kwargs</code> collects extra keyword arguments into a dict. You'll see both constantly in library code.</p>
+<p>Functions return with <code>return</code>; hit the end without one and you get <code>None</code>. You can return multiple values as a tuple and unpack them at the call site. Scope matters: names assigned inside a function are local by default, <code>global</code> and <code>nonlocal</code> reach outward — use them sparingly, since reaching out is usually a design smell.</p>
+<p><code>lambda</code> makes tiny anonymous functions for one-off use, like a sort key. And every function you write deserves a docstring — the triple-quoted line under <code>def</code> that says what it does. That's documentation your future self and teammates actually read.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Define functions with positional, keyword, and default parameters.</li>
+<li>Capture extras with <code>*args</code> and <code>**kwargs</code>; return and unpack multiple values.</li>
+<li>Write a <code>lambda</code> sort key and add a docstring to every function.</li>
+</ul>
+<h2 id="55-lists-and-tuples">5.5 Lists and Tuples<a class="headerlink" href="#55-lists-and-tuples" title="Permanent link">&para;</a></h2>
+<p><em>Objective: work with ordered collections.</em></p>
+<p>Lists are your workhorse ordered collection — created with <code>[]</code>, indexed from <code>0</code>, and indexed from the end with negatives (<code>items[-1]</code>). Slicing (<code>items[start:stop:step]</code>) pulls sub-ranges and is worth real practice; <code>items[::-1]</code> reverses a list, and off-by-one on <code>stop</code> is the classic bug.</p>
+<p>Mutating methods matter: <code>append</code> adds one item, <code>extend</code> merges another collection, <code>insert</code> places at an index, <code>remove</code> deletes by value, <code>pop</code> removes and returns. A common trap: <code>sort()</code> sorts in place and returns <code>None</code>, while <code>sorted()</code> returns a new list and leaves the original alone. Assigning <code>x = mylist.sort()</code> gives you <code>None</code> — a bug people hit repeatedly.</p>
+<p>Tuples are immutable lists — <code>(1, 2, 3)</code> — used for fixed groupings you don't want changed. Unpacking (<code>x, y = point</code>) works on both and is everywhere in idiomatic Python.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Index and slice with <code>start:stop:step</code>, including negative indices.</li>
+<li>Use <code>append</code>, <code>extend</code>, <code>insert</code>, <code>remove</code>, <code>pop</code>.</li>
+<li>Contrast <code>sort()</code> vs <code>sorted()</code>; unpack a tuple.</li>
+</ul>
+<h2 id="56-dictionaries-and-sets">5.6 Dictionaries and Sets<a class="headerlink" href="#56-dictionaries-and-sets" title="Permanent link">&para;</a></h2>
+<p><em>Objective: use key-value and unique collections.</em></p>
+<p>Dictionaries map keys to values — <code>{"name": "Ada"}</code> — and are how you model structured records. Access with <code>d["key"]</code>, but that raises <code>KeyError</code> on a missing key; <code>d.get("key")</code> returns <code>None</code> (or a default you pass) instead, which is safer for uncertain data. Add and modify by assignment, delete with <code>del</code>. The <code>keys()</code>, <code>values()</code>, and <code>items()</code> methods drive iteration, and <code>for k, v in d.items():</code> is the standard way through a dict.</p>
+<p>Dictionary comprehensions build dicts in a line: <code>{k: v*2 for k, v in d.items()}</code>. Sets are unordered collections of unique values — created with <code>{...}</code> or <code>set()</code>, grown with <code>.add()</code>, and pruned with <code>.remove()</code> — great for deduplication and fast membership tests. Set operations (<code>union</code>, <code>intersection</code>, <code>difference</code>) answer "what's in both" or "what's only here" without loops.</p>
+<p>Rule of thumb: use a dict when you need to look something up <em>by key</em>, a set when you only care <em>whether</em> something is present.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Create dicts; access safely with <code>.get()</code>; iterate with <code>.items()</code>.</li>
+<li>Add, modify, and <code>del</code> keys; build a dictionary comprehension.</li>
+<li>Build a set, <code>.add()</code> and <code>.remove()</code> items, then run <code>union</code>, <code>intersection</code>, <code>difference</code>.</li>
+</ul>
+<h2 id="57-string-processing">5.7 String Processing<a class="headerlink" href="#57-string-processing" title="Permanent link">&para;</a></h2>
+<p><em>Objective: manipulate text data effectively.</em></p>
+<p>Text handling is most of real-world programming. <code>split</code> breaks a string into a list, <code>join</code> stitches a list back into a string, <code>strip</code> trims whitespace, and <code>replace</code> swaps substrings. For searching, <code>find</code> returns an index or <code>-1</code>, <code>index</code> raises if it's missing, and <code>count</code> tallies occurrences.</p>
+<p>Formatting is f-strings first, with <code>.format()</code> as the older fallback you'll still meet in existing code. When patterns get complex — validating an email, pulling every date out of a log — regular expressions via the <code>re</code> module are the tool, though they're easy to over-reach with; a plain <code>in</code> check often beats a regex. Multi-line strings use triple quotes.</p>
+<p>Encoding is where beginners get burned: strings are text, bytes are raw data, and <code>.encode()</code> / <code>.decode()</code> convert between them. When a file or API hands you <code>bytes</code> and you expected <code>str</code>, this is why.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Transform text with <code>split</code>, <code>join</code>, <code>strip</code>, <code>replace</code>.</li>
+<li>Search with <code>find</code>, <code>index</code>, <code>count</code>; format with f-strings and <code>format()</code>.</li>
+<li>Write a basic regex with <code>re</code>; encode and decode a string.</li>
+</ul>
+<h2 id="58-file-io">5.8 File I/O<a class="headerlink" href="#58-file-io" title="Permanent link">&para;</a></h2>
+<p><em>Objective: read from and write to files.</em></p>
+<p>Open files with <code>open()</code>, but always inside a <code>with</code> block — <code>with open("data.txt") as f:</code> closes the file automatically even if your code throws. Forgetting to close files is a resource leak that self-taught engineers ship all the time.</p>
+<p>Read with <code>read()</code> (whole file), <code>readline()</code> (one line), or <code>readlines()</code> (list of lines); iterating the file object line by line is the memory-friendly default for large files. Write with <code>write()</code> and <code>writelines()</code>. File modes decide behavior: <code>r</code> reads, <code>w</code> overwrites, <code>a</code> appends, <code>r+</code> reads and writes. Confusing <code>w</code> for <code>a</code> and wiping a file is a rite of passage — do it once in practice, not in production.</p>
+<p>Where a file lives matters as much as how you read it. Build paths deliberately rather than gluing strings with slashes — <code>pathlib.Path</code> (or <code>os.path</code>) joins directories and filenames in a way that works across operating systems, so your script doesn't break the moment it runs somewhere new.</p>
+<p>Most data you touch will be JSON. <code>json.load()</code> reads it from a file into Python dicts and lists; <code>json.dump()</code> writes Python data back out. That pairing is your bridge between disk and program.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Open files with <code>with open(...)</code>; read via <code>read</code>, <code>readline</code>, <code>readlines</code>.</li>
+<li>Write with <code>write</code>/<code>writelines</code> across modes <code>r</code>, <code>w</code>, <code>a</code>, <code>r+</code>.</li>
+<li>Round-trip data with <code>json.load()</code> and <code>json.dump()</code>.</li>
+</ul>
+<h2 id="59-error-handling">5.9 Error Handling<a class="headerlink" href="#59-error-handling" title="Permanent link">&para;</a></h2>
+<p><em>Objective: handle errors gracefully.</em></p>
+<p>Real programs fail — files vanish, APIs time out, users type garbage. <code>try</code> / <code>except</code> lets you catch that instead of crashing, and <code>finally</code> runs cleanup either way. The discipline: catch <em>specific</em> exceptions (<code>except ValueError:</code>), not a bare <code>except:</code> that swallows everything including the bugs you needed to see.</p>
+<p><code>raise</code> throws an exception on purpose when your code hits a state it can't honor, and you can define custom exception classes for your domain's failures. Python's exceptions form a hierarchy — <code>ValueError</code> and <code>TypeError</code> are both <code>Exception</code>s — so you can catch broadly or narrowly on purpose.</p>
+<p>When something misbehaves, <code>print()</code> debugging is fine to start, but learn <code>breakpoint()</code> — it drops you into an interactive debugger at that line so you can inspect state live instead of guessing.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Wrap risky code in <code>try</code>/<code>except</code>/<code>finally</code>, catching specific exceptions.</li>
+<li><code>raise</code> a built-in and define a custom exception.</li>
+<li>Debug with <code>print()</code> and <code>breakpoint()</code>.</li>
+</ul>
+<h2 id="510-object-oriented-basics">5.10 Object-Oriented Basics<a class="headerlink" href="#510-object-oriented-basics" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand classes and objects.</em></p>
+<p>A class is a blueprint; an object is an instance built from it. <code>__init__</code> is the constructor that runs when you create one, setting up instance variables. <code>self</code> is the reference to the specific instance — it's the first parameter of every method, and forgetting it is the most common early mistake.</p>
+<p>Instance variables belong to one object; class variables are shared across all instances of the class — a distinction that surprises people when a shared list mutates everywhere at once. Inheritance lets one class extend another, reusing and specializing behavior, which is how most frameworks are structured.</p>
+<p>Two dunder methods earn their keep early: <code>__str__</code> gives a human-readable string for <code>print()</code>, and <code>__repr__</code> gives an unambiguous one for debugging. Define them and your objects stop printing as cryptic memory addresses.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Define a class with <code>__init__</code>, instance variables, and methods using <code>self</code>.</li>
+<li>Add a class variable and a subclass via inheritance.</li>
+<li>Implement <code>__str__</code> and <code>__repr__</code>.</li>
+</ul>
+<h2 id="511-hands-on-lab-python-projects">5.11 Hands-On Lab: Python Projects<a class="headerlink" href="#511-hands-on-lab-python-projects" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build small projects from scratch, entirely by hand, no AI tools.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>Four working programs, each written by hand from the fundamentals in this module:</p>
+<ul>
+<li>A <strong>text-based game</strong> that loops on user input and branches on control flow.</li>
+<li>A <strong>file organizer script</strong> that reads a directory and moves files by type — exercising File I/O and paths.</li>
+<li>A <strong>data parser</strong> that ingests CSV or JSON and turns it into Python objects — exercising collections and <code>json</code>.</li>
+<li>A <strong>simple API consumer</strong> that fetches data and processes the response — exercising dicts, error handling, and strings.</li>
+</ul>
+<p>Every line typed by you. The goal is fluency you can prove, not code you can generate.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The Vets Who Code app is a TypeScript / Next.js codebase, not Python — so you won't ship this module's code into it directly. But the reasoning transfers straight across. Dicts and JSON here become the typed objects you pass around in <code>src/lib/</code>; <code>try</code>/<code>except</code> becomes <code>try</code>/<code>catch</code>; reading a file to parse JSON becomes the shape of a Prisma query or a <code>src/pages/api/</code> handler returning structured data. Learn the fundamentals language-agnostically and the syntax swap is the easy part.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-javascript/" class="btn btn-neutral float-left" title="JavaScript"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-advanced-python/" class="btn btn-neutral float-right" title="Advanced Python">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-javascript/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-advanced-python/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

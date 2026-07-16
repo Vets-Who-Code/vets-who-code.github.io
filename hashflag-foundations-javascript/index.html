@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-foundations-javascript/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>JavaScript - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "JavaScript";
+        var mkdocs_page_input_path = "hashflag-foundations-javascript.md";
+        var mkdocs_page_url = "/hashflag-foundations-javascript/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">JavaScript</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#41-variables-and-data-types">4.1 Variables and Data Types</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#42-operators-and-expressions">4.2 Operators and Expressions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#43-control-flow">4.3 Control Flow</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#44-functions">4.4 Functions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#45-arrays">4.5 Arrays</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#46-objects">4.6 Objects</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#47-dom-manipulation">4.7 DOM Manipulation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#48-error-handling">4.8 Error Handling</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#49-asynchronous-javascript-basics">4.9 Asynchronous JavaScript Basics</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#410-hands-on-lab-javascript-projects">4.10 Hands-On Lab: JavaScript Projects</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-app-dev/">Next.js Application Development</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Foundations</li>
+      <li class="breadcrumb-item active">JavaScript</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="javascript-fundamentals">JavaScript Fundamentals<a class="headerlink" href="#javascript-fundamentals" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can write, read, and debug plain JavaScript by hand — variables, control flow, functions, arrays, objects, the DOM, errors, and async — without a single AI autocomplete carrying you.</p>
+</blockquote>
+<p>This is the module where you stop copying code and start writing it. No Copilot, no ChatGPT, no autocomplete finishing your thoughts. You type every line and you understand what each one does. That discipline is the whole point: every framework, every library, every clever tool you touch later is JavaScript underneath. If the foundation is borrowed, everything you build on it is borrowed too.</p>
+<p>Slow is smooth here. You are trading the short-term speed of a generated snippet for the long-term ability to read a stack trace at 2 a.m. and know exactly where it broke. That is what shipping real software to veterans depends on.</p>
+<h2 id="41-variables-and-data-types">4.1 Variables and Data Types<a class="headerlink" href="#41-variables-and-data-types" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand how JavaScript stores and handles the data your program moves around.</em></p>
+<p>A variable is a labeled box. <code>let</code> gives you a box you can reassign, <code>const</code> gives you one you cannot, and <code>var</code> is the old function-scoped box you should avoid in new code because it leaks past the block you expect it to live in. Reach for <code>const</code> by default and drop to <code>let</code> only when you truly reassign.</p>
+<p>The primitive types — <code>string</code>, <code>number</code>, <code>boolean</code>, <code>null</code>, <code>undefined</code> — are the atoms. The gotcha that bites every self-taught dev is coercion: JavaScript will silently turn a number into a string when you least want it, which is why <code>typeof</code> is your flashlight for checking what you actually hold. Watch the edge cases too: <code>NaN</code> is a number that means "not a number" and is never equal to itself, and <code>Infinity</code> shows up when math runs off the rails.</p>
+<p>Template literals with backticks let you build strings cleanly with <code>${}</code> interpolation instead of clumsy <code>+</code> concatenation, and the string methods do the everyday cleanup work.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Declare and reassign with <code>let</code>, lock values with <code>const</code>, and prove <code>var</code> scope leaks</li>
+<li>Inspect every primitive with <code>typeof</code>, including <code>typeof null</code> (the famous <code>"object"</code> bug)</li>
+<li>Trigger and detect <code>NaN</code> and <code>Infinity</code>; test <code>NaN === NaN</code></li>
+<li>Build strings with template literals; use <code>.trim()</code>, <code>.toUpperCase()</code>, <code>.slice()</code>, <code>.includes()</code></li>
+</ul>
+<h2 id="42-operators-and-expressions">4.2 Operators and Expressions<a class="headerlink" href="#42-operators-and-expressions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: use operators to transform data and drive decisions.</em></p>
+<p>Arithmetic (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>%</code>, <code>**</code>) is the easy part; the modulo <code>%</code> and exponent <code>**</code> are the two people forget they have. The decisions come from comparison and logical operators, and this is where the single most important rule in the module lives: always use <code>===</code> and <code>!==</code>, never <code>==</code> and <code>!=</code>. The double-equals versions coerce types before comparing, so <code>0 == ""</code> is <code>true</code> and that will cost you an afternoon.</p>
+<p>Logical operators <code>&amp;&amp;</code>, <code>||</code>, and <code>!</code> short-circuit — they stop evaluating the moment the answer is known. That behavior is a tool, not just trivia: <code>user &amp;&amp; user.name</code> safely skips the second half when <code>user</code> is missing. The ternary <code>condition ? a : b</code> gives you a one-line conditional, and understanding operator precedence keeps you from wrapping everything in defensive parentheses out of superstition.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Run every arithmetic operator, especially <code>%</code> and <code>**</code></li>
+<li>Prove why <code>===</code> beats <code>==</code> with a coercion example like <code>0 == ""</code></li>
+<li>Use <code>&amp;&amp;</code> and <code>||</code> for short-circuit guards and defaults</li>
+<li>Rewrite an <code>if/else</code> as a ternary; test precedence with mixed expressions</li>
+</ul>
+<h2 id="43-control-flow">4.3 Control Flow<a class="headerlink" href="#43-control-flow" title="Permanent link">&para;</a></h2>
+<p><em>Objective: control the order your program runs with conditionals and loops.</em></p>
+<p><code>if / else if / else</code> is the branch you will use most; <code>switch</code> is cleaner when you are checking one value against many fixed cases. Loops are how you repeat work. Learn the standard <code>for</code> loop, then the two that trip people up: <code>for...of</code> walks the values of an array, <code>for...in</code> walks the keys of an object — mix them up and you get surprising results.</p>
+<p><code>while</code> and <code>do...while</code> run until a condition flips, with <code>do...while</code> guaranteeing at least one pass. <code>break</code> bails out of a loop early and <code>continue</code> skips to the next iteration. Nested loops are sometimes necessary, but every layer multiplies your work, so when you find yourself three loops deep, stop and ask whether an array method would say it more clearly.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Branch with <code>if/else if/else</code> and a <code>switch</code></li>
+<li>Loop with standard <code>for</code>, <code>for...of</code> over an array, <code>for...in</code> over an object</li>
+<li>Use <code>while</code> and <code>do...while</code>; control flow with <code>break</code> and <code>continue</code></li>
+<li>Write a nested loop, then refactor it flatter</li>
+</ul>
+<h2 id="44-functions">4.4 Functions<a class="headerlink" href="#44-functions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: package logic into reusable, testable functions.</em></p>
+<p>A function is a named, reusable block. Declarations (<code>function add() {}</code>) are hoisted so you can call them before they appear in the file; expressions (<code>const add = function() {}</code>) and arrow functions (<code>const add = () =&gt; {}</code>) are not. Parameters are the names in the definition, arguments are the real values you pass, and default values (<code>function greet(name = "vet")</code>) save you from undefined surprises. A function without a <code>return</code> hands back <code>undefined</code> — a classic silent bug.</p>
+<p>Scope is where names live: global, function, and block. Getting scope right is what keeps your variables from stepping on each other. Then there are closures — a function remembering the variables from where it was created, even after that outer function has finished. Closures sound academic until you realize they power almost every React hook and event handler you will write, so do not skip past them.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a declaration, a function expression, and an arrow function that do the same job</li>
+<li>Use default parameters and prove a missing <code>return</code> yields <code>undefined</code></li>
+<li>Demonstrate global vs function vs block scope</li>
+<li>Build a counter with a closure that keeps private state</li>
+</ul>
+<h2 id="45-arrays">4.5 Arrays<a class="headerlink" href="#45-arrays" title="Permanent link">&para;</a></h2>
+<p><em>Objective: store and reshape ordered collections of data.</em></p>
+<p>Arrays are ordered lists. Create them, index into them, and learn the mutating crew — <code>push</code> and <code>pop</code> at the end, <code>shift</code> and <code>unshift</code> at the front. Know which methods change the original array and which return a new one: <code>splice</code> mutates, <code>slice</code> and <code>concat</code> copy. That distinction is the source of countless "why did my data change?" bugs.</p>
+<p>The search methods <code>indexOf</code>, <code>includes</code>, <code>find</code>, and <code>findIndex</code> answer "is it here and where?" The three you will lean on hardest are <code>map</code> (transform every item), <code>filter</code> (keep the ones that pass), and <code>reduce</code> (fold the whole thing into one value). Prefer these over <code>forEach</code> and raw <code>for</code> loops when you are producing a new result — they read like a sentence. Round it out with sorting, reversing, and multi-dimensional arrays for grids and tables.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Add and remove with <code>push</code>, <code>pop</code>, <code>shift</code>, <code>unshift</code></li>
+<li>Contrast mutating <code>splice</code> with copying <code>slice</code> and <code>concat</code></li>
+<li>Search with <code>indexOf</code>, <code>includes</code>, <code>find</code>, <code>findIndex</code></li>
+<li>Chain <code>map</code>, <code>filter</code>, <code>reduce</code>; compare against <code>forEach</code>; <code>sort</code>, <code>reverse</code>, and nest arrays</li>
+</ul>
+<h2 id="46-objects">4.6 Objects<a class="headerlink" href="#46-objects" title="Permanent link">&para;</a></h2>
+<p><em>Objective: model real things with key-value data structures.</em></p>
+<p>Objects hold named properties instead of ordered slots. Build them with a literal <code>{}</code> or a constructor, read them with dot notation (<code>user.name</code>) or bracket notation (<code>user["name"]</code>) when the key is dynamic, and add, change, or <code>delete</code> properties as you go. Methods are just functions stored on a property.</p>
+<p>The <code>this</code> keyword points at whatever object called the method, and it confuses everyone at first — its value depends on how the function is called, not where it is defined. Lean on <code>Object.keys()</code>, <code>Object.values()</code>, and <code>Object.entries()</code> to loop over objects. Destructuring (<code>const { name } = user</code>) and the spread operator (<code>{ ...user, active: true }</code>) are the modern moves you will see in every React codebase, so get fluent now.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Create objects as literals and with a constructor</li>
+<li>Access with dot and bracket notation; add, modify, and <code>delete</code> properties</li>
+<li>Write an object method and observe <code>this</code></li>
+<li>Iterate with <code>Object.keys/values/entries</code>; destructure and spread objects</li>
+</ul>
+<h2 id="47-dom-manipulation">4.7 DOM Manipulation<a class="headerlink" href="#47-dom-manipulation" title="Permanent link">&para;</a></h2>
+<p><em>Objective: read and change a live web page from JavaScript.</em></p>
+<p>The DOM is the browser's live model of the page, and JavaScript is how you touch it. Select elements with <code>getElementById</code> or the more flexible <code>querySelector</code>, then change what they show with <code>textContent</code> (safe, text only) or <code>innerHTML</code> (powerful but a security risk if you inject untrusted input). Change appearance through <code>style</code> and, better, by toggling <code>classList</code>.</p>
+<p>You can create elements from scratch and remove them, which is how dynamic interfaces get built before any framework. Wire behavior with event listeners for <code>click</code>, <code>submit</code>, and <code>keydown</code>; the event object carries the details and <code>event.preventDefault()</code> stops the browser's default action — essential for forms that would otherwise reload the page. Event delegation, attaching one listener to a parent instead of many to children, is the trick that keeps dynamic lists fast.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Select with <code>getElementById</code> and <code>querySelector</code></li>
+<li>Change content with <code>textContent</code> and <code>innerHTML</code>; toggle <code>classList</code> and <code>style</code></li>
+<li>Create and remove elements dynamically</li>
+<li>Handle <code>click</code>, <code>submit</code>, <code>keydown</code>; call <code>event.preventDefault()</code>; wire one delegated listener</li>
+</ul>
+<h2 id="48-error-handling">4.8 Error Handling<a class="headerlink" href="#48-error-handling" title="Permanent link">&para;</a></h2>
+<p><em>Objective: write code that fails on purpose, in a controlled way, instead of crashing.</em></p>
+<p>Real software hits bad input and missing data. <code>try / catch / finally</code> lets you attempt risky work, catch the failure, and run cleanup either way. You can <code>throw</code> your own errors — including custom error types — to signal that something is wrong on your terms rather than letting a vague failure ripple downstream.</p>
+<p>Know the built-in error types: <code>TypeError</code> when you call something that is not a function or read a property of undefined, <code>ReferenceError</code> for a name that does not exist, and <code>SyntaxError</code> for code the engine cannot even parse. When things break, the console is your field radio: <code>console.log</code>, <code>console.error</code>, <code>console.table</code>, and friends. Most important, learn to actually read a stack trace top to bottom — it names the file, line, and call path. That single skill separates people who fix bugs from people who guess.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Wrap risky code in <code>try / catch / finally</code></li>
+<li><code>throw</code> a built-in error and a custom error</li>
+<li>Reproduce a <code>TypeError</code>, <code>ReferenceError</code>, and <code>SyntaxError</code> on purpose</li>
+<li>Debug with <code>console.log</code>, <code>console.error</code>, <code>console.table</code>; read a real stack trace to its source line</li>
+</ul>
+<h2 id="49-asynchronous-javascript-basics">4.9 Asynchronous JavaScript Basics<a class="headerlink" href="#49-asynchronous-javascript-basics" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand how JavaScript handles work that takes time.</em></p>
+<p>JavaScript runs one thing at a time, so anything slow — a network call, a timer — has to happen out of line. Start with <code>setTimeout</code> and <code>setInterval</code> to schedule work. The old way to handle "do this when it's done" was callbacks, and nesting them deep enough produces the infamous callback hell: a pyramid of code you cannot read or maintain.</p>
+<p>Promises fixed that. A Promise is a placeholder for a value that is not ready yet, and <code>.then()</code> chaining lets you sequence steps flatly instead of nesting them. Then <code>async/await</code> made Promises read like ordinary top-to-bottom code — <code>await</code> pauses inside an <code>async</code> function until the Promise settles. You will use all of this the moment you call <code>fetch</code> to pull data from an API, which is the front door to every real application.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Schedule work with <code>setTimeout</code> and <code>setInterval</code></li>
+<li>Write a nested callback, feel the pain, then flatten it</li>
+<li>Create a Promise and chain it with <code>.then()</code></li>
+<li>Rewrite the chain with <code>async/await</code>; pull data with <code>fetch</code></li>
+</ul>
+<h2 id="410-hands-on-lab-javascript-projects">4.10 Hands-On Lab: JavaScript Projects<a class="headerlink" href="#410-hands-on-lab-javascript-projects" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build four working projects from scratch, every line typed by hand, no AI assistance.</em></p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<p>Four small applications, each exercising a different slice of this module, all authored by you without AI tools:</p>
+<ul>
+<li><strong>Calculator</strong> — buttons wired with event listeners, results driven through DOM manipulation.</li>
+<li><strong>Todo list</strong> — add, complete, and delete tasks, with state persisted in <code>localStorage</code> so it survives a refresh.</li>
+<li><strong>Quiz application</strong> — questions, answer selection, and live scoring built on arrays, objects, and control flow.</li>
+<li><strong>Form validation</strong> — check inputs on <code>submit</code>, block bad data with <code>event.preventDefault()</code>, and show clear error messages.</li>
+</ul>
+<p>Passing bar: you can open any file you wrote, explain each line out loud, and fix a bug in it without help.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>Everything here is the bedrock under the real Vets Who Code app, which runs Next.js 15 on the Pages Router with React 18 and TypeScript. The array methods, destructuring, <code>async/await</code>, and event handling you drill in plain JS are the exact same operations you will use in React components and in <code>src/pages/api/</code> handlers — TypeScript just adds type checking on top. The <code>fetch</code> and Promise work maps onto how the app loads data server-side through <code>getServerSideProps</code> and <code>getStaticProps</code>. Learn it clean here in vanilla JavaScript and the framework layer stops being magic.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-foundations-html-css/" class="btn btn-neutral float-left" title="HTML & CSS"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-foundations-python/" class="btn btn-neutral float-right" title="Python">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-foundations-html-css/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-foundations-python/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

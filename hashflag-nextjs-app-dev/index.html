@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://vets-who-code.github.io/hashflag-nextjs-app-dev/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Next.js Application Development - Hashflag Software Engineering Playbooks</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../css/custom.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Next.js Application Development";
+        var mkdocs_page_input_path = "hashflag-nextjs-app-dev.md";
+        var mkdocs_page_url = "/hashflag-nextjs-app-dev/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Hashflag Software Engineering Playbooks
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../hashflag-stack/">Overview</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Foundations</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-terminal/">Terminal Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-vscode/">VS Code Mastery</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-git/">Git & GitHub</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-html-css/">HTML & CSS</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-javascript/">JavaScript</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-python/">Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-advanced-python/">Advanced Python</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-sdlc/">Software Development Lifecycle</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-foundations-code-challenges/">Code Challenges</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Next.js</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-typescript/">Advanced JavaScript & TypeScript</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Next.js Application Development</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#101-app-router-architecture">10.1 App Router Architecture</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#102-server-and-client-components">10.2 Server and Client Components</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#103-data-fetching">10.3 Data Fetching</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#104-server-actions">10.4 Server Actions</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#105-api-routes">10.5 API Routes</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#106-styling-in-nextjs">10.6 Styling in Next.js</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#107-performance-optimization">10.7 Performance Optimization</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#108-hands-on-lab-full-stack-feature">10.8 Hands-On Lab: Full-Stack Feature</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-testing/">Testing Fundamentals</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-deployment/">Deployment & CI/CD</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-media-analytics/">Media Management & Analytics</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-nextjs-fullstack-ai/">Full-Stack AI Integration</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">FastAPI</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ai-foundations/">AI Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-fastapi/">FastAPI — Production AI APIs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-gemini/">Google Gemini Integration</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-prompting/">Professional Prompt Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-rag/">Retrieval-Augmented Generation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-agents/">AI Agents & Workflows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-testing-ai/">Testing AI Systems</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-llmops/">LLMOps & Observability</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-production/">Production Deployment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../hashflag-python-ethics/">Ethics, Safety & Governance</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">AI Engineering</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-overview/">The Playbook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-1-foundations/">Tier I — Foundations</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-2-the-agent/">Tier II — The Agent</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-3-making-it-real/">Tier III — Making It Real</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-tier-4-scaling-judgment/">Tier IV — Scaling Judgment</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-software-engineering/">Still Software Engineering</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../ai-playbook-glossary/">Glossary & Field References</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Curriculum</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" >Command Line</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../getting-to-know-the-command-line/">Getting To Know The Command Line</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-basics/">Command Line Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-text-manipulation/">Command Line Text Manipulation</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-utilities/">Command Line Utilities</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-command-line-features/">Advanced Command Line Features</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../command-line-cheat-sheet/">Command Line Cheat Sheet</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bash/">Bash Scripting</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Git</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github-voice-overview/">AI Voice Overview</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-and-github/">Git And Github</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../basics-of-git/">Git Basics</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../git-flow/">Git Flow</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../github-cli/">Github CLI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Python</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../intro-to-python/">Introduction To Python</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-python-operations/">Advanced Python Operations</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Patterns</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../coding-patterns-for-interviews/">Coding Interview Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../software-design-patterns/">Software Engineering Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../system-design-patterns/">System Design Patterns</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../data-patterns/">Data Patterns</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >FastAPI</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api/">Introduction To FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-fast-api/">Advanced FastAPI</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../fast-api-testing/">Testing In FastAPI</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" >Streamlit</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../streamlit-fundamentals/">Streamlit Fundamentals</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../advanced-streamlit/">Advanced Streamlit</a>
+                </li>
+    </ul>
+                  </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../code-of-conduct/">Code Of Conduct</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Docs</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../design-document-template/">Software Engineering Design Document Template</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Hashflag Software Engineering Playbooks</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Next.js</li>
+      <li class="breadcrumb-item active">Next.js Application Development</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="nextjs-application-development">Next.js Application Development<a class="headerlink" href="#nextjs-application-development" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>The bar:</strong> you can build a full-stack feature in Next.js — routing, rendering, data fetching, mutations, and styling — and ship it to a live platform that real veterans use.</p>
+</blockquote>
+<p>Next.js is the framework that turns React from a UI library into a production application. It gives you routing, server-side rendering, data fetching, an API layer, and a build pipeline in one box, so you spend your time on the feature instead of wiring plumbing. This is the exact stack behind the Vets Who Code platform — the same codebase you will be contributing to.</p>
+<p>This module teaches the modern <strong>App Router</strong> mental model end to end. Learn it faithfully: it is where the framework is going, and the concepts — server-first rendering, colocated data fetching, mutations close to the UI — carry across the whole ecosystem. Where a concept maps to something specific in the VWC repo, this page tells you the honest translation, because the production app runs the <strong>Pages Router</strong> today.</p>
+<h2 id="101-app-router-architecture">10.1 App Router Architecture<a class="headerlink" href="#101-app-router-architecture" title="Permanent link">&para;</a></h2>
+<p><em>Objective: understand the fundamentals of the Next.js 14+ App Router.</em></p>
+<p>The App Router builds routes from the filesystem. A folder inside <code>app/</code> becomes a URL segment, and a <code>page.tsx</code> inside it becomes the rendered page. You get nested <code>layout.tsx</code> files that wrap child routes and persist across navigation, plus <code>template.tsx</code> when you need a fresh instance on every navigation instead. Special files <code>loading.tsx</code> and <code>error.tsx</code> give you built-in loading skeletons and error boundaries without hand-rolling either.</p>
+<p>Beyond the basics, folders in parentheses become <strong>route groups</strong> that organize code without adding a URL segment, <code>[id]</code> is a dynamic route, and <code>[...slug]</code> is a catch-all. Parallel and intercepting routes let you render multiple slots or overlay a route (like a modal) without leaving the current page.</p>
+<p>The gotcha for self-taught engineers coming from Pages Router: file names are load-bearing. A component named <code>page.tsx</code> in the wrong folder, or a <code>layout.tsx</code> that forgets to render <code>{children}</code>, fails silently or blanks the page. Learn the reserved file names cold.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Build a nested route tree with <code>layout.tsx</code>, <code>page.tsx</code>, <code>loading.tsx</code>, and <code>error.tsx</code>.</li>
+<li>Add a dynamic route <code>[id]</code> and a catch-all <code>[...slug]</code>.</li>
+<li>Group routes with <code>(marketing)</code> and <code>(app)</code> folders and confirm the URLs stay clean.</li>
+<li>Wire an intercepting route to open content as a modal.</li>
+</ul>
+<h2 id="102-server-and-client-components">10.2 Server and Client Components<a class="headerlink" href="#102-server-and-client-components" title="Permanent link">&para;</a></h2>
+<p><em>Objective: choose the right rendering strategy for each component.</em></p>
+<p>In the App Router, components are <strong>Server Components</strong> by default. They run on the server, can touch the database or filesystem directly, ship zero JavaScript to the browser, and keep your bundle small. The moment you need interactivity — state, effects, event handlers, browser APIs — you opt into a <strong>Client Component</strong> by putting the <code>'use client'</code> directive at the top of the file.</p>
+<p>The skill is composition. Keep pages server-first and push <code>'use client'</code> down to the smallest leaf that actually needs it. You can pass Server Components as <code>children</code> into Client Components, but anything crossing that boundary must be serializable — no functions, no class instances, no Dates that survive as Dates. That serialization boundary is where most confusing bugs live.</p>
+<p>The common mistake: slapping <code>'use client'</code> at the top of a page "to make errors go away." That drags the whole subtree to the client, kills the performance win, and hides the real problem.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Convert an interactive component to a Client Component with <code>'use client'</code> and confirm the rest stays on the server.</li>
+<li>Pass a Server Component as <code>children</code> into a Client Component.</li>
+<li>Trigger a serialization error on purpose, then fix it by moving the boundary.</li>
+</ul>
+<h2 id="103-data-fetching">10.3 Data Fetching<a class="headerlink" href="#103-data-fetching" title="Permanent link">&para;</a></h2>
+<p><em>Objective: fetch and manage data across server and client in Next.js.</em></p>
+<p>Server Components let you fetch data right where you render it — <code>await</code> a query or a <code>fetch()</code> call inside the component, no <code>useEffect</code>, no loading flag. Next.js extends <code>fetch</code> with caching and revalidation: results are cached by default, and you control freshness with <code>revalidate</code> options. This is what decides <strong>static vs dynamic rendering</strong> — a fully cacheable route is prerendered, while one that reads dynamic data renders per request.</p>
+<p>For content that changes occasionally, <strong>Incremental Static Regeneration (ISR)</strong> rebuilds a static page in the background on an interval so users get static speed with fresh-enough data. For genuinely client-side, user-specific data, reach for <strong>SWR</strong> — stale-while-revalidate hooks that handle caching and refetching. And <strong>Suspense</strong> lets you stream a page in chunks, showing the shell instantly while slower data fills in.</p>
+<p>The gotcha: caching is aggressive by default. If your data looks stale, you probably need explicit <code>revalidate</code> or a dynamic opt-out, not a page refresh.</p>
+<p>In the VWC repo, which runs the Pages Router, server data fetching maps to <code>getServerSideProps</code> (per-request) and <code>getStaticProps</code> with <code>revalidate</code> (static + ISR). Same ideas, different entry points.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li><code>await</code> a data fetch directly inside a Server Component.</li>
+<li>Set <code>revalidate</code> on a <code>fetch</code> and observe cached vs fresh responses.</li>
+<li>Build an ISR page and confirm it regenerates on schedule.</li>
+<li>Add client-side <code>SWR</code> for user-specific data and wrap a slow section in <code>Suspense</code>.</li>
+</ul>
+<h2 id="104-server-actions">10.4 Server Actions<a class="headerlink" href="#104-server-actions" title="Permanent link">&para;</a></h2>
+<p><em>Objective: handle form submissions and mutations without a separate API call.</em></p>
+<p>Server Actions are functions marked with the <code>'use server'</code> directive that run on the server but are called straight from your components — no <code>fetch</code>, no hand-written endpoint. Wire one to a <code>&lt;form action={...}&gt;</code> and the submission runs server-side, which means forms work even before JavaScript loads. That is <strong>progressive enhancement</strong> you get for free.</p>
+<p>Do the real work: validate input and return typed errors the UI can render, apply <strong>optimistic updates</strong> with <code>useOptimistic</code> so the interface responds instantly, and call <code>revalidatePath</code> or <code>revalidateTag</code> after a mutation so the displayed data reflects the change.</p>
+<p>The mistake to avoid: trusting client input. A Server Action is a public endpoint. Validate every field and check authorization inside the action, not just in the form.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Write a <code>'use server'</code> action and bind it to a <code>&lt;form action&gt;</code>.</li>
+<li>Add server-side validation that returns field errors.</li>
+<li>Layer in <code>useOptimistic</code> for an instant UI response.</li>
+<li>Call <code>revalidatePath</code> after the mutation and confirm the list updates.</li>
+</ul>
+<h2 id="105-api-routes">10.5 API Routes<a class="headerlink" href="#105-api-routes" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build API endpoints inside a Next.js app.</em></p>
+<p>When you need a real HTTP endpoint — a webhook, a third-party callback, a public JSON API — the App Router uses <strong>route handlers</strong>: a <code>route.ts</code> file exporting functions named for HTTP verbs (<code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>DELETE</code>). Each receives a <code>Request</code> and returns a <code>Response</code>, so you work with the standard web platform objects.</p>
+<p>Production endpoints need more than a happy path. Use <code>middleware.ts</code> to authenticate requests before they hit the handler, add <strong>rate limiting</strong> to protect against abuse, and configure <strong>CORS</strong> headers when a browser on another origin needs access.</p>
+<p>The VWC production app runs the Pages Router, so its endpoints live in <code>src/pages/api/</code> as handlers that take <code>(req, res)</code>. The concepts transfer directly. In that codebase, wrap handlers with <code>requireAuth</code> / <code>requireRole</code> from <code>@/lib/rbac</code> rather than rolling your own auth check, and use the shared Prisma singleton — never <code>new PrismaClient()</code> per file.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Build a route handler exporting <code>GET</code> and <code>POST</code>.</li>
+<li>Parse a JSON body and return the right status codes.</li>
+<li>Add auth in middleware and a simple rate limit.</li>
+<li>Set CORS headers and verify a cross-origin request.</li>
+</ul>
+<h2 id="106-styling-in-nextjs">10.6 Styling in Next.js<a class="headerlink" href="#106-styling-in-nextjs" title="Permanent link">&para;</a></h2>
+<p><em>Objective: style applications with modern CSS approaches.</em></p>
+<p>Tailwind CSS is the default here: utility classes in your markup, no context-switching to a stylesheet. Pair it with <strong>CSS Modules</strong> (<code>*.module.css</code>) for the rare component that needs scoped, hand-written CSS, and a global stylesheet plus <strong>CSS variables</strong> for design tokens like brand colors and spacing.</p>
+<p>Build responsive layouts with Tailwind's breakpoint prefixes, implement <strong>dark mode</strong> with its <code>dark:</code> variant, and handle motion with Tailwind's transition and animation utilities, dropping to raw CSS keyframes when you need something custom.</p>
+<p>One VWC-specific trap worth burning into memory: the Tailwind config uses the <strong><code>tw-</code> prefix</strong>. A class written as <code>flex</code> or <code>p-4</code> does nothing — it must be <code>tw-flex</code>, <code>tw-p-4</code>. Unprefixed utility classes fail silently, which is maddening to debug if you do not know the rule.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Style a component with Tailwind, then extract one piece into a CSS Module.</li>
+<li>Define design tokens as CSS variables and consume them.</li>
+<li>Add responsive breakpoints and a working <code>dark:</code> mode toggle.</li>
+<li>Animate a transition with Tailwind utilities.</li>
+</ul>
+<h2 id="107-performance-optimization">10.7 Performance Optimization<a class="headerlink" href="#107-performance-optimization" title="Permanent link">&para;</a></h2>
+<p><em>Objective: optimize a Next.js app for production.</em></p>
+<p>Next.js ships optimization tooling you should actually use. <code>next/image</code> handles resizing, lazy loading, and modern formats, so images stop tanking your page. <code>next/font</code> self-hosts fonts and removes layout shift from font swapping. <strong>Code splitting</strong> and <code>dynamic()</code> imports keep heavy components out of the initial bundle until they are needed.</p>
+<p>Measure before you optimize. Run <strong>bundle analysis</strong> to find what is bloating the build, and track <strong>Core Web Vitals</strong> (LCP, CLS, INP) as your scoreboard rather than guessing. Layer in <strong>caching strategies</strong> — the fetch cache, ISR, and static rendering from earlier sections — to cut server work.</p>
+<p>The self-taught mistake: optimizing by feel. Swapping libraries or memoizing everything without a profiler wastes hours. Get a measurement first, fix the biggest number, measure again.</p>
+<p><strong>Drill:</strong></p>
+<ul>
+<li>Replace <code>&lt;img&gt;</code> tags with <code>next/image</code> and confirm lazy loading.</li>
+<li>Load fonts through <code>next/font</code> and check for zero layout shift.</li>
+<li>Lazy-load a heavy component with <code>dynamic()</code>.</li>
+<li>Run a bundle analyzer and record your Core Web Vitals before and after.</li>
+</ul>
+<h2 id="108-hands-on-lab-full-stack-feature">10.8 Hands-On Lab: Full-Stack Feature<a class="headerlink" href="#108-hands-on-lab-full-stack-feature" title="Permanent link">&para;</a></h2>
+<p><em>Objective: build a complete feature with data fetching, mutations, and UI.</em></p>
+<p>Build one real CRUD feature end to end — the whole loop from database to deployed URL.</p>
+<div class="admonition tip">
+<p class="admonition-title">What you ship</p>
+<ul>
+<li>A CRUD feature driven by <strong>Server Actions</strong> for create, update, and delete.</li>
+<li><strong>Optimistic updates</strong> so the UI responds instantly before the server confirms.</li>
+<li>Proper <strong>loading and error states</strong> using <code>loading.tsx</code> / <code>error.tsx</code> (or <code>Suspense</code>) so the feature never shows a blank or broken screen.</li>
+<li>The finished feature <strong>deployed to Vercel</strong> on a live URL you can hand to someone.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">On the VWC codebase</p>
+<p>The production Vets Who Code app currently runs the <strong>Pages Router</strong>, not the App Router this module teaches. Translate as you go: App Router route handlers become <code>src/pages/api/</code> handlers, and server-side data fetching (Server Components) becomes <code>getServerSideProps</code> / <code>getStaticProps</code>. Remember the house rules when you contribute — the <strong><code>tw-</code> prefix</strong> on every Tailwind class, the shared <strong>Prisma singleton</strong>, Biome (not ESLint/Prettier) for lint and format, and npm only.</p>
+</div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../hashflag-nextjs-typescript/" class="btn btn-neutral float-left" title="Advanced JavaScript & TypeScript"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../hashflag-nextjs-testing/" class="btn btn-neutral float-right" title="Testing Fundamentals">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../hashflag-nextjs-typescript/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../hashflag-nextjs-testing/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
