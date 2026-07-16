@@ -44,6 +44,15 @@ To provide a comprehensive field manual that:
 8. Supports the Vets Who Code community
 9. Encourages contributions and feedback from all members
 
+## Field Manual: The Playbooks 📘
+
+The field manual is built as the **Hashflag Software Engineering Playbooks** — a leveled path from your first command in the terminal to shipping production AI. Start with the [Overview](hashflag-stack.md), then work the tracks in order:
+
+- **[Foundations](hashflag-foundations-terminal.md)** — the shared base every engineer stands on: terminal, VS Code, Git, HTML & CSS, JavaScript, Python, advanced Python, the SDLC, and code challenges.
+- **[Next.js](hashflag-nextjs-typescript.md)** — the frontend and full-stack track: advanced TypeScript, the App Router, testing, deployment, and full-stack AI features.
+- **[FastAPI](hashflag-python-ai-foundations.md)** — the backend and AI track: FastAPI services, Google Gemini, prompt engineering, RAG, agents, LLMOps, and production deployment.
+- **[AI Engineering](ai-playbook-overview.md)** — the deep track: how to build agents that terminate, ground, and prove themselves, from the first model call to spec-driven mastery.
+
 ## General Guidance: Professional Development Guidelines 🇺🇸
 
 * Maintain high standards through thorough code reviews and testing
@@ -62,11 +71,15 @@ To provide a comprehensive field manual that:
 * Leverage automation through GitHub Actions to ensure consistency
 * Use standardized templates to streamline processes
 
-## Battle Cry
+## Slow Is Smooth, Smooth Is Fast 🎖️
 
-"Code with Honor, Deploy with Pride! 🎖️"
+> "Slow is smooth, smooth is fast."
 
-Remember: Our core values of Integrity, Service, and Excellence guide everything we do. From writing our first line of code to deploying enterprise solutions, we maintain the high standards that defined our military service.
+You learned this on the range and in the stack: rush a movement and someone gets hurt and the objective slips away. So you move deliberately — clear each corner, confirm each step — and the deliberate pace *is* the fast pace, because you never have to double back and fix what haste broke.
+
+Code is the same range. The engineer who skips the plan, skips the tests, and force-pushes to `main` looks fast for an afternoon and spends the next week untangling it. The one who scopes the work, writes the test first, reviews before merging, and deploys in small increments looks slower at every step — and ships sooner, because nothing has to be redone. Smooth is fast.
+
+That is the standard we carry from the uniform to the keyboard: **Integrity** in every commit, **Service** to the team and the veterans who depend on the platform, **Excellence** held from the first line of code to production. Deliberate, honest, repeatable work — that is how we operate.
 
 ## This is a Living Document
 

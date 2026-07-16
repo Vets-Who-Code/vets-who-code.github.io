@@ -1,8 +1,48 @@
-site_name: Vets Who Code SOPs
+site_name: Hashflag Software Engineering Playbooks
+site_url: https://vets-who-code.github.io/
+
+plugins:
+  - search
 
 nav:
   - Home: index.md
-  - Code Of Conduct: code-of-conduct.md
+  - Overview: hashflag-stack.md
+  - Foundations:
+    - Terminal Mastery: hashflag-foundations-terminal.md
+    - VS Code Mastery: hashflag-foundations-vscode.md
+    - Git & GitHub: hashflag-foundations-git.md
+    - HTML & CSS: hashflag-foundations-html-css.md
+    - JavaScript: hashflag-foundations-javascript.md
+    - Python: hashflag-foundations-python.md
+    - Advanced Python: hashflag-foundations-advanced-python.md
+    - Software Development Lifecycle: hashflag-foundations-sdlc.md
+    - Code Challenges: hashflag-foundations-code-challenges.md
+  - Next.js:
+    - Advanced JavaScript & TypeScript: hashflag-nextjs-typescript.md
+    - Next.js Application Development: hashflag-nextjs-app-dev.md
+    - Testing Fundamentals: hashflag-nextjs-testing.md
+    - Deployment & CI/CD: hashflag-nextjs-deployment.md
+    - Media Management & Analytics: hashflag-nextjs-media-analytics.md
+    - Full-Stack AI Integration: hashflag-nextjs-fullstack-ai.md
+  - FastAPI:
+    - AI Foundations: hashflag-python-ai-foundations.md
+    - FastAPI — Production AI APIs: hashflag-python-fastapi.md
+    - Google Gemini Integration: hashflag-python-gemini.md
+    - Professional Prompt Engineering: hashflag-python-prompting.md
+    - Retrieval-Augmented Generation: hashflag-python-rag.md
+    - AI Agents & Workflows: hashflag-python-agents.md
+    - Testing AI Systems: hashflag-python-testing-ai.md
+    - LLMOps & Observability: hashflag-python-llmops.md
+    - Production Deployment: hashflag-python-production.md
+    - Ethics, Safety & Governance: hashflag-python-ethics.md
+  - AI Engineering:
+    - The Playbook: ai-playbook-overview.md
+    - Tier I — Foundations: ai-playbook-tier-1-foundations.md
+    - Tier II — The Agent: ai-playbook-tier-2-the-agent.md
+    - Tier III — Making It Real: ai-playbook-tier-3-making-it-real.md
+    - Tier IV — Scaling Judgment: ai-playbook-tier-4-scaling-judgment.md
+    - Still Software Engineering: ai-playbook-software-engineering.md
+    - Glossary & Field References: ai-playbook-glossary.md
   - Curriculum:
     - Command Line:
         - Getting To Know The Command Line: getting-to-know-the-command-line.md
@@ -34,11 +74,22 @@ nav:
         - Streamlit Fundamentals: streamlit-fundamentals.md
         - Advanced Streamlit: advanced-streamlit.md
         
+  - Code Of Conduct: code-of-conduct.md
+
   - Docs:
         - Software Engineering Design Document Template: design-document-template.md
 
 theme:
   name: readthedocs
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
 
 # Link to the custom CSS
 extra_css:
