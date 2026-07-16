@@ -1,213 +1,740 @@
-/* Global Styles */
-body {
-  font-family: 'Roboto', sans-serif;
-  color: #091f40;
-  background-color: #ffffff;
-  margin: 0;
-  padding: 0;
-  line-height: 1.6;
+/* ==========================================================================
+   Vets Who Code — SOPs & Field Manual
+   Brand design system (matches vetswhocode.io / VWC Brand Style Guide)
+   Navy #091F40 · Red #C5203E · Gold #FDB330 · Cream #EEEDE9 · Ink #1A1823
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap");
+
+:root {
+  /* Brand palette */
+  --vwc-navy: #091f40;
+  --vwc-navy-midnight: #061a40;
+  --vwc-navy-deep: #003559;
+  --vwc-navy-royal: #0353a4;
+  --vwc-navy-ocean: #006daa;
+  --vwc-navy-sky: #b9d6f2;
+  --vwc-navy-current: #0a2550;
+  --vwc-red: #c5203e;
+  --vwc-red-crimson: #a51c30;
+  --vwc-red-dark: #74121d;
+  --vwc-gold: #fdb330;
+  --vwc-gold-rich: #dbb42c;
+  --vwc-gold-deep: #c9a227;
+  --vwc-ink: #1a1823;
+  --vwc-slate: #6c757d;
+  --vwc-charcoal: #495057;
+  --vwc-silver: #dee2e6;
+  --vwc-off-white: #f8f9fa;
+
+  /* Field-manual surfaces (from the print edition) */
+  --vwc-paper: #fbf9f4;
+  --vwc-cream: #eeede9;
+  --vwc-panel: #f4efe4;
+  --vwc-panel-border: #e6dfd0;
+
+  /* Type */
+  --vwc-font-heading: "Montserrat", "GothamPro", system-ui, sans-serif;
+  --vwc-font-body: "Inter", "Gilroy", system-ui, sans-serif;
+  --vwc-font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 
-/* Header */
-header {
-  background-color: #091f40;
-  color: #ffffff;
-  padding: 20px;
-  text-align: center;
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+
+body,
+.wy-body-for-nav {
+  font-family: var(--vwc-font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--vwc-ink);
+  background: var(--vwc-paper);
 }
 
-/* Logo styling */
-.logo {
-  display: inline-block;
-  width: 150px;
-  height: 150px;
-  background-color: #ffffff;
-  border-radius: 50%;
-  padding: 10px;
-  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+.wy-grid-for-nav {
+  background: var(--vwc-paper);
 }
 
-.logo img {
-  max-width: 100%;
-  max-height: 100%;
+::selection {
+  background: var(--vwc-gold);
+  color: var(--vwc-navy);
 }
 
-/* Navigation */
-nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 20px 0;
-  text-align: center;
-}
+/* --------------------------------------------------------------------------
+   Sidebar
+   -------------------------------------------------------------------------- */
 
-nav ul li {
-  display: inline-block;
-  margin-right: 20px;
-}
-
-nav ul li a {
-  color: #ffffff;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-nav ul li a:hover {
-  text-decoration: underline;
-}
-
-/* Main Content */
-main {
-  padding: 40px 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-/* Headlines */
-h1, h2, h3 {
-  font-family: 'Gotham Bold', sans-serif;
-  color: #c5203e;
-  margin-bottom: 20px;
-}
-
-/* Body Text */
-p {
-  font-family: 'Gotham Book', sans-serif;
-  font-weight: 400;
-  color: #091f40;
-  margin-bottom: 20px;
-}
-
-/* Captions */
-.caption {
-  font-family: 'Gotham Book Italic', sans-serif;
-  font-style: italic;
-  color: #091f40;
-  margin-bottom: 10px;
-}
-
-/* Buttons */
-.button {
-  background-color: #c5203e;
-  color: #ffffff;
-  padding: 12px 24px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  display: inline-block;
-  transition: background-color 0.3s ease;
-}
-
-.button:hover {
-  background-color: #091f40;
-  color: #ffffff;
-}
-
-/* Sidebar Navigation Styles */
 .wy-nav-side {
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  padding-bottom: 2em;
-  width: 300px;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  min-height: 100%;
-  color: #ffffff;
-  background: #091f40;
-  z-index: 200;
+  background: linear-gradient(180deg, var(--vwc-navy-midnight) 0%, var(--vwc-navy) 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-/* Sidebar Menu Structure */
+.wy-side-scroll {
+  overflow-y: auto;
+}
+
+/* Site title / search block */
+.wy-side-nav-search {
+  background: transparent;
+  padding: 1.25rem 1rem 1rem;
+  margin-bottom: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wy-side-nav-search > a {
+  font-family: var(--vwc-font-heading);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.wy-side-nav-search > a:hover {
+  background: transparent;
+  color: var(--vwc-gold);
+}
+
+.wy-side-nav-search input[type="text"] {
+  font-family: var(--vwc-font-body);
+  font-size: 0.85rem;
+  color: var(--vwc-ink);
+  background: var(--vwc-off-white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  box-shadow: none;
+  padding: 0.5rem 0.75rem;
+}
+
+.wy-side-nav-search input[type="text"]:focus {
+  border-color: var(--vwc-gold);
+  outline: none;
+}
+
+/* Menu */
+.wy-menu-vertical {
+  padding-top: 0.5rem;
+}
+
+.wy-menu-vertical header,
+.wy-menu-vertical p.caption {
+  font-family: var(--vwc-font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--vwc-gold);
+  padding: 1rem 1.25rem 0.25rem;
+  margin: 0;
+}
+
 .wy-menu-vertical li {
   margin: 0;
   padding: 0;
 }
 
 .wy-menu-vertical li a {
-  padding: 8px 25px;
-  color: #ffffff;
-  line-height: 18px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 0.5rem 1.25rem;
+  line-height: 1.45;
+  border-left: 3px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
-/* Level 2+ items */
-.wy-menu-vertical li li a {
-  padding: 8px 35px;
-}
-
-/* Active/hover states */
-.wy-menu-vertical a:active,
 .wy-menu-vertical li a:hover {
-  background-color: #c5203e;
+  background: rgba(197, 32, 62, 0.85);
   color: #ffffff;
 }
 
+.wy-menu-vertical li a:active {
+  background: var(--vwc-red);
+  color: #ffffff;
+}
+
+/* Nested levels */
+.wy-menu-vertical li li a {
+  padding: 0.45rem 1.25rem 0.45rem 2rem;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.wy-menu-vertical li li li a {
+  padding-left: 2.75rem;
+  font-size: 0.8rem;
+}
+
+/* Current / active trail */
 .wy-menu-vertical li.current {
-  background: #0a2550;
+  background: var(--vwc-navy-current);
+}
+
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.current a {
+  background: transparent;
+  border: none;
+  border-left: 3px solid transparent;
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .wy-menu-vertical li.current > a {
-  border: none;
-  background: #0a2550;
+  border-left-color: var(--vwc-gold);
   color: #ffffff;
-}
-.wy-menu-vertical li.current a {
-  border: none;
-  background: #0a2550;
-  color: #ffffff;
-  padding: .4045em 2.427em;
+  font-weight: 600;
 }
 
-/* Remove extra spacing */
-.wy-menu-vertical li.toctree-l1 {
-  margin-bottom: 0;
+.wy-menu-vertical li.current a:hover {
+  background: rgba(197, 32, 62, 0.85);
+  color: #ffffff;
 }
 
-/* Improve nested menu visibility */
+.wy-menu-vertical li.current ul {
+  border-left: 2px solid var(--vwc-red);
+  background: rgba(6, 26, 64, 0.55);
+}
+
 .wy-menu-vertical li.toctree-l2,
 .wy-menu-vertical li.toctree-l3,
 .wy-menu-vertical li.toctree-l4 {
-  background: #0a2550;
+  background: transparent;
 }
 
-/* Add subtle border for separation */
-.wy-menu-vertical li.current ul {
-  border-left: 2px solid #c5203e;
+.wy-menu-vertical span.toctree-expand {
+  color: var(--vwc-gold);
 }
 
-/* Main content area adjustments */
+/* Sidebar scrollbar */
+.wy-side-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.wy-side-scroll::-webkit-scrollbar-track {
+  background: var(--vwc-navy-midnight);
+}
+
+.wy-side-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Mobile top bar
+   -------------------------------------------------------------------------- */
+
+.wy-nav-top {
+  background: var(--vwc-navy);
+  border-bottom: 3px solid var(--vwc-red);
+}
+
+.wy-nav-top a {
+  font-family: var(--vwc-font-heading);
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.wy-nav-top i {
+  color: var(--vwc-gold);
+}
+
+/* --------------------------------------------------------------------------
+   Content area
+   -------------------------------------------------------------------------- */
+
 .wy-nav-content-wrap {
-  margin-left: 300px;
-  background: #ffffff;
+  background: var(--vwc-paper);
 }
 
 .wy-nav-content {
-  padding: 1.618em 3.236em;
-  height: 100%;
-  max-width: 1200px;
-  margin: auto;
+  background: var(--vwc-paper);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 3rem 4rem;
 }
 
-/* Footer */
-footer {
-  background-color: #091f40;
+@media screen and (max-width: 768px) {
+  .wy-nav-content {
+    padding: 1.5rem 1.25rem 3rem;
+  }
+}
+
+/* Breadcrumbs */
+.wy-breadcrumbs {
+  font-family: var(--vwc-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vwc-slate);
+}
+
+.wy-breadcrumbs li a {
+  color: var(--vwc-red);
+  padding: 0;
+}
+
+.wy-breadcrumbs li a:hover {
+  color: var(--vwc-red-crimson);
+}
+
+.wy-breadcrumbs + hr {
+  border-top: 1px solid var(--vwc-panel-border);
+  margin-bottom: 2rem;
+}
+
+/* --------------------------------------------------------------------------
+   Typography
+   -------------------------------------------------------------------------- */
+
+.rst-content h1,
+.rst-content h2,
+.rst-content h3,
+.rst-content h4,
+.rst-content h5,
+.rst-content h6 {
+  font-family: var(--vwc-font-heading);
+  color: var(--vwc-navy);
+  line-height: 1.25;
+}
+
+.rst-content h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0.5rem 0 1.5rem;
+  padding-bottom: 1rem;
+  position: relative;
+}
+
+.rst-content h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 4px;
+  background: var(--vwc-red);
+}
+
+.rst-content h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 3rem 0 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--vwc-panel-border);
+}
+
+.rst-content h1 + h2,
+.rst-content h1 + p + h2 {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Field-manual kicker style — mirrors the print edition's section labels */
+.rst-content h3 {
+  font-family: var(--vwc-font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vwc-red-crimson);
+  margin: 2.25rem 0 0.85rem;
+}
+
+.rst-content h3::before {
+  content: "— ";
+  color: var(--vwc-red);
+}
+
+.rst-content h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1.75rem 0 0.6rem;
+}
+
+.rst-content p {
+  margin-bottom: 1.1rem;
+}
+
+.rst-content strong {
+  color: var(--vwc-navy);
+  font-weight: 700;
+}
+
+/* Heading permalinks */
+.rst-content .headerlink {
+  font-family: var(--vwc-font-body);
+  color: var(--vwc-gold-deep);
+  opacity: 0;
+  margin-left: 0.35rem;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.rst-content h1:hover .headerlink,
+.rst-content h2:hover .headerlink,
+.rst-content h3:hover .headerlink,
+.rst-content h4:hover .headerlink,
+.rst-content h5:hover .headerlink,
+.rst-content h6:hover .headerlink {
+  opacity: 1;
+}
+
+/* Links */
+.rst-content a {
+  color: var(--vwc-navy-ocean);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.rst-content a:hover {
+  color: var(--vwc-red);
+  text-decoration: underline;
+}
+
+.rst-content a:visited {
+  color: var(--vwc-navy-royal);
+}
+
+/* Lists */
+.rst-content ul li,
+.rst-content ol li {
+  margin-bottom: 0.4rem;
+}
+
+.rst-content ul li::marker {
+  color: var(--vwc-red);
+}
+
+.rst-content ol li::marker {
+  color: var(--vwc-red);
+  font-family: var(--vwc-font-mono);
+  font-weight: 700;
+  font-size: 0.85em;
+}
+
+/* Definition lists (glossary) */
+.rst-content dl dt {
+  font-family: var(--vwc-font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--vwc-navy);
+  margin-top: 1rem;
+}
+
+.rst-content dl dd {
+  margin: 0.15rem 0 0.75rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--vwc-panel-border);
+  color: var(--vwc-charcoal);
+}
+
+/* Horizontal rule */
+.rst-content hr {
+  border: none;
+  border-top: 2px solid var(--vwc-gold);
+  margin: 2.5rem 0;
+}
+
+/* --------------------------------------------------------------------------
+   Blockquotes — framed field-manual panels (red left bar on cream)
+   -------------------------------------------------------------------------- */
+
+.rst-content blockquote {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.4rem;
+  background: var(--vwc-panel);
+  border-left: 4px solid var(--vwc-red);
+  border-radius: 0 3px 3px 0;
+  color: var(--vwc-ink);
+}
+
+.rst-content blockquote p {
+  margin-bottom: 0.6rem;
+}
+
+.rst-content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Code — navy console blocks, mono inline accents
+   -------------------------------------------------------------------------- */
+
+.rst-content code,
+.rst-content tt,
+code {
+  font-family: var(--vwc-font-mono);
+  font-size: 0.82em;
+  color: var(--vwc-red-crimson);
+  background: var(--vwc-panel);
+  border: 1px solid var(--vwc-panel-border);
+  border-radius: 3px;
+  padding: 0.1em 0.4em;
+  white-space: normal;
+}
+
+.rst-content pre {
+  background: var(--vwc-navy);
+  border: 1px solid var(--vwc-navy-current);
+  border-radius: 4px;
+  margin: 1.5rem 0;
+  padding: 0;
+  white-space: pre;
+}
+
+.rst-content pre code {
+  display: block;
+  background: transparent;
+  border: none;
+  color: #e8ecf4;
+  font-size: 0.82rem;
+  line-height: 1.65;
+  padding: 1.1rem 1.4rem;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* highlight.js tokens tuned for the navy background */
+.rst-content pre .hljs-keyword,
+.rst-content pre .hljs-selector-tag,
+.rst-content pre .hljs-built_in,
+.rst-content pre .hljs-tag {
+  color: var(--vwc-gold);
+}
+
+.rst-content pre .hljs-string,
+.rst-content pre .hljs-attr,
+.rst-content pre .hljs-symbol,
+.rst-content pre .hljs-bullet,
+.rst-content pre .hljs-addition {
+  color: var(--vwc-navy-sky);
+}
+
+.rst-content pre .hljs-title,
+.rst-content pre .hljs-section,
+.rst-content pre .hljs-function,
+.rst-content pre .hljs-name {
+  color: #84c1ff;
+}
+
+.rst-content pre .hljs-comment,
+.rst-content pre .hljs-quote,
+.rst-content pre .hljs-meta {
+  color: #8fa1bd;
+}
+
+.rst-content pre .hljs-number,
+.rst-content pre .hljs-literal {
+  color: #ffe169;
+}
+
+.rst-content pre .hljs-deletion,
+.rst-content pre .hljs-variable {
+  color: #f38375;
+}
+
+/* --------------------------------------------------------------------------
+   Tables — navy header, paper rows
+   -------------------------------------------------------------------------- */
+
+.rst-content table.docutils,
+.rst-content table {
+  border: 1px solid var(--vwc-panel-border);
+  border-collapse: collapse;
+  border-radius: 4px;
+  margin: 1.5rem 0;
+  width: 100%;
+}
+
+.rst-content table thead th,
+.rst-content table.docutils thead th {
+  font-family: var(--vwc-font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: #ffffff;
-  padding: 20px;
-  text-align: center;
+  background: var(--vwc-navy);
+  border: none;
+  border-bottom: 3px solid var(--vwc-red);
+  padding: 0.7rem 1rem;
+  text-align: left;
 }
 
-/* Mobile Responsiveness */
+.rst-content table code {
+  white-space: nowrap;
+}
+
+/* The theme JS wraps tables in .wy-table-responsive, which forces nowrap
+   cells; let prose columns wrap normally instead of clipping. */
+.rst-content .wy-table-responsive table td,
+.rst-content .wy-table-responsive table th {
+  white-space: normal;
+}
+
+.rst-content table td,
+.rst-content table.docutils td {
+  font-size: 0.9rem;
+  border: none;
+  border-bottom: 1px solid var(--vwc-panel-border);
+  background: #ffffff;
+  padding: 0.7rem 1rem;
+  vertical-align: top;
+}
+
+.rst-content table tbody tr:nth-child(even) td {
+  background: var(--vwc-off-white);
+}
+
+.rst-content table tbody tr:hover td {
+  background: var(--vwc-panel);
+}
+
+/* --------------------------------------------------------------------------
+   Admonitions — field-manual callouts
+   note = Connects / rules · tip = What you build · warning = caveats
+   -------------------------------------------------------------------------- */
+
+.rst-content .admonition {
+  background: var(--vwc-panel);
+  border: 1px solid var(--vwc-panel-border);
+  border-left: 4px solid var(--vwc-gold-deep);
+  border-radius: 0 3px 3px 0;
+  margin: 1.5rem 0;
+  padding: 0 1.4rem 1rem;
+}
+
+.rst-content .admonition .admonition-title {
+  font-family: var(--vwc-font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vwc-gold-deep);
+  background: transparent;
+  margin: 0 -1.4rem 0.75rem;
+  padding: 0.85rem 1.4rem 0;
+}
+
+.rst-content .admonition .admonition-title::before {
+  content: "— ";
+}
+
+.rst-content .admonition p {
+  margin-bottom: 0.6rem;
+}
+
+.rst-content .admonition p:last-child {
+  margin-bottom: 0;
+}
+
+/* tip — "What you build" panels: white with navy bar */
+.rst-content .admonition.tip {
+  background: #ffffff;
+  border-left-color: var(--vwc-navy);
+}
+
+.rst-content .admonition.tip .admonition-title {
+  color: var(--vwc-navy);
+}
+
+/* warning — gold */
+.rst-content .admonition.warning {
+  background: #fbf3dc;
+  border-left-color: var(--vwc-gold);
+}
+
+.rst-content .admonition.warning .admonition-title {
+  color: #8a6d14;
+}
+
+/* danger — red */
+.rst-content .admonition.danger,
+.rst-content .admonition.error {
+  background: #faeef0;
+  border-left-color: var(--vwc-red);
+}
+
+.rst-content .admonition.danger .admonition-title,
+.rst-content .admonition.error .admonition-title {
+  color: var(--vwc-red-crimson);
+}
+
+/* --------------------------------------------------------------------------
+   Footer navigation
+   -------------------------------------------------------------------------- */
+
+.rst-footer-buttons {
+  margin-top: 3rem;
+}
+
+.rst-footer-buttons .btn {
+  font-family: var(--vwc-font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--vwc-navy);
+  border: none;
+  border-radius: 4px;
+  padding: 0.65rem 1.25rem;
+  box-shadow: none;
+  transition: background-color 0.2s ease;
+}
+
+.rst-footer-buttons .btn:hover {
+  background: var(--vwc-red);
+  color: #ffffff;
+}
+
+footer {
+  color: var(--vwc-slate);
+  font-size: 0.8rem;
+}
+
+footer hr {
+  border: none;
+  border-top: 1px solid var(--vwc-panel-border);
+}
+
+/* --------------------------------------------------------------------------
+   Search results
+   -------------------------------------------------------------------------- */
+
+#mkdocs-search-results article h3 {
+  font-family: var(--vwc-font-heading);
+  font-size: 1rem;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--vwc-navy);
+}
+
+#mkdocs-search-results article h3::before {
+  content: "";
+}
+
+#mkdocs-search-results article h3 a {
+  color: var(--vwc-red);
+}
+
+/* --------------------------------------------------------------------------
+   Mobile
+   -------------------------------------------------------------------------- */
+
 @media screen and (max-width: 768px) {
   .wy-nav-side {
-    width: 250px;
-    transform: translateX(-250px);
+    width: 300px;
+    left: -300px;
   }
-  
+
+  .wy-nav-side.shift {
+    left: 0;
+    width: 85%;
+    max-width: 300px;
+  }
+
   .wy-nav-content-wrap {
     margin-left: 0;
-  }
-  
-  .wy-nav-side.shift {
-    transform: translateX(0);
   }
 }
